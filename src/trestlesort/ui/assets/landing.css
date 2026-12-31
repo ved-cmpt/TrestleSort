@@ -1,5 +1,6 @@
-.stMainBlockContainer{padding:0!important;max-width:none!important}
-.stMainBlockContainer>[data-testid="stVerticalBlock"]{gap:0}
+/* theme.css and this file are always loaded together, so the page frame changes only when the hero is there */
+.stMainBlockContainer:has(.st-key-hero){padding:0!important;max-width:none!important}
+.stMainBlockContainer:has(.st-key-hero)>[data-testid="stVerticalBlock"]{gap:0;max-width:none}.stMainBlockContainer:has(.st-key-hero) .st-key-side{display:none}
 .st-key-hero{background:var(--plum);color:#fff;padding:22px clamp(18px,5vw,72px) 26px}
 .st-key-hero .stButton button,.st-key-end .stButton button{background:#fff;color:var(--plum);border:0}
 .st-key-hero .stButton button:hover,.st-key-end .stButton button:hover{background:#F0E6F2!important}
@@ -27,7 +28,7 @@
 .st-key-foot{background:var(--plum);color:#CDBDD4;padding:10px clamp(18px,5vw,72px);font-size:14px;border-top:1px solid var(--plum2)}
 .st-key-foot a,.st-key-foot a p{font-size:14px!important}
 @media(max-width:1100px){.stMainBlockContainer .st-key-shot_triage_row,.stMainBlockContainer .st-key-shot_review_flip{flex-direction:column!important;align-items:stretch;gap:20px}.stMainBlockContainer .st-key-shot_triage_row>*,.stMainBlockContainer .st-key-shot_review_flip>*{flex:none!important;width:100%!important}}
-@media(max-width:860px){.yard{display:none}.yardm{display:block;width:100%;max-width:440px;margin-top:0}
+@media(max-width:860px){.yard{display:none}.yardm{display:block!important;width:100%;max-width:440px;margin-top:0}
 .st-key-nav_benchmark,.st-key-nav_method_top{display:none!important}.stMainBlockContainer .hero-title{margin-top:18px}
 .facts b{font-size:30px}.facts b.wait{font-size:15px}.facts span{font-size:14px;display:block;line-height:1.35}.st-key-shot_triage,.st-key-shot_review{padding:34px 18px}}
 @media(prefers-reduced-motion:no-preference){.run{animation:go 3.4s cubic-bezier(.5,0,.2,1) infinite}@keyframes go{0%{offset-distance:0%;opacity:0}8%{opacity:1}80%{offset-distance:100%;opacity:1}100%{offset-distance:100%;opacity:0}}}

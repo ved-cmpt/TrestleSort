@@ -1,5 +1,8 @@
 """Frame shared by every screen: styles, sidebar, page heading and guided demo bar.
 
+``around`` runs in app.py, outside the page. Streamlit keeps those parts on screen while it
+changes the page, so the styles and the sidebar never disappear.
+
 Stable names for browser tests. Streamlit turns each one into the class ``st-key-<name>``.
 
 Landing        hero, open_app, nav_benchmark, nav_method_top, try_order, view_benchmark,
@@ -24,7 +27,8 @@ shows them instead of the live cards.
 
 from __future__ import annotations
 
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
 from functools import cache
 from pathlib import Path
 from urllib.parse import quote
@@ -46,13 +50,32 @@ def asset(name: str) -> str:
 
 
 @cache
-def _css(names: tuple[str, ...]) -> str:
+def _css() -> str:
     logo = quote(asset("logo.svg").replace("currentColor", "#fff"))
-    return "<style>" + "\n".join(asset(n) for n in names).replace("LOGO_URL", f"data:image/svg+xml,{logo}") + "</style>"
+    return "<style>" + (asset("theme.css") + asset("landing.css")).replace("LOGO_URL", f"data:image/svg+xml,{logo}") + "</style>"
 
 
-def styles(*names: str) -> None:
-    st.html(_css(names))
+def styles() -> None:
+    """All styles, always the first element. st.html would lose them on every page change."""
+    with st.container(key="styles"):
+        st.markdown(_css(), unsafe_allow_html=True)
+
+
+@contextmanager
+def around(current: str) -> Iterator[None]:
+    """The parts that stay while the page inside changes."""
+    from trestlesort.ui import tour
+
+    styles()
+    enhance()
+    if current in SCREENS:
+        sidebar(current)
+    with st.container(key="tour_slot"):
+        tour.bar(current)
+    yield
+    if st.session_state["say"]:
+        st.toast(st.session_state["say"])
+        st.session_state["say"] = None
 
 
 def markup(html: str, **kwargs: object) -> None:
@@ -87,7 +110,6 @@ def _toggle_menu() -> None:
     st.session_state["menu_open"] = not st.session_state["menu_open"]
 
 
-
 def sidebar(current: str) -> None:
     from trestlesort.ui import tour
 
@@ -110,20 +132,14 @@ def sidebar(current: str) -> None:
                 if st.button("Guided demo", key="guided_demo", width="stretch"):
                     tour.start()
                 if st.button("Reset my session", key="reset", width="stretch", on_click=state.reset):
-                    st.toast("Your session is empty again.")
                     go("triage")
                 st.html('<div class="who"><b aria-hidden="true">RV</b><span>Robin Vale<small>Crew coordinator (fictional)</small></span></div>')
 
 
 def frame(current: str, toolbar: Callable[[], None] | None = None, fixture: bool = False) -> None:
-    from trestlesort.ui import tour
-
-    styles("theme.css")
-    sidebar(current)
-    tour.bar()
+    """Page heading, notice and the controls of one screen."""
     with st.container(key="head", horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
         st.title(SCREENS[current], width="content")
         notice(fixture)
     if toolbar:
         toolbar()
-    enhance()
