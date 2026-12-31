@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "seed": 2027,
+  "threads": 1,
+  "data": {
+    "generator_version": "1.0",
+    "min_families_per_trade": 40,
+    "variants_per_family": 6,
+    "priority_weights": {"routine": 0.55, "scheduled": 0.30, "expedited": 0.15},
+    "test_fraction": 0.20,
+    "folds": 4,
+    "max_description_chars": 1000,
+    "near_duplicate_shingle": 5,
+    "near_duplicate_limit": 0.80
+  },
+  "features": {
+    "token_pattern": "[a-z0-9]+(?:['/.-][a-z0-9]+)*",
+    "word": {"ngram_range": [1, 2], "min_df": 2, "max_features": 5000, "sublinear_tf": true},
+    "char": {"ngram_range": [3, 5], "min_df": 2, "max_features": 10000, "sublinear_tf": true}
+  },
+  "candidates": [
+    {"id": "most_frequent", "family": "most_frequent", "name": "Most frequent", "features": "word", "complexity": 0, "params": {}, "tasks": ["trade", "issue", "priority"]},
+    {"id": "logreg_word_c05", "family": "logistic_regression", "name": "Logistic regression, words, C 0.5", "features": "word", "complexity": 1, "params": {"C": 0.5, "max_iter": 1000, "class_weight": "balanced"}, "tasks": ["trade", "issue", "priority"]},
+    {"id": "logreg_word_c2", "family": "logistic_regression", "name": "Logistic regression, words, C 2", "features": "word", "complexity": 1, "params": {"C": 2.0, "max_iter": 1000, "class_weight": "balanced"}, "tasks": ["trade", "issue", "priority"]},
+    {"id": "logreg_char_c05", "family": "logistic_regression", "name": "Logistic regression, characters, C 0.5", "features": "char", "complexity": 2, "params": {"C": 0.5, "max_iter": 1000, "class_weight": "balanced"}, "tasks": ["trade", "issue", "priority"]},
+    {"id": "logreg_char_c2", "family": "logistic_regression", "name": "Logistic regression, characters, C 2", "features": "char", "complexity": 2, "params": {"C": 2.0, "max_iter": 1000, "class_weight": "balanced"}, "tasks": ["trade", "issue", "priority"]},
+    {"id": "xgboost_d3", "family": "xgboost", "name": "XGBoost, depth 3", "features": "word", "complexity": 3, "params": {"n_estimators": 80, "max_depth": 3, "learning_rate": 0.1, "tree_method": "hist"}, "tasks": ["trade"]},
+    {"id": "xgboost_d5", "family": "xgboost", "name": "XGBoost, depth 5", "features": "word", "complexity": 3, "params": {"n_estimators": 80, "max_depth": 5, "learning_rate": 0.1, "tree_method": "hist"}, "tasks": ["trade"]},
+    {"id": "forest_leaf1", "family": "random_forest", "name": "Random forest, leaf 1", "features": "word", "complexity": 4, "params": {"n_estimators": 150, "min_samples_leaf": 1, "class_weight": "balanced"}, "tasks": ["trade"]},
+    {"id": "forest_leaf3", "family": "random_forest", "name": "Random forest, leaf 3", "features": "word", "complexity": 4, "params": {"n_estimators": 150, "min_samples_leaf": 3, "class_weight": "balanced"}, "tasks": ["trade"]}
+  ],
+  "baseline": "most_frequent",
+  "selection": {"metric": "macro_f1", "near_tie": 0.01},
+  "review": {
+    "task": "trade",
+    "threshold_grid": [0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90],
+    "target_accuracy": 0.90,
+    "min_accepted": 30,
+    "min_gap": 0.10,
+    "min_tokens": 3,
+    "min_known_tokens": 2
+  },
+  "uncertainty": {"method": "family bootstrap", "resamples": 1000, "level": 0.95},
+  "learning_curve_fractions": [0.2, 0.4, 0.6, 0.8, 1.0],
+  "parity_tolerance": 1e-5
+}

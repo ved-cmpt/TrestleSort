@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "tasks": {
+    "trade": {
+      "name": "Trade",
+      "labels": [
+        {"id": "electrical", "name": "Electrical", "includes": "Power supply, circuits, lighting, controls wiring, panels and outlets.", "excludes": "The machine a circuit feeds, unless the fault is in its supply or wiring."},
+        {"id": "mechanical", "name": "Mechanical", "includes": "Moving and air-handling equipment: fans, belts, compressors, conveyors, dampers and the drive side of pumps.", "excludes": "Pipes, valves and fixtures that only carry water."},
+        {"id": "plumbing", "name": "Plumbing", "includes": "Water supply, drainage, valves, fixtures and the pipework connected to them.", "excludes": "Motors, bearings and belts on equipment that moves water."},
+        {"id": "civil", "name": "Civil", "includes": "Ground, concrete, paving, kerbs, surface drainage, footings and retaining structures.", "excludes": "Drainage pipework inside a building."},
+        {"id": "carpentry", "name": "Carpentry", "includes": "Doors, frames, partitions, joinery, timber decking, shelving and formwork.", "excludes": "Concrete placed in the formwork, and powered door operators."}
+      ]
+    },
+    "issue": {
+      "name": "Issue",
+      "labels": [
+        {"id": "installation", "name": "Installation", "includes": "Something new is added where nothing was before.", "excludes": "Swapping an existing item for a new one."},
+        {"id": "inspection", "name": "Inspection", "includes": "Look, measure or test and report back.", "excludes": "Fixing what is found."},
+        {"id": "repair", "name": "Repair", "includes": "The existing item stays and is made good.", "excludes": "Fitting a complete new item."},
+        {"id": "replacement", "name": "Replacement", "includes": "The existing item is taken out and a new one goes in.", "excludes": "Patching the existing item."}
+      ]
+    },
+    "priority": {
+      "name": "Review order",
+      "labels": [
+        {"id": "routine", "name": "Routine", "includes": "Nothing is blocked and no date is named.", "excludes": "Orders tied to a handoff."},
+        {"id": "scheduled", "name": "Scheduled", "includes": "Needed before a named handoff or date.", "excludes": "Work that has already stopped."},
+        {"id": "expedited", "name": "Expedited", "includes": "The order says work is stopped right now.", "excludes": "Any judgement about danger. This is administrative order only."}
+      ]
+    }
+  },
+  "review_only_label": {"id": "unclear", "name": "Unclear"}
+}
