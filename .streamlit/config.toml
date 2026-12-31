@@ -1,0 +1,48 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#A3195B"
+backgroundColor = "#F4F3F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#231A28"
+linkColor = "#A3195B"
+borderColor = "#DDD8E3"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "Overpass, system-ui, sans-serif"
+headingFont = "Overpass, system-ui, sans-serif"
+baseFontSize = 16
+chartCategoricalColors = ["#946700", "#2563A8", "#0B7A75", "#8B4A2B", "#3F7A2E"]
+
+[[theme.fontFaces]]
+family = "Overpass"
+url = "app/static/fonts/overpass-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Overpass"
+url = "app/static/fonts/overpass-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Overpass"
+url = "app/static/fonts/overpass-latin-800-normal.woff2"
+weight = 800
+
+[theme.sidebar]
+backgroundColor = "#2A1631"
+secondaryBackgroundColor = "#3B2344"
+textColor = "#FFFFFF"
+borderColor = "#8E7797"
