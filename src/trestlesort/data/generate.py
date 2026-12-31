@@ -24,6 +24,8 @@ SITES = tuple(f"SITE-{letter}{number}" for letter in "KLMN" for number in range(
 FIRST_DAY = datetime(2026, 3, 2, tzinfo=timezone.utc)
 PLACE_RATE = {"statement": 0.35, "ask": 0.35, "short": 0.45, "indirect": 0.30}
 NO_CUE = Cue("", "", "")
+# An inline cue that starts with one of these follows a comma. Any other is a clause of its own.
+JOINERS = frozenset("ahead along any as at before between by for in next on one ready so some to when whenever".split())
 
 
 @dataclass(frozen=True)
@@ -87,8 +89,8 @@ def _cue(priority: str, number: int, rng: random.Random) -> tuple[Cue, str]:
     if priority != "scheduled":
         return cue, cue.short
     event, brief = rng.choice(data.events)
-    on, by = rng.choice(data.days)
-    words = {"event": event, "Event": upper_first(event), "brief": brief, "on": on, "by": by, "By": upper_first(by)}
+    on, by, short = rng.choice(data.days)
+    words = {"event": event, "Event": upper_first(event), "brief": brief, "on": on, "by": by, "By": upper_first(by), "short": short}
     filled = Cue(*(part.format(**words) for part in (cue.sentence, cue.inline, cue.short)))
     return filled, f"{brief}, {by}"
 
@@ -122,7 +124,7 @@ def _comma(first: str, second: str) -> str:
     """Joins an inline cue. A sentence inside ``first`` needs a full stop, not a comma."""
     if not second:
         return first
-    starts_clause = second.split()[0] in {"nobody", "the", "we", "it", "production", "everything", "two", "six", "three", "no", "not", "work", "loading", "drivers", "there's", "another"}
+    starts_clause = second.split()[0] not in JOINERS
     link = " - " if starts_clause or ". " in first or "?" in first else ", "
     return first.rstrip(".") + link + second
 
@@ -155,7 +157,7 @@ class _Writer:
             if part == "f":
                 text += rng.choice([", ", " - "]) + s.follow_ups[base]
             elif part == "l":
-                text += f", {place[0]}" if joined[0] != "H" else f", {place[1]}"
+                text += f", {place[1] if joined[0] == 'H' else place[0].removeprefix('the ')}"
             elif part == "c":
                 text = _comma(text, cue.inline)
             elif part == "k" and cue.short:
@@ -189,9 +191,8 @@ class _Writer:
         text = " ".join(_end(upper_first(p)) for p in parts)
         if "L" not in names:
             return text
-        if rng.random() < 0.5:
-            return f"{upper_first(family.place[0].removeprefix('the '))}: {lower_first(text)}"
-        return f"{upper_first(family.place[0].removeprefix('the '))} - {lower_first(text)}"
+        place = upper_first(family.place[0].removeprefix("the "))
+        return f"{place}{rng.choice([': ', ' - '])}{lower_first(text)}"
 
 
 def _typo(word: str, rng: random.Random) -> str:

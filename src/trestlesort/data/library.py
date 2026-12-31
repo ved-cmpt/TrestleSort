@@ -47,7 +47,7 @@ class Cue:
 class Cues:
     fixed: dict[str, tuple[Cue, ...]]
     events: tuple[tuple[str, str], ...]
-    days: tuple[tuple[str, str], ...]
+    days: tuple[tuple[str, str, str], ...]
 
 
 def _lines(path: Path) -> list[str]:

@@ -10,7 +10,6 @@ import pandas as pd
 
 from trestlesort import contracts as c
 from trestlesort.data.quality import closest_pairs
-from trestlesort.data.text import normalise
 
 # Words too common to say anything. Kept short on purpose.
 COMMON = frozenset(
@@ -66,8 +65,3 @@ def build_eda(df: pd.DataFrame, checks: list[dict[str, Any]], top: int = 15) -> 
         },
         "quality_checks": checks,
     }
-
-
-def new_words(texts: list[str], known: set[str]) -> set[str]:
-    """Words that are not in ``known``: typing slips and shorthand show up here."""
-    return {w for t in texts for w in normalise(t).split()} - known
