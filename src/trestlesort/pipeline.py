@@ -58,7 +58,8 @@ def develop(out_dir: Path = DEVELOP, log_runs: bool = True) -> dict[str, Any]:
 
     check_split_lock(make_data(GENERATED))
     rows = read_rows(GENERATED)
-    return run_development(rows[rows["split"] == "development"], c.load_config(), out_dir, log_runs=log_runs)
+    rows = rows[rows["split"] == "development"]
+    return run_development(rows, c.load_config(), out_dir, data_dir=GENERATED, log_runs=log_runs)
 
 
 def lock_selection() -> dict[str, Any]:
