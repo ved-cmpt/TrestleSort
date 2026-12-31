@@ -83,3 +83,10 @@ def test_without_a_release_a_marker_must_say_so(tmp_path):
     assert k.check([doc], None, root=tmp_path)
     k.check([doc], None, write=True, root=tmp_path)
     assert "not measured yet" in doc.read_text(encoding="utf-8")
+
+
+def test_only_the_generated_table_is_left_to_its_own_test():
+    row = "| All | 500 families |\n"
+    block = f"<!-- measured:start -->\n{row}<!-- measured:end -->\n"
+    assert k.unmarked(block, "card") == []
+    assert len(k.unmarked(block + row, "card")) == 1

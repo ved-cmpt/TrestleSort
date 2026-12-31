@@ -40,6 +40,8 @@ Unmarked numbers
 A line that names a result (F1, accuracy, coverage, rows, families and so on) next to a
 plain number fails too, so that no typed result is missed. End a line that is not a
 result, such as a target or a definition, with <!--m:ok-->. Text in code is ignored.
+So is the table between measured:start and measured:end in the data card: a program writes
+it, and tests/data checks that it still matches the data.
 """
 
 from __future__ import annotations
@@ -57,6 +59,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from trestlesort import contracts as c  # noqa: E402
 
 MARKER = re.compile(r"<!--m:(?P<path>[^:\s>]+?)(?::(?P<format>[^>\s]+?))?-->(?P<value>.*?)<!--/m-->")
+GENERATED = re.compile(r"<!-- measured:start -->.*?<!-- measured:end -->", re.S)
 OPENING = re.compile(r"<!--m:(?!ok-->)")
 CODE = re.compile(r"^(```|~~~).*?^\1[ \t]*$|`[^`\n]+`", re.M | re.S)
 WAITING = "not measured yet"
@@ -169,7 +172,9 @@ def differences(text: str, wanted: str, name: str) -> list[str]:
 
 
 def unmarked(text: str, name: str) -> list[str]:
-    blank = CODE.sub(lambda m: re.sub(r"[^\n]", " ", m[0]), text)
+    blank = text
+    for skipped in (CODE, GENERATED):
+        blank = skipped.sub(lambda m: re.sub(r"[^\n]", " ", m[0]), blank)
     out = []
     for n, line in enumerate(blank.splitlines(), 1):
         if "<!--m:ok-->" in line:
