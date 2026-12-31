@@ -127,7 +127,7 @@ def _toolbar(rows: list[Row], shown: list[Row]) -> None:
     options = {"persist_state": "session", "filter_mode": None, "index": None, "on_change": _filtered}
     with st.container(key="toolbar", horizontal=True, vertical_alignment="bottom", gap="small"):
         trades, priorities = parts.names_only("trade"), parts.names_only("priority")
-        st.selectbox("Trade", list(trades), format_func=trades.get, key="filter_trade", placeholder="All trades", help="The suggested trade. Reviews made with this filter on count as “suggestion seen”.", width=170, **options)
+        st.selectbox("Trade", list(trades), format_func=trades.get, key="filter_trade", placeholder="All trades", help="The suggested trade. Reviews made with this filter on count as “suggested trade seen”.", width=170, **options)
         st.selectbox("Review order", list(priorities), format_func=priorities.get, key="filter_priority", placeholder="Any order", width=170, **options)
         st.selectbox("Status", list(parts.STATUS), format_func=lambda k: parts.STATUS[k][1], key="filter_status", placeholder="Any status", width=170, **options)
         done = state.saved_reviews()
@@ -243,7 +243,7 @@ def _form(row: Row) -> None:
     if job in ss["seen"]:
         _suggestion(row)
     else:
-        st.html('<p class="tip">The suggested trade stays hidden until you ask for it or save.</p>')
+        st.html('<p class="tip">The suggested trade and issue stay hidden until you ask or save. The list already shows the suggested review order.</p>')
     _definitions()
 
 
@@ -267,14 +267,14 @@ def _saved(row: Row, review: dict[str, Any], following: str | None) -> None:
     for task, field in (("trade", "trade"), ("issue", "issue"), ("priority", "review_order")):
         names = parts.names(task)
         mine, model = review[field], row[task]
-        same = "Same" if mine == model else "Differs"
-        lines.append(("Review order" if task == "priority" else task.capitalize(), names[mine], names.get(model, "None"), same))
+        differs = "" if mine == model else '<small class="differs">Differs</small>'
+        lines.append(("Review order" if task == "priority" else task.capitalize(), names[mine], parts.esc(names.get(model, "None")) + differs))
     with st.container(key="saved"):
         markup(parts.flag("Saved in this visit.", "ok"))
-        st.html(parts.table(("Label", "You", "Suggested", ""), lines, "Your review beside the suggestion"))
+        st.html(parts.table(("Label", "You", "Suggested"), lines, "Your review beside the suggestion", raw=(2,)))
         if review["comment"]:
             st.html(f'<p class="comment">{parts.esc(review["comment"])}</p>')
-        seen = "Suggestion seen before saving." if review["suggestion_seen_before_review"] else "Labelled without seeing the suggestion."
+        seen = "Suggested trade seen before saving." if review["trade_suggestion_seen_before_review"] else "Labelled without seeing the suggested trade."
         st.html(f'<p class="tip">{seen}</p>')
         with st.container(horizontal=True, gap="small", key="saved_actions"):
             if following:
@@ -287,7 +287,7 @@ def _saved(row: Row, review: dict[str, Any], following: str | None) -> None:
 
 def _definitions() -> None:
     tasks = c.load_taxonomy()["tasks"]
-    with st.popover("What the labels mean", key="definitions", type="tertiary"):
+    with st.container(key="definitions"), st.expander("What the labels mean"):
         html = ""
         for task in tasks.values():
             html += f"<h3>{task['name']}</h3><dl>" + "".join(f"<dt>{i['name']}</dt><dd>{i['includes']} <span>Not: {i['excludes'][0].lower() + i['excludes'][1:]}</span></dd>" for i in task["labels"]) + "</dl>"

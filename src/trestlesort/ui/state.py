@@ -141,7 +141,7 @@ def save_review(job: str) -> bool:
             "label_source": c.REVIEW_LABEL_SOURCE,
             "reviewed_at": datetime.now(UTC).isoformat(timespec="seconds"),
             "comment": ss["review_comment"].strip(),
-            "suggestion_seen_before_review": seen,
+            "trade_suggestion_seen_before_review": seen,
         },
     )
     ss["seen"].add(job)  # the saved view compares the review with the suggestion

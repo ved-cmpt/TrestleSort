@@ -45,12 +45,16 @@
   const small = () => matchMedia("(max-width: 860px)").matches;
   const glide = () => (matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
   let asked = null;
+  let again = 0;
   const reveal = () => {
     if (asked === null) return;
     const now = card()?.className.match(/card_result_\d+/)?.[0];
     if ((now && now !== asked) || document.querySelector(".st-key-result_empty .flag")) {
       asked = null;
-      one("answer_area").scrollIntoView({ behavior: glide(), block: "start" });
+      const there = () => one("answer_area")?.scrollIntoView({ behavior: glide(), block: "start" });
+      there();
+      clearTimeout(again);
+      again = setTimeout(there, 450);  // the parts above may still change height
     }
   };
   let waiting = false;
@@ -87,7 +91,9 @@
   addEventListener("resize", () => label());
   document.addEventListener("click", (event) => {
     if (event.target.closest(".st-key-clear, .st-key-samples, .st-key-reset")) say("");
-    if (small() && event.target.closest(".st-key-suggest button, .st-key-samples button")) {
+    asked = null;
+    clearTimeout(again);
+    if (small() && event.target.closest(".st-key-suggest button, .st-key-samples button, .st-key-guided_demo button, .st-key-tour_next button, .st-key-tour_back button")) {
       asked = card()?.className.match(/card_result_\d+/)?.[0] ?? "";
     }
     if (event.target.closest(".st-key-pager button")) one("queue_list").scrollIntoView({ behavior: "auto", block: "start" });

@@ -105,3 +105,26 @@ def test_a_cut_off_table_shows_that_there_is_more(visitor):
         assert table.evaluate("e => e.tabIndex") == 0
         table.evaluate("e => e.scrollTo(0, e.scrollHeight)")
         expect(table).not_to_have_attribute("data-more", "down")
+
+
+def test_sidebar_links_do_not_overlap(visitor):
+    visitor.open("triage")
+    boxes = [link.bounding_box() for link in visitor.key("nav").get_by_role("link").all()]
+    assert len(boxes) == 5
+    for above, below in zip(boxes, boxes[1:], strict=False):
+        assert above["height"] >= 44 and above["y"] + above["height"] <= below["y"]
+
+
+def test_demo_text_and_answer_share_the_phone_screen(new_visitor):
+    v = new_visitor(SIZES["phone"])
+    v.open("triage")
+    v.show_sidebar()
+    v.button("Guided demo").click()
+    for step in (1, 2, 3):
+        expect(v.key("tour")).to_contain_text(f"step {step} of 6")
+        expect(v.key("tour")).to_be_in_viewport(ratio=0.9)
+        expect(v.key("result").locator(".big").first).to_be_in_viewport(ratio=0.9)
+        v.page.wait_for_timeout(900)
+        bar, name = v.key("tour").bounding_box(), v.key("result").locator(".big").first.bounding_box()
+        assert bar["y"] + bar["height"] <= name["y"] < 500
+        v.button("Next").click()

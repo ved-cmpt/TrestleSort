@@ -74,16 +74,18 @@ def render() -> None:
 
 
 def _facts(found: services.Release | None) -> None:
-    trades = len(c.labels("trade"))
     if found:
         task = found.metrics["tasks"]["trade"]
         test = task["test"][task["selected"]]
-        rows = f"<b>{found.metrics['counts']['rows']:,}</b><span>synthetic work orders</span>"
-        score = f"<b>{test['macro_f1']:.2f}</b><span>macro F1 on {test['rows']:,} held-out orders</span>"
+        facts = (
+            (f"{found.metrics['counts']['rows']:,}", "synthetic work orders"),
+            (f"{test['macro_f1']:.2f}", f"macro F1 for trade on {test['rows']:,} held-out orders"),
+            (parts.percent(found.metrics["review"]["test"]["review_share"]), "of those orders went to a person"),
+        )
     else:
-        rows = f'<b class="wait">{WAITING}</b><span>synthetic work orders</span>'
-        score = f'<b class="wait">{WAITING}</b><span>macro F1 on held-out orders</span>'
-    st.html(f'<div class="facts"><div>{rows}</div><div><b>{trades}</b><span>trades</span></div><div>{score}</div></div>')
+        facts = tuple((WAITING, text) for text in ("synthetic work orders", "macro F1 on held-out orders", "of held-out orders went to a person"))
+    wait = "" if found else ' class="wait"'
+    st.html('<div class="facts">' + "".join(f"<div><b{wait}>{value}</b><span>{text}</span></div>" for value, text in facts) + "</div>")
 
 
 def _section(key: str, title: str, text: str, shot: str, alt: str, prediction: c.Prediction | None, flip: bool = False) -> None:

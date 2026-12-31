@@ -81,11 +81,17 @@ def _caption(unit: str) -> str:
     return f'<p class="tip">{UNITS[unit]} in the development split only.</p>'
 
 
+def _balance(grid: dict[str, Any], unit: str) -> str:
+    """One sentence when every cell holds the same number, which is how the data was planned."""
+    sizes = {cell[unit] for row in grid.values() for cell in row.values()}
+    return f'<p class="say">Balanced on purpose: {sizes.pop():,} {UNITS[unit].lower()} for every pair of trade and issue.</p>' if len(sizes) == 1 else ""
+
+
 def _trade_by_issue(eda: dict[str, Any], unit: str) -> None:
     trades, issues = parts.names_only("trade"), parts.names_only("issue")
     grid = eda["trade_by_issue"]
     st.html(
-        "<h2>Issue types within each trade</h2>"
+        f"<h2>Issue types within each trade</h2>{_balance(grid, unit)}"
         + charts.stacks([(t, trades[t], [(issues[i], grid[t][i][unit]) for i in issues]) for t in trades], "Issue types within each trade")
         + f'<p class="tip">Dark to light: {", ".join(n.lower() for n in issues.values())}. {UNITS[unit]} in the development split only.</p>'
     )

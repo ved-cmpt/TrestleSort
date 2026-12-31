@@ -125,12 +125,15 @@ def answer(prediction: c.Prediction, *, heading: str = "") -> None:
         note = flag(f"Check by hand: {esc(' '.join(t if i == 0 else t[0].upper() + t[1:] for i, t in enumerate(reason_text(prediction))))}")
     else:
         note = flag("Clear lead over the next trade. Still confirm it.", "ok")
+    unsure = prediction.needs_review  # the warning comes first and the name loses its colour
+    shade = "" if unsure else f' style="color:var(--{lead})"'
     html = (
-        f'<div class="ans"><div class="big"><small>{first}</small><strong style="color:var(--{lead})">{trades[lead]}</strong></div>'
+        f'<div class="ans"><div class="big"><small>{first}</small><strong{shade}>{trades[lead]}</strong></div>'
         f"<div><small>Issue</small><strong>{names('issue')[prediction.issue.label]}</strong></div>"
         f"<div><small>Review order</small><strong>{names('priority')[prediction.priority.label]}</strong></div></div>"
+        + (note if unsure else "")
         + charts.tracks(prediction.trade.scores, trades)
-        + note
+        + ("" if unsure else note)
         + '<p class="tip">Scores run from 0 to 1. They are not probabilities.</p>'
     )
     markup(f'<div class="answer" data-review="{"yes" if prediction.needs_review else "no"}">{heading}{html}</div>')
