@@ -1,0 +1,10 @@
+# Backup host, used only if the main one does not work. See docs/deployment.md
+services:
+  - type: web
+    name: trestlesort
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: "off"
