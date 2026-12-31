@@ -1,0 +1,706 @@
+{
+  "counts": {
+    "all": {
+      "rows": 3000,
+      "families": 500
+    },
+    "development": {
+      "rows": 2400,
+      "families": 400
+    },
+    "test": {
+      "rows": 600,
+      "families": 100
+    }
+  },
+  "classes": {
+    "trade": {
+      "electrical": {
+        "rows": 480,
+        "families": 80
+      },
+      "mechanical": {
+        "rows": 480,
+        "families": 80
+      },
+      "plumbing": {
+        "rows": 480,
+        "families": 80
+      },
+      "civil": {
+        "rows": 480,
+        "families": 80
+      },
+      "carpentry": {
+        "rows": 480,
+        "families": 80
+      }
+    },
+    "issue": {
+      "installation": {
+        "rows": 600,
+        "families": 100
+      },
+      "inspection": {
+        "rows": 600,
+        "families": 100
+      },
+      "repair": {
+        "rows": 600,
+        "families": 100
+      },
+      "replacement": {
+        "rows": 600,
+        "families": 100
+      }
+    },
+    "priority": {
+      "routine": {
+        "rows": 1320,
+        "families": 220
+      },
+      "scheduled": {
+        "rows": 720,
+        "families": 120
+      },
+      "expedited": {
+        "rows": 360,
+        "families": 60
+      }
+    }
+  },
+  "trade_by_issue": {
+    "electrical": {
+      "installation": {
+        "rows": 120,
+        "families": 20
+      },
+      "inspection": {
+        "rows": 120,
+        "families": 20
+      },
+      "repair": {
+        "rows": 120,
+        "families": 20
+      },
+      "replacement": {
+        "rows": 120,
+        "families": 20
+      }
+    },
+    "mechanical": {
+      "installation": {
+        "rows": 120,
+        "families": 20
+      },
+      "inspection": {
+        "rows": 120,
+        "families": 20
+      },
+      "repair": {
+        "rows": 120,
+        "families": 20
+      },
+      "replacement": {
+        "rows": 120,
+        "families": 20
+      }
+    },
+    "plumbing": {
+      "installation": {
+        "rows": 120,
+        "families": 20
+      },
+      "inspection": {
+        "rows": 120,
+        "families": 20
+      },
+      "repair": {
+        "rows": 120,
+        "families": 20
+      },
+      "replacement": {
+        "rows": 120,
+        "families": 20
+      }
+    },
+    "civil": {
+      "installation": {
+        "rows": 120,
+        "families": 20
+      },
+      "inspection": {
+        "rows": 120,
+        "families": 20
+      },
+      "repair": {
+        "rows": 120,
+        "families": 20
+      },
+      "replacement": {
+        "rows": 120,
+        "families": 20
+      }
+    },
+    "carpentry": {
+      "installation": {
+        "rows": 120,
+        "families": 20
+      },
+      "inspection": {
+        "rows": 120,
+        "families": 20
+      },
+      "repair": {
+        "rows": 120,
+        "families": 20
+      },
+      "replacement": {
+        "rows": 120,
+        "families": 20
+      }
+    }
+  },
+  "description_words": {
+    "bins": [
+      {
+        "low": 5,
+        "high": 9,
+        "rows": 114
+      },
+      {
+        "low": 10,
+        "high": 14,
+        "rows": 355
+      },
+      {
+        "low": 15,
+        "high": 19,
+        "rows": 340
+      },
+      {
+        "low": 20,
+        "high": 24,
+        "rows": 389
+      },
+      {
+        "low": 25,
+        "high": 29,
+        "rows": 403
+      },
+      {
+        "low": 30,
+        "high": 34,
+        "rows": 366
+      },
+      {
+        "low": 35,
+        "high": 39,
+        "rows": 244
+      },
+      {
+        "low": 40,
+        "high": 44,
+        "rows": 129
+      },
+      {
+        "low": 45,
+        "high": 49,
+        "rows": 46
+      },
+      {
+        "low": 50,
+        "high": 54,
+        "rows": 10
+      },
+      {
+        "low": 55,
+        "high": 59,
+        "rows": 4
+      }
+    ],
+    "min": 5,
+    "median": 25.0,
+    "mean": 24.74,
+    "max": 57
+  },
+  "top_tokens": {
+    "electrical": [
+      {
+        "token": "new",
+        "rows": 127
+      },
+      {
+        "token": "building",
+        "rows": 67
+      },
+      {
+        "token": "next",
+        "rows": 56
+      },
+      {
+        "token": "back",
+        "rows": 55
+      },
+      {
+        "token": "light",
+        "rows": 51
+      },
+      {
+        "token": "wire",
+        "rows": 51
+      },
+      {
+        "token": "door",
+        "rows": 49
+      },
+      {
+        "token": "someone",
+        "rows": 47
+      },
+      {
+        "token": "end",
+        "rows": 45
+      },
+      {
+        "token": "nothing",
+        "rows": 45
+      },
+      {
+        "token": "test",
+        "rows": 40
+      },
+      {
+        "token": "cable",
+        "rows": 39
+      },
+      {
+        "token": "put",
+        "rows": 39
+      },
+      {
+        "token": "fan",
+        "rows": 38
+      },
+      {
+        "token": "time",
+        "rows": 38
+      }
+    ],
+    "mechanical": [
+      {
+        "token": "new",
+        "rows": 120
+      },
+      {
+        "token": "fan",
+        "rows": 74
+      },
+      {
+        "token": "air",
+        "rows": 69
+      },
+      {
+        "token": "pump",
+        "rows": 64
+      },
+      {
+        "token": "building",
+        "rows": 51
+      },
+      {
+        "token": "round",
+        "rows": 47
+      },
+      {
+        "token": "end",
+        "rows": 46
+      },
+      {
+        "token": "put",
+        "rows": 46
+      },
+      {
+        "token": "check",
+        "rows": 45
+      },
+      {
+        "token": "fit",
+        "rows": 44
+      },
+      {
+        "token": "conveyor",
+        "rows": 41
+      },
+      {
+        "token": "duct",
+        "rows": 41
+      },
+      {
+        "token": "motor",
+        "rows": 41
+      },
+      {
+        "token": "belt",
+        "rows": 40
+      },
+      {
+        "token": "take",
+        "rows": 40
+      }
+    ],
+    "plumbing": [
+      {
+        "token": "new",
+        "rows": 123
+      },
+      {
+        "token": "pipe",
+        "rows": 104
+      },
+      {
+        "token": "water",
+        "rows": 90
+      },
+      {
+        "token": "valve",
+        "rows": 72
+      },
+      {
+        "token": "building",
+        "rows": 58
+      },
+      {
+        "token": "old",
+        "rows": 58
+      },
+      {
+        "token": "fit",
+        "rows": 53
+      },
+      {
+        "token": "floor",
+        "rows": 51
+      },
+      {
+        "token": "drain",
+        "rows": 45
+      },
+      {
+        "token": "nothing",
+        "rows": 45
+      },
+      {
+        "token": "room",
+        "rows": 45
+      },
+      {
+        "token": "put",
+        "rows": 44
+      },
+      {
+        "token": "tap",
+        "rows": 44
+      },
+      {
+        "token": "someone",
+        "rows": 43
+      },
+      {
+        "token": "been",
+        "rows": 37
+      }
+    ],
+    "civil": [
+      {
+        "token": "new",
+        "rows": 117
+      },
+      {
+        "token": "building",
+        "rows": 61
+      },
+      {
+        "token": "yard",
+        "rows": 55
+      },
+      {
+        "token": "concrete",
+        "rows": 53
+      },
+      {
+        "token": "round",
+        "rows": 48
+      },
+      {
+        "token": "please",
+        "rows": 41
+      },
+      {
+        "token": "lay",
+        "rows": 40
+      },
+      {
+        "token": "end",
+        "rows": 39
+      },
+      {
+        "token": "next",
+        "rows": 39
+      },
+      {
+        "token": "month",
+        "rows": 38
+      },
+      {
+        "token": "wall",
+        "rows": 38
+      },
+      {
+        "token": "dig",
+        "rows": 37
+      },
+      {
+        "token": "front",
+        "rows": 37
+      },
+      {
+        "token": "take",
+        "rows": 37
+      },
+      {
+        "token": "down",
+        "rows": 36
+      }
+    ],
+    "carpentry": [
+      {
+        "token": "new",
+        "rows": 139
+      },
+      {
+        "token": "door",
+        "rows": 87
+      },
+      {
+        "token": "wing",
+        "rows": 54
+      },
+      {
+        "token": "fit",
+        "rows": 49
+      },
+      {
+        "token": "office",
+        "rows": 45
+      },
+      {
+        "token": "wall",
+        "rows": 45
+      },
+      {
+        "token": "check",
+        "rows": 44
+      },
+      {
+        "token": "done",
+        "rows": 38
+      },
+      {
+        "token": "frame",
+        "rows": 38
+      },
+      {
+        "token": "back",
+        "rows": 37
+      },
+      {
+        "token": "take",
+        "rows": 37
+      },
+      {
+        "token": "east",
+        "rows": 36
+      },
+      {
+        "token": "end",
+        "rows": 36
+      },
+      {
+        "token": "timber",
+        "rows": 36
+      },
+      {
+        "token": "building",
+        "rows": 35
+      }
+    ]
+  },
+  "missing": {
+    "work_order_id": 0,
+    "family_id": 0,
+    "site_id": 0,
+    "opened_at": 0,
+    "description": 0,
+    "trade_label": 0,
+    "issue_label": 0,
+    "priority_label": 0,
+    "label_source": 0,
+    "generator_version": 0,
+    "split": 0,
+    "fold": 0
+  },
+  "near_duplicates": {
+    "method": "Shared runs of 5 characters (Jaccard), different families, development rows",
+    "limit": 0.8,
+    "pairs": [
+      {
+        "family_a": "F-0075",
+        "family_b": "F-0323",
+        "id_a": "WO-1836",
+        "id_b": "WO-1261",
+        "similarity": 0.4514
+      },
+      {
+        "family_a": "F-0246",
+        "family_b": "F-0415",
+        "id_a": "WO-2355",
+        "id_b": "WO-0880",
+        "similarity": 0.4404
+      },
+      {
+        "family_a": "F-0090",
+        "family_b": "F-0415",
+        "id_a": "WO-1361",
+        "id_b": "WO-2365",
+        "similarity": 0.4277
+      },
+      {
+        "family_a": "F-0273",
+        "family_b": "F-0426",
+        "id_a": "WO-1798",
+        "id_b": "WO-0155",
+        "similarity": 0.4218
+      },
+      {
+        "family_a": "F-0201",
+        "family_b": "F-0277",
+        "id_a": "WO-2312",
+        "id_b": "WO-0738",
+        "similarity": 0.4202
+      },
+      {
+        "family_a": "F-0031",
+        "family_b": "F-0435",
+        "id_a": "WO-2429",
+        "id_b": "WO-1712",
+        "similarity": 0.4098
+      },
+      {
+        "family_a": "F-0204",
+        "family_b": "F-0282",
+        "id_a": "WO-2714",
+        "id_b": "WO-1027",
+        "similarity": 0.3971
+      },
+      {
+        "family_a": "F-0013",
+        "family_b": "F-0245",
+        "id_a": "WO-0015",
+        "id_b": "WO-2179",
+        "similarity": 0.3889
+      },
+      {
+        "family_a": "F-0205",
+        "family_b": "F-0283",
+        "id_a": "WO-0757",
+        "id_b": "WO-1219",
+        "similarity": 0.3882
+      },
+      {
+        "family_a": "F-0066",
+        "family_b": "F-0386",
+        "id_a": "WO-0192",
+        "id_b": "WO-2090",
+        "similarity": 0.3871
+      }
+    ]
+  },
+  "quality_checks": [
+    {
+      "name": "Columns",
+      "passed": true,
+      "detail": "12 columns in the agreed order"
+    },
+    {
+      "name": "No blanks",
+      "passed": true,
+      "detail": "No blank text and no missing value"
+    },
+    {
+      "name": "Known labels",
+      "passed": true,
+      "detail": "Every label is in the taxonomy"
+    },
+    {
+      "name": "Unique IDs",
+      "passed": true,
+      "detail": "3000 different IDs"
+    },
+    {
+      "name": "Unique descriptions",
+      "passed": true,
+      "detail": "No description appears twice, ignoring case and punctuation"
+    },
+    {
+      "name": "One label per family",
+      "passed": true,
+      "detail": "All wordings of a family share their labels"
+    },
+    {
+      "name": "Every class present",
+      "passed": true,
+      "detail": "Every trade, issue and review order is present"
+    },
+    {
+      "name": "No fixture rows",
+      "passed": true,
+      "detail": "Every row says synthetic_rule"
+    },
+    {
+      "name": "Text length",
+      "passed": true,
+      "detail": "Longest text has 288 characters, limit 1000"
+    },
+    {
+      "name": "No give-away words",
+      "passed": true,
+      "detail": "No trade name and no scenario code in any text"
+    },
+    {
+      "name": "Family counts",
+      "passed": true,
+      "detail": "500 families, 6 wordings each, at least 100 families per trade"
+    },
+    {
+      "name": "Near duplicates",
+      "passed": true,
+      "detail": "Closest pair from different families scores 0.45, limit 0.80"
+    },
+    {
+      "name": "Demo and challenge kept out",
+      "passed": true,
+      "detail": "None of the 25 demo and challenge texts is in the data"
+    },
+    {
+      "name": "Whole families in one part",
+      "passed": true,
+      "detail": "Each family and each text is in one part only"
+    },
+    {
+      "name": "Support in every part",
+      "passed": true,
+      "detail": "At least 15 families of every class in the test part and in each fold"
+    }
+  ]
+}

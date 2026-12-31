@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0",
+  "fixture": false,
+  "word_vs_char": {
+    "trade": {
+      "word": {
+        "candidate": "logreg_word_c2",
+        "macro_f1_mean": 0.5729264506417475,
+        "macro_f1_std": 0.006201103769629632
+      },
+      "char": {
+        "candidate": "logreg_char_c2",
+        "macro_f1_mean": 0.6471153602121751,
+        "macro_f1_std": 0.02035036629514757
+      }
+    },
+    "issue": {
+      "word": {
+        "candidate": "logreg_word_c2",
+        "macro_f1_mean": 0.6833727597548365,
+        "macro_f1_std": 0.02178068237906355
+      },
+      "char": {
+        "candidate": "logreg_char_c2",
+        "macro_f1_mean": 0.7052454679278686,
+        "macro_f1_std": 0.008003629860950944
+      }
+    },
+    "priority": {
+      "word": {
+        "candidate": "logreg_word_c2",
+        "macro_f1_mean": 0.8592592026410399,
+        "macro_f1_std": 0.023683798537287106
+      },
+      "char": {
+        "candidate": "logreg_char_c2",
+        "macro_f1_mean": 0.8402673074499339,
+        "macro_f1_std": 0.011166429654092973
+      }
+    }
+  },
+  "learning_curve": {
+    "task": "trade",
+    "candidate": "forest_leaf3",
+    "points": [
+      {
+        "fraction": 0.2,
+        "families": 80,
+        "rows": 480,
+        "macro_f1_mean": 0.3398035255365699,
+        "macro_f1_std": 0.03872331906396345
+      },
+      {
+        "fraction": 0.4,
+        "families": 160,
+        "rows": 960,
+        "macro_f1_mean": 0.46310566978916434,
+        "macro_f1_std": 0.02197016037030888
+      },
+      {
+        "fraction": 0.6,
+        "families": 240,
+        "rows": 1440,
+        "macro_f1_mean": 0.5457643001625176,
+        "macro_f1_std": 0.010107259564767082
+      },
+      {
+        "fraction": 0.8,
+        "families": 320,
+        "rows": 1920,
+        "macro_f1_mean": 0.6312923573179938,
+        "macro_f1_std": 0.01829235425068312
+      },
+      {
+        "fraction": 1.0,
+        "families": 400,
+        "rows": 2400,
+        "macro_f1_mean": 0.6731897274871861,
+        "macro_f1_std": 0.01723846789639406
+      }
+    ]
+  },
+  "mistakes": {
+    "task": "trade",
+    "candidate": "forest_leaf3",
+    "wrong_rows": 779,
+    "rows": 2400,
+    "pairs": [
+      {
+        "true": "electrical",
+        "predicted": "carpentry",
+        "rows": 74,
+        "families": 38
+      },
+      {
+        "true": "electrical",
+        "predicted": "mechanical",
+        "rows": 73,
+        "families": 29
+      },
+      {
+        "true": "carpentry",
+        "predicted": "electrical",
+        "rows": 55,
+        "families": 29
+      },
+      {
+        "true": "electrical",
+        "predicted": "plumbing",
+        "rows": 54,
+        "families": 21
+      },
+      {
+        "true": "civil",
+        "predicted": "carpentry",
+        "rows": 53,
+        "families": 30
+      },
+      {
+        "true": "electrical",
+        "predicted": "civil",
+        "rows": 44,
+        "families": 21
+      },
+      {
+        "true": "mechanical",
+        "predicted": "electrical",
+        "rows": 44,
+        "families": 23
+      },
+      {
+        "true": "mechanical",
+        "predicted": "carpentry",
+        "rows": 40,
+        "families": 27
+      },
+      {
+        "true": "carpentry",
+        "predicted": "plumbing",
+        "rows": 35,
+        "families": 23
+      },
+      {
+        "true": "carpentry",
+        "predicted": "civil",
+        "rows": 35,
+        "families": 24
+      },
+      {
+        "true": "plumbing",
+        "predicted": "mechanical",
+        "rows": 31,
+        "families": 19
+      },
+      {
+        "true": "civil",
+        "predicted": "electrical",
+        "rows": 31,
+        "families": 21
+      },
+      {
+        "true": "civil",
+        "predicted": "plumbing",
+        "rows": 31,
+        "families": 16
+      },
+      {
+        "true": "mechanical",
+        "predicted": "plumbing",
+        "rows": 30,
+        "families": 16
+      },
+      {
+        "true": "plumbing",
+        "predicted": "electrical",
+        "rows": 30,
+        "families": 20
+      },
+      {
+        "true": "plumbing",
+        "predicted": "carpentry",
+        "rows": 30,
+        "families": 21
+      },
+      {
+        "true": "civil",
+        "predicted": "mechanical",
+        "rows": 25,
+        "families": 12
+      },
+      {
+        "true": "plumbing",
+        "predicted": "civil",
+        "rows": 23,
+        "families": 16
+      },
+      {
+        "true": "carpentry",
+        "predicted": "mechanical",
+        "rows": 21,
+        "families": 14
+      },
+      {
+        "true": "mechanical",
+        "predicted": "civil",
+        "rows": 20,
+        "families": 13
+      }
+    ],
+    "examples": [
+      {
+        "work_order_id": "WO-0264",
+        "description": "It is like a disco by the lift. We tried another lamp & it carried on. Whatever feeeds it wants tightening up. Fitters are here now w/ nothing they can do. Lift doors were adjusted last month.",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.11714092211367903,
+          "mechanical": 0.08493874345755158,
+          "plumbing": 0.11075136299374504,
+          "civil": 0.06164123095942994,
+          "carpentry": 0.6255277404755945
+        }
+      },
+      {
+        "work_order_id": "WO-1443",
+        "description": "Not something to come out specially for. Could you put illuminated exit signs in the corridor behind the partition?",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.13391673221025743,
+          "mechanical": 0.07684724793892096,
+          "plumbing": 0.08903420805949629,
+          "civil": 0.07571135645169927,
+          "carpentry": 0.6244904553396261
+        }
+      },
+      {
+        "work_order_id": "WO-1726",
+        "description": "east wing: 1st floor lighting ccts, trace + sketch. work to 28th",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.09672424226062418,
+          "mechanical": 0.058145275872629736,
+          "plumbing": 0.20446326621392952,
+          "civil": 0.10327617811558074,
+          "carpentry": 0.5373910375372357
+        }
+      },
+      {
+        "work_order_id": "WO-2732",
+        "description": "east wing: oven brkr burnt, wont latch, new one same rating. deliveries turned round",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.14307766032628788,
+          "mechanical": 0.1281559644778554,
+          "plumbing": 0.10109734482947075,
+          "civil": 0.09770543135421728,
+          "carpentry": 0.5299635990121687
+        }
+      },
+      {
+        "work_order_id": "WO-1635",
+        "description": "swap the failed control board on the automatic door. can wait a few days but not past friday. arm, hinges & leaf all move freely",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.3058991901433622,
+          "mechanical": 0.05488446995675344,
+          "plumbing": 0.020136668577480248,
+          "civil": 0.09841445160295442,
+          "carpentry": 0.5206652197194495
+        }
+      },
+      {
+        "work_order_id": "WO-2172",
+        "description": "Run power to the desks by the window. The key handover was moved to the 9th, so that's our new date for this.",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.14938782679341928,
+          "mechanical": 0.11237541357657271,
+          "plumbing": 0.14262457202020518,
+          "civil": 0.08124295392217178,
+          "carpentry": 0.514369233687631
+        }
+      },
+      {
+        "work_order_id": "WO-0939",
+        "description": "We need someone to test the eight sockets in the new partition - it just looks bad, noody is held up.",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.20177507109317758,
+          "mechanical": 0.11415882724959873,
+          "plumbing": 0.09014245745323939,
+          "civil": 0.09069867578000033,
+          "carpentry": 0.5032249684239841
+        }
+      },
+      {
+        "work_order_id": "WO-0725",
+        "description": "main building - check the earth bonding on the incoming pipes. the fire officer's visit is on the 9th and we'd like it finished by then",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.06529281656236968,
+          "mechanical": 0.1425271995373053,
+          "plumbing": 0.22107003934279953,
+          "civil": 0.07089055138450094,
+          "carpentry": 0.5002193931730246
+        }
+      },
+      {
+        "work_order_id": "WO-0797",
+        "description": "Add an opening button on the corridor side of the powered door, unit 3. Has to be done before the school visit on Tuesday.",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.12580426499375333,
+          "mechanical": 0.15340294307818922,
+          "plumbing": 0.056116249455964225,
+          "civil": 0.16728847630032007,
+          "carpentry": 0.497388066171773
+        }
+      },
+      {
+        "work_order_id": "WO-2397",
+        "description": "any chance someone could find the broken connection and get the office liths back on? ceiling grid has no damage. we've promised it for the school visit first thing monday",
+        "true_label": "electrical",
+        "predicted_label": "carpentry",
+        "scores": {
+          "electrical": 0.14290972614640143,
+          "mechanical": 0.10854586568776502,
+          "plumbing": 0.1711269946063963,
+          "civil": 0.09683750639892724,
+          "carpentry": 0.48057990716051
+        }
+      }
+    ]
+  },
+  "easiness": [
+    {
+      "name": "Best single word",
+      "value": 0.24333333333333335,
+      "detail": "Accuracy of one yes-or-no word rule, chosen on the training folds."
+    },
+    {
+      "name": "Most telling word in each order",
+      "value": 0.7095833333333333,
+      "detail": "Accuracy when each order follows its own most one-sided word."
+    },
+    {
+      "name": "Nearest neighbour",
+      "value": 0.27291666666666664,
+      "detail": "Accuracy when each order copies the trade of the closest order in the other folds."
+    },
+    {
+      "name": "Strongest words hidden",
+      "value": 0.49083333333333334,
+      "detail": "Accuracy of forest_leaf3 after hiding the 10 strongest words of each trade and training again."
+    },
+    {
+      "name": "Orders about an asset not seen in training",
+      "value": 0.985,
+      "detail": "Share of held-out orders whose asset is in no training family."
+    },
+    {
+      "name": "Orders with an unseen asset word",
+      "value": 0.27,
+      "detail": "Share of held-out orders with at least one asset word that no training order uses."
+    },
+    {
+      "name": "Accuracy on unseen assets",
+      "value": 0.6738578680203046,
+      "detail": "Accuracy of forest_leaf3 on the 2364 orders whose asset is in no training family."
+    }
+  ]
+}

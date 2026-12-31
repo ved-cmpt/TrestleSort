@@ -1,0 +1,501 @@
+family_id,trade_label,issue_label,priority_label,asset,action,context,ambiguous
+F-0001,civil,replacement,routine,kerb line on road,relay new,unit 7; no date,False
+F-0002,carpentry,inspection,routine,ceiling battens,check fixing,the main building; nobody waiting,False
+F-0003,civil,replacement,scheduled,access ramp,rebuild,"the old building; council visit, Thursday",False
+F-0004,mechanical,inspection,scheduled,fan bearing noise,listen and measure,"block D; keys, Wednesday",False
+F-0005,plumbing,inspection,routine,sewer smell in stairwell,trace,block D; when there's a gap,False
+F-0006,mechanical,replacement,expedited,compressor filter and oil,change,the main building; packing crew stood,False
+F-0007,carpentry,replacement,routine,broken skirting,swap,the east wing; can work round it,False
+F-0008,plumbing,repair,scheduled,leaking valve joint,tighten,"the main building; fire officer, the end of the week",False
+F-0009,plumbing,inspection,routine,main stop valve,locate and test,block D; general list,False
+F-0010,mechanical,installation,routine,belt tensioner,add,"unit 7; after handover, any time",False
+F-0011,carpentry,inspection,routine,damp frame,check,unit 3; still running,True
+F-0012,electrical,installation,expedited,extra panel meter,add,block A; work stopped,False
+F-0013,plumbing,installation,routine,pressure regulator,add,the main building; nothing stopped,False
+F-0014,carpentry,replacement,routine,rotten deck boards,swap,the old building; way round it in place,False
+F-0015,electrical,repair,routine,socket with burnt wire,make good,unit 3; next visit,False
+F-0016,electrical,inspection,routine,heater element,resistance test,block D; no deadline,False
+F-0017,plumbing,replacement,scheduled,outdoor hose tap,swap,"the north building; open day, Tuesday",False
+F-0018,electrical,installation,scheduled,truck charger point,add,"the main building; tenant walk, the 21st",False
+F-0019,carpentry,installation,expedited,shuttering for steps,build,the main building; can't carry on,True
+F-0020,carpentry,installation,routine,shelf over desks,add,the east wing; odd jobs list,False
+F-0021,plumbing,replacement,routine,drain pump pipework,swap,the east wing; no hurry,False
+F-0022,carpentry,inspection,routine,wobbling partition,check fixing,the south building; low on list,False
+F-0023,civil,installation,scheduled,soakaway,add,"unit 3; council visit, the 28th",False
+F-0024,carpentry,installation,routine,office partition,add,the south building; quiet time ok,False
+F-0025,plumbing,replacement,routine,shower tray,swap,the west wing; not waiting any more,False
+F-0026,mechanical,installation,expedited,transfer pump,add,the south building; 2 men sat waiting,False
+F-0027,civil,inspection,routine,new paving before use,check,the old building; take your time,False
+F-0028,civil,inspection,routine,leaning retaining wall,check,unit 3; not in the way,False
+F-0029,carpentry,repair,scheduled,loose stair nosing,refix,"unit 7; council visit, the 9th",False
+F-0030,civil,replacement,routine,manhole frame and lid in path,swap,the south building; slow day job,False
+F-0031,mechanical,replacement,routine,mixer gearbox,swap,the old building; line ok,False
+F-0032,carpentry,installation,routine,loft ladder and hatch,add,the main building; no deadline given,False
+F-0033,civil,repair,scheduled,wall pointing,repoint,"block A; photos, the end of the month",False
+F-0034,electrical,replacement,routine,light switch,swap,block A; not stopping anyone,False
+F-0035,plumbing,repair,expedited,leaking kitchen tap,reseal,unit 3; shift sent home,False
+F-0036,mechanical,inspection,routine,compressor run time,check,unit 3; sometime,False
+F-0037,civil,installation,scheduled,gravel path,add,"block A; council visit, the 28th",False
+F-0038,plumbing,inspection,scheduled,internal downpipe,check,"the old building; new team, the 28th",False
+F-0039,mechanical,repair,routine,split duct seam,patch,the west wing; can wait its turn,False
+F-0040,plumbing,repair,routine,joint at pump,remake,unit 3; can manage,True
+F-0041,plumbing,repair,scheduled,heater pipework weep,reseal,"the north building; snag walk, next Tuesday",False
+F-0042,electrical,replacement,expedited,wall heater,swap,the old building; at a standstill,False
+F-0043,electrical,installation,routine,spare breaker way,add,unit 3; used to it by now,False
+F-0044,civil,inspection,routine,car park surface,survey,unit 3; back to normal,False
+F-0045,mechanical,installation,expedited,auto greaser,add,block A; tilers waiting on site,False
+F-0046,mechanical,replacement,expedited,cooler fan motor,swap,the north building; all on hold,True
+F-0047,civil,repair,routine,displaced kerb,reset,unit 3; as it comes,False
+F-0048,carpentry,replacement,scheduled,rotten outside door frame,swap,"the old building; landlord, Friday noon",False
+F-0049,electrical,replacement,expedited,fan speed controller,swap,block D; nothing moving,True
+F-0050,carpentry,installation,routine,workbench,build,unit 3; with next job,False
+F-0051,civil,installation,expedited,tactile paving,add,the north building; line down since 7,False
+F-0052,civil,repair,routine,concrete step,rebuild nosing,block A; date dropped,False
+F-0053,electrical,repair,routine,panel cooling fan wire,reconnect,block A; rarely used area,False
+F-0054,plumbing,inspection,routine,toilet flush water use,test,unit 3; free hour job,False
+F-0055,plumbing,repair,routine,cistern overflow,adjust float,the east wing; no special trip,False
+F-0056,electrical,installation,routine,gate intercom cable,add,block A; team carrying on,False
+F-0057,electrical,installation,routine,canopy lights,add,"the old building; cosmetic, not held up",False
+F-0058,electrical,replacement,scheduled,motor starter coil unit,swap,"the south building; photos, the 9th",False
+F-0059,civil,installation,routine,wheelchair landing,form,the north building; bottom of pile,False
+F-0060,electrical,repair,scheduled,heater thermostat wiring,tighten,"the main building; audit, Wednesday",False
+F-0061,civil,installation,routine,surface channel,add,"the old building; visit done, no hurry",False
+F-0062,electrical,repair,scheduled,conveyor stop button,reconnect,"block D; first night shift, Wednesday",False
+F-0063,civil,replacement,routine,broken floor slab bay,break out,the east wing; your choice when,False
+F-0064,civil,installation,routine,bin store base,add,unit 7; orders going out ok,False
+F-0065,electrical,replacement,scheduled,door operator controller,swap,"block A; snag walk, Friday",False
+F-0066,civil,replacement,routine,drain chamber ring,swap,the old building; lived with it for a year,False
+F-0067,carpentry,repair,routine,stuck window,ease,the north building; same trip as others,False
+F-0068,plumbing,inspection,scheduled,overnight water use,read meter,"the north building; training, Thursday",False
+F-0069,mechanical,installation,scheduled,conveyor extension,add section,"block D; site mtg, the end of the week",False
+F-0070,plumbing,installation,routine,condensate drain,add,unit 3; nobody stuck,False
+F-0071,mechanical,replacement,scheduled,leveller ram,swap,"unit 7; furniture, the 21st",False
+F-0072,electrical,inspection,routine,washroom sockets,polarity test,the west wing; between jobs,False
+F-0073,carpentry,replacement,routine,collapsed shelving,rebuild,block D; logging only,False
+F-0074,plumbing,repair,scheduled,dripping shower head,descale,"the north building; photos, the 28th",False
+F-0075,carpentry,repair,routine,sticking office door,plane,the east wing; no date,False
+F-0076,carpentry,repair,scheduled,rotten frame foot,splice,"the north building; snag walk, the 28th",False
+F-0077,mechanical,repair,routine,hoist chain jumping,clean and adjust,the main building; nobody waiting,False
+F-0078,plumbing,repair,routine,blocked sink,clear,the west wing; when there's a gap,False
+F-0079,civil,replacement,routine,sunken yard slab,break out,block D; can work round it,False
+F-0080,carpentry,inspection,routine,floorboards,check,the east wing; general list,False
+F-0081,carpentry,repair,expedited,lifted deck board,refix,the old building; 6 people idle,False
+F-0082,civil,inspection,expedited,concrete slab after leak,check,block D; loading halted,False
+F-0083,electrical,replacement,scheduled,pump starter,swap,"the main building; school visit, the end of the week",False
+F-0084,electrical,replacement,routine,alarm panel batteries,swap,"block A; after handover, any time",False
+F-0085,civil,repair,expedited,slab edge at doorway,patch,the east wing; painters can't start,True
+F-0086,plumbing,installation,scheduled,valve on hose line,add,"block A; landlord, the 21st",False
+F-0087,civil,inspection,scheduled,asphalt edge,condition check,"unit 7; sign off, the 14th",False
+F-0088,plumbing,installation,routine,pump strainer,add,the main building; still running,False
+F-0089,civil,replacement,routine,collapsed storm drain,dig up and relay,the old building; nothing stopped,True
+F-0090,electrical,replacement,routine,main isolator,swap,the north building; way round it in place,False
+F-0091,civil,inspection,routine,trench sides,check,the old building; next visit,False
+F-0092,electrical,installation,expedited,stockroom light switch,add,block A; stopped now,False
+F-0093,electrical,inspection,routine,cable on the roof,check condition,unit 7; no deadline,False
+F-0094,electrical,replacement,routine,distribution board cover,swap,block D; odd jobs list,False
+F-0095,electrical,replacement,routine,yard lamp head,swap,the old building; no hurry,False
+F-0096,civil,replacement,expedited,manhole cover,swap,the old building; gang idle,False
+F-0097,electrical,inspection,expedited,warm panel,thermal check,the south building; no orders going out,False
+F-0098,electrical,replacement,expedited,broken outlets,swap,the north building; team idle today,False
+F-0099,plumbing,inspection,routine,slow drain,camera survey,the main building; low on list,False
+F-0100,civil,repair,routine,honeycombed concrete,make good,block D; quiet time ok,True
+F-0101,carpentry,repair,routine,worktop edge,reglue,the east wing; not waiting any more,False
+F-0102,mechanical,replacement,routine,pump and motor set,swap,the west wing; take your time,False
+F-0103,electrical,installation,routine,floor box,add,unit 7; not in the way,False
+F-0104,mechanical,replacement,scheduled,supply fan belts,swap,"the main building; furniture, Tuesday",False
+F-0105,carpentry,repair,routine,squeaky stair,wedge,the south building; slow day job,False
+F-0106,electrical,replacement,routine,outdoor socket,swap,the main building; line ok,False
+F-0107,civil,replacement,routine,machine base,break out and recast,the east wing; no deadline given,False
+F-0108,civil,repair,scheduled,paving over tree root,relevel,"unit 7; council visit, the 9th",False
+F-0109,civil,inspection,routine,pump plinth,check for cracks,block A; not stopping anyone,False
+F-0110,mechanical,repair,routine,bagging machine chute,straighten,the west wing; sometime,False
+F-0111,electrical,repair,routine,yard light timer,adjust,the main building; can wait its turn,False
+F-0112,mechanical,replacement,routine,hoist chain,swap,unit 7; can manage,False
+F-0113,carpentry,inspection,routine,kitchen units,survey,the east wing; used to it by now,False
+F-0114,electrical,inspection,expedited,motor overload trips,check settings,the west wing; work broken off,False
+F-0115,carpentry,installation,scheduled,window trim,add,"block A; school visit, Monday",False
+F-0116,plumbing,repair,routine,low water pressure at sink,clean strainer,the south building; back to normal,False
+F-0117,carpentry,replacement,routine,wooden threshold,swap,the east wing; as it comes,False
+F-0118,mechanical,replacement,routine,conveyor motor gearbox,swap,the north building; with next job,False
+F-0119,plumbing,replacement,routine,backflow preventer,swap,unit 3; date dropped,False
+F-0120,plumbing,installation,scheduled,second water heater,add,"the west wing; tenant walk, the 9th",False
+F-0121,carpentry,replacement,routine,cabinet doors,swap,the west wing; rarely used area,False
+F-0122,civil,replacement,routine,failed asphalt patch,resurface,block A; free hour job,False
+F-0123,plumbing,replacement,scheduled,toilet,swap,"the main building; audit, Thursday",False
+F-0124,carpentry,repair,scheduled,gap in partition,fill,"unit 3; new team, Thursday",False
+F-0125,carpentry,repair,scheduled,loose deck step,refix,"the north building; lease end, Monday morning",False
+F-0126,electrical,repair,routine,dim emergency light,clean and reset,the west wing; no special trip,False
+F-0127,electrical,repair,scheduled,barrier control cable,splice,"unit 7; new team, next Tuesday",False
+F-0128,plumbing,inspection,expedited,heater pressure valve,test,the west wing; stuck till done,False
+F-0129,plumbing,replacement,expedited,non-return valve,swap,block D; class turned away,True
+F-0130,civil,repair,routine,concrete floor holes,fill,the west wing; team carrying on,False
+F-0131,mechanical,replacement,routine,damper linkage,swap,"the west wing; cosmetic, not held up",False
+F-0132,carpentry,replacement,expedited,partition panel,swap,the east wing; goods in closed,False
+F-0133,carpentry,replacement,routine,stair tread,swap,the main building; bottom of pile,False
+F-0134,electrical,repair,scheduled,alarm sounder,rewire,"the main building; L2 handover, the 28th",False
+F-0135,carpentry,inspection,routine,stair handrail fixing,check,"the east wing; visit done, no hurry",False
+F-0136,electrical,inspection,scheduled,conveyor supply,measure voltage,"the north building; insurer visit, the 9th",False
+F-0137,civil,inspection,scheduled,gully and storm drain levels,survey,"the south building; evac practice, Monday morning",False
+F-0138,electrical,installation,scheduled,corridor sensor,add,"unit 7; snag walk, Friday noon",False
+F-0139,carpentry,installation,expedited,partition in store,build,the east wing; 3 crews waiting now,False
+F-0140,plumbing,inspection,routine,dead legs,survey,the old building; your choice when,False
+F-0141,mechanical,repair,scheduled,machine guard,refix,"block A; furniture, the 28th",False
+F-0142,plumbing,installation,routine,outside tap,add,block D; orders going out ok,False
+F-0143,electrical,repair,routine,conveyor sensor wiring,reconnect,block A; lived with it for a year,False
+F-0144,mechanical,inspection,routine,pump vibration,measure,unit 3; same trip as others,False
+F-0145,carpentry,installation,scheduled,temporary hoarding,build,"unit 3; snag walk, Monday morning",False
+F-0146,mechanical,repair,routine,sticking hoist trolley,clean and free,unit 7; nobody stuck,False
+F-0147,electrical,installation,routine,sump level alarm,add,the north building; between jobs,False
+F-0148,civil,replacement,scheduled,cracked concrete path,relay,"unit 3; training, Friday",False
+F-0149,civil,installation,routine,drain gully in yard,add,unit 3; logging only,False
+F-0150,mechanical,replacement,routine,extract fan belt,swap,the south building; no date,False
+F-0151,electrical,repair,expedited,fan starter lead,reconnect,the old building; crew in canteen,True
+F-0152,civil,repair,expedited,asphalt round cover,patch,the main building; area shut,False
+F-0153,mechanical,inspection,routine,cooling tower gearbox,check oil,block A; nobody waiting,False
+F-0154,mechanical,repair,routine,air handler drive,realign,block D; when there's a gap,False
+F-0155,civil,installation,routine,lighting column footings,form,the old building; can work round it,True
+F-0156,mechanical,inspection,scheduled,workshop hoist,yearly check,"block A; stock count, the 9th",False
+F-0157,carpentry,inspection,scheduled,loose boxing,check,"the west wing; snag walk, the 28th",False
+F-0158,mechanical,inspection,routine,air compressor service check,check,the east wing; general list,False
+F-0159,mechanical,repair,scheduled,duct support,rehang,"the west wing; keys, the 14th",False
+F-0160,plumbing,inspection,scheduled,running cistern,find out why,"unit 3; insurer visit, the end of the month",False
+F-0161,mechanical,installation,routine,anti-vibration mounts,add,"block D; after handover, any time",False
+F-0162,civil,installation,routine,path to car park,lay,unit 7; still running,False
+F-0163,electrical,repair,expedited,cabinet earth strap,reattach,the main building; nothing in or out,False
+F-0164,carpentry,replacement,routine,handrail length,swap,unit 3; nothing stopped,False
+F-0165,civil,replacement,expedited,car park surface,resurface,unit 3; shift can't start,False
+F-0166,carpentry,installation,routine,sink cupboard,build,the east wing; way round it in place,False
+F-0167,civil,inspection,scheduled,concrete strength,rebound test,"unit 3; L2 handover, next Wednesday",False
+F-0168,plumbing,repair,scheduled,toilet flush handle,adjust,"the west wing; L2 handover, Monday",False
+F-0169,plumbing,repair,routine,blocked floor drain,clear,block A; next visit,False
+F-0170,electrical,installation,routine,pump isolator,add,the south building; no deadline,False
+F-0171,carpentry,inspection,expedited,partition for shelves,check strength,"the main building; m/c off, 4 people idle",False
+F-0172,civil,replacement,expedited,channel gratings,swap,unit 7; stuck,False
+F-0173,civil,inspection,expedited,footing depth,trial pit,the main building; halted since 10,False
+F-0174,electrical,repair,expedited,flickering light,re-terminate,the old building; fitters stood,False
+F-0175,electrical,inspection,routine,buried cables,trace and mark,the old building; odd jobs list,False
+F-0176,carpentry,inspection,routine,cabinet doors alignment,check,unit 7; no hurry,False
+F-0177,electrical,replacement,scheduled,old fuse board,swap,"the main building; photos, Monday",False
+F-0178,carpentry,installation,routine,timber deck,build,the old building; low on list,False
+F-0179,mechanical,installation,scheduled,kitchen extract fan,add,"block D; training, the 28th",False
+F-0180,civil,repair,scheduled,loose pavers,relay,"block D; snag walk, Friday noon",False
+F-0181,civil,replacement,scheduled,broken gully grating,swap,"the main building; sign off, Thursday",False
+F-0182,mechanical,installation,scheduled,circulation pump standby,add pump set,"the south building; school visit, Friday",True
+F-0183,civil,installation,scheduled,asphalt to parking bays,lay,"block A; landlord, next Tuesday",False
+F-0184,mechanical,repair,routine,noisy extract fan,tighten and balance,the west wing; quiet time ok,False
+F-0185,civil,repair,routine,ramp surface,resurface patch,the south building; not waiting any more,False
+F-0186,civil,inspection,scheduled,ponding,check falls,"unit 3; site mtg, the end of the month",False
+F-0187,carpentry,inspection,scheduled,gate sag,measure,"unit 7; sign off, Monday",False
+F-0188,electrical,repair,routine,outside light water,dry and seal,the north building; take your time,False
+F-0189,carpentry,replacement,expedited,bench slats,swap,the main building; job dead till then,False
+F-0190,electrical,inspection,scheduled,emergency lights,duration test,"block D; client demo, Thursday",False
+F-0191,carpentry,repair,scheduled,hole in partition,patch,"the south building; furniture, Tuesday",False
+F-0192,mechanical,inspection,routine,damper actuator travel,check,unit 7; not in the way,False
+F-0193,carpentry,replacement,expedited,warped door,swap,the west wing; team told to stay home,False
+F-0194,mechanical,replacement,routine,worn compressor,swap,the west wing; slow day job,False
+F-0195,plumbing,replacement,routine,leaking valve,swap,block D; line ok,False
+F-0196,civil,repair,routine,pump base corner,build up,the west wing; no deadline given,True
+F-0197,plumbing,repair,scheduled,urinal flush,unblock,"block D; L2 handover, Wednesday",False
+F-0198,plumbing,replacement,routine,toilet seat and flush valve,swap,the old building; not stopping anyone,False
+F-0199,mechanical,repair,expedited,cooler fan blade,straighten,block A; deliveries turned round,False
+F-0200,electrical,inspection,routine,outside lights,check,the south building; sometime,False
+F-0201,plumbing,installation,routine,new heater pipework,connect,the west wing; can wait its turn,False
+F-0202,carpentry,installation,routine,pipe boxing,build,block D; can manage,False
+F-0203,civil,replacement,routine,cracked kerbs,swap,unit 3; used to it by now,False
+F-0204,plumbing,installation,routine,eyewash,add,block A; back to normal,False
+F-0205,mechanical,inspection,routine,air filters,check loading,the north building; as it comes,False
+F-0206,electrical,installation,scheduled,presence sensor,add,"the west wing; lease end, next Wednesday",False
+F-0207,mechanical,inspection,routine,damper positions,record,the old building; with next job,False
+F-0208,plumbing,replacement,routine,sink trap,swap,the north building; date dropped,False
+F-0209,mechanical,repair,scheduled,lift table creep,bleed and top up,"the old building; keys, Tuesday",False
+F-0210,electrical,replacement,scheduled,emergency light,swap,"block D; open day, Thursday",False
+F-0211,electrical,repair,routine,floor box wiring,dry out and remake,the south building; rarely used area,False
+F-0212,plumbing,installation,routine,backflow preventer,add,the old building; free hour job,False
+F-0213,electrical,inspection,routine,rcd test,test,unit 7; no special trip,False
+F-0214,mechanical,inspection,routine,shaft alignment,laser check,the east wing; team carrying on,False
+F-0215,electrical,inspection,routine,sockets in new partition,test,"the old building; cosmetic, not held up",False
+F-0216,mechanical,inspection,expedited,drive belts,check,the old building; everyone waiting,False
+F-0217,plumbing,repair,routine,knocking pipes,secure,the main building; bottom of pile,False
+F-0218,civil,replacement,expedited,cracked paving slabs,swap,block A; contractor off site,False
+F-0219,electrical,repair,routine,sump float wiring,mend,"the south building; visit done, no hurry",False
+F-0220,carpentry,installation,routine,threshold strip at doors,add,block A; your choice when,False
+F-0221,plumbing,installation,routine,wash-down gully,add,the north building; orders going out ok,False
+F-0222,carpentry,inspection,scheduled,stair treads,check,"the south building; photos, Monday morning",False
+F-0223,civil,replacement,scheduled,rotten retaining wall,rebuild,"unit 3; council visit, the 9th",False
+F-0224,civil,inspection,routine,storm channel silt,check,the south building; lived with it for a year,False
+F-0225,plumbing,repair,routine,slow basin waste,clean,the old building; same trip as others,False
+F-0226,civil,repair,expedited,sunken gully,raise,the south building; no boxes out today,False
+F-0227,carpentry,repair,expedited,formwork leaking,seal,the north building; whole job parked,True
+F-0228,carpentry,inspection,routine,bowed shelving,assess,the east wing; nobody stuck,False
+F-0229,mechanical,inspection,expedited,extract fan noise,check,the north building; crane hired + idle,False
+F-0230,electrical,inspection,expedited,door operator control,read fault log,the south building; kitchen closed today,True
+F-0231,carpentry,installation,routine,skirting,add,the old building; between jobs,False
+F-0232,electrical,repair,scheduled,conduit,refix,"unit 3; new team, the 28th",False
+F-0233,plumbing,inspection,routine,dripping taps count,check,block A; logging only,False
+F-0234,electrical,repair,scheduled,dead office lights,trace and fix,"block D; school visit, Monday morning",False
+F-0235,carpentry,installation,routine,stair handrail,add,the north building; no date,False
+F-0236,civil,repair,scheduled,yard slab joints,reseal,"the north building; landlord, Monday",False
+F-0237,mechanical,repair,routine,stiff conveyor bearing,grease,the south building; nobody waiting,False
+F-0238,civil,installation,routine,retaining edge for planter,build,the old building; when there's a gap,False
+F-0239,plumbing,installation,scheduled,shower drain pump pipe,add,"block D; landlord, Wednesday",False
+F-0240,carpentry,replacement,routine,formwork ply,re-sheet,the main building; can work round it,False
+F-0241,carpentry,installation,routine,bench seating,build,block D; general list,False
+F-0242,civil,installation,scheduled,service trench,dig and backfill,"the south building; training, the end of the month",True
+F-0243,carpentry,inspection,routine,cupboard locks and doors,check,"unit 7; after handover, any time",False
+F-0244,electrical,installation,routine,compressor supply,add,the north building; still running,False
+F-0245,plumbing,inspection,routine,weeping pump flange,monitor,block D; nothing stopped,True
+F-0246,electrical,repair,routine,air handler panel,tighten neutral,unit 3; way round it in place,False
+F-0247,mechanical,inspection,routine,fan blades,look for cracks,unit 7; next visit,False
+F-0248,civil,installation,expedited,road crossing duct,lay,the north building; nobody can get on,True
+F-0249,plumbing,replacement,routine,seized stop valve,swap,unit 3; no deadline,False
+F-0250,plumbing,repair,expedited,loose toilet pan,refix,the old building; operators idle,False
+F-0251,carpentry,repair,routine,access panel,refit catch,the south building; odd jobs list,False
+F-0252,mechanical,replacement,scheduled,guard mesh,swap,"block D; lease end, Wednesday",False
+F-0253,electrical,installation,scheduled,desk sockets,add,"the old building; keys, the 9th",False
+F-0254,mechanical,repair,expedited,shutter drive chain,refit,unit 3; no work happening,True
+F-0255,carpentry,replacement,scheduled,deck stairs,rebuild,"block D; audit, Friday",False
+F-0256,electrical,replacement,routine,sump float switch,swap,the east wing; no hurry,True
+F-0257,electrical,repair,scheduled,sagging cable tray,re-support,"the south building; furniture, the 14th",False
+F-0258,electrical,replacement,expedited,motion sensors,swap,the north building; packing crew stood,False
+F-0259,electrical,inspection,routine,generator changeover,test,the main building; low on list,False
+F-0260,mechanical,replacement,routine,conveyor bearing,swap,unit 3; quiet time ok,False
+F-0261,civil,repair,routine,verge ruts,level,the north building; not waiting any more,False
+F-0262,civil,repair,scheduled,eroded bank,make up,"unit 3; evac practice, Friday noon",False
+F-0263,mechanical,installation,scheduled,standby compressor,add,"block D; fire officer, next Wednesday",False
+F-0264,carpentry,repair,scheduled,scuffed counter front,patch,"the east wing; photos, next Wednesday",False
+F-0265,mechanical,installation,routine,second conveyor,add,the main building; take your time,False
+F-0266,civil,installation,routine,bollards,add,unit 7; not in the way,False
+F-0267,electrical,inspection,routine,nicked cable in trench,assess,block A; slow day job,False
+F-0268,mechanical,replacement,scheduled,hoist hook,swap,"block A; snag walk, the end of the month",False
+F-0269,carpentry,inspection,expedited,window frames,check for rot,unit 3; work stopped,False
+F-0270,mechanical,installation,scheduled,air dryer,add,"the main building; fire officer, the end of the week",False
+F-0271,carpentry,replacement,scheduled,door handles and lock,swap,"the old building; snag walk, Wednesday",False
+F-0272,carpentry,repair,routine,door off its hinge,rehang,block A; line ok,False
+F-0273,civil,repair,routine,cracked path concrete,fill,the north building; no deadline given,False
+F-0274,civil,replacement,routine,rubber speed hump,swap,the south building; not stopping anyone,False
+F-0275,civil,inspection,routine,retaining wall drainage,check,the south building; sometime,False
+F-0276,mechanical,installation,scheduled,paint store extract fan,add,"unit 7; L2 handover, the end of the month",False
+F-0277,carpentry,inspection,routine,deck fixings,check,the south building; can wait its turn,False
+F-0278,carpentry,installation,scheduled,door to new office,hang,"the north building; evac practice, the end of the week",False
+F-0279,civil,installation,routine,fence post bases,form,the old building; can manage,False
+F-0280,carpentry,replacement,expedited,door frame,swap,the old building; can't carry on,False
+F-0281,civil,installation,routine,tank bund,build,block A; used to it by now,False
+F-0282,carpentry,repair,routine,bulged formwork,re-prop,unit 3; back to normal,True
+F-0283,mechanical,repair,routine,heating pump coupling,re-align,block A; as it comes,False
+F-0284,mechanical,inspection,expedited,pump bearing temperature,measure,the west wing; 2 men sat waiting,False
+F-0285,electrical,installation,routine,spare circuit for ovens,add,unit 3; with next job,False
+F-0286,carpentry,repair,scheduled,loose hinge,refix,"the main building; fire officer, the end of the week",False
+F-0287,plumbing,installation,routine,second sink,add,the south building; date dropped,False
+F-0288,carpentry,inspection,scheduled,fire door gaps,measure,"the west wing; school visit, the 28th",False
+F-0289,electrical,inspection,routine,pump motor supply,measure,the west wing; rarely used area,True
+F-0290,mechanical,replacement,routine,duct flexible connector,swap,the south building; free hour job,False
+F-0291,carpentry,repair,scheduled,split door frame,glue and screw,"unit 7; opening, the end of the month",False
+F-0292,electrical,installation,routine,exit signs,add,the old building; no special trip,False
+F-0293,carpentry,replacement,scheduled,wet plasterboard,swap,"the west wing; new team, the end of the week",True
+F-0294,plumbing,installation,scheduled,drinking fountain,add,"the old building; audit, the 28th",False
+F-0295,mechanical,installation,expedited,shutter motor drive,add,unit 3; shift sent home,True
+F-0296,civil,inspection,routine,kerb heights,measure,unit 3; team carrying on,False
+F-0297,plumbing,installation,scheduled,grease trap,add,"the north building; sign off, the 14th",False
+F-0298,mechanical,repair,scheduled,stuck damper,free,"block A; snag walk, Friday",False
+F-0299,mechanical,replacement,routine,air filters,swap,"unit 3; cosmetic, not held up",False
+F-0300,civil,repair,routine,sunken trench,top up,block A; bottom of pile,False
+F-0301,civil,repair,expedited,wall coping,rebed,block D; at a standstill,False
+F-0302,plumbing,inspection,scheduled,drain before works,check,"block D; site mtg, Friday noon",False
+F-0303,plumbing,inspection,routine,roof tank,look inside,"the old building; visit done, no hurry",False
+F-0304,carpentry,installation,routine,window boards,add,the west wing; your choice when,False
+F-0305,civil,repair,routine,cracked ramp,inject,the north building; orders going out ok,False
+F-0306,civil,replacement,scheduled,soft ground,dig out,"unit 7; school visit, the end of the month",False
+F-0307,plumbing,inspection,expedited,leak under sink,find source,the old building; tilers waiting on site,False
+F-0308,carpentry,replacement,expedited,formwork props and panels,swap,block D; all on hold,True
+F-0309,plumbing,installation,expedited,toilet in site office,add,the old building; nothing moving,False
+F-0310,carpentry,inspection,scheduled,roof timbers,check,"unit 7; open day, Friday noon",False
+F-0311,plumbing,installation,routine,branch isolation valve,add,the old building; lived with it for a year,False
+F-0312,electrical,installation,scheduled,cable tray,extend,"the main building; lease end, the 9th",False
+F-0313,plumbing,replacement,scheduled,water filter housing,swap,"the north building; photos, the 9th",False
+F-0314,civil,repair,routine,pothole,patch,unit 7; same trip as others,False
+F-0315,plumbing,installation,expedited,water sub meter,add,the east wing; line down since 7,False
+F-0316,plumbing,installation,routine,dishwasher waste and feed,add,block A; nobody stuck,False
+F-0317,civil,repair,scheduled,loose kerb,rebed,"the main building; stock count, the end of the month",False
+F-0318,electrical,inspection,scheduled,earth bonding,continuity check,"the main building; fire officer, the 9th",False
+F-0319,mechanical,repair,routine,seized conveyor roller,free and regrease,the west wing; between jobs,False
+F-0320,plumbing,inspection,routine,top floor pressure,measure,the west wing; logging only,False
+F-0321,plumbing,repair,expedited,water heater leak at valve,tighten,block D; 6 people idle,False
+F-0322,electrical,inspection,scheduled,alarm panel fault light,check,"the west wing; school visit, next Tuesday",False
+F-0323,carpentry,repair,routine,window that won't close,ease,the east wing; no date,False
+F-0324,carpentry,repair,routine,loose skirting,refix,the north building; nobody waiting,False
+F-0325,mechanical,repair,routine,air line leak,seal,block D; when there's a gap,False
+F-0326,mechanical,replacement,routine,bent rollers,swap,the south building; can work round it,False
+F-0327,plumbing,repair,routine,leaking drain pipe joint,reseal,the north building; general list,False
+F-0328,plumbing,replacement,scheduled,mixer tap,swap,"the south building; insurer visit, the 9th",False
+F-0329,civil,repair,scheduled,washed out path,make up,"the south building; tenant walk, next Tuesday",False
+F-0330,plumbing,replacement,routine,flexible hoses,swap,"the west wing; after handover, any time",False
+F-0331,mechanical,repair,expedited,rubbing fan,re-centre,the main building; loading halted,False
+F-0332,mechanical,installation,routine,bearing guards,add,the west wing; still running,False
+F-0333,electrical,replacement,routine,trace heating,swap,the south building; nothing stopped,False
+F-0334,civil,repair,routine,channel drain surround,patch,block A; way round it in place,True
+F-0335,mechanical,inspection,scheduled,air handler belt guard gap,check,"unit 3; furniture, Tuesday",False
+F-0336,plumbing,repair,routine,dripping tap,new washer,block A; next visit,False
+F-0337,civil,installation,routine,trench for cable,dig,unit 3; no deadline,True
+F-0338,mechanical,repair,scheduled,slipping belt,re-tension,"the north building; photos, Monday",False
+F-0339,plumbing,installation,routine,bottle filler,add,block D; odd jobs list,False
+F-0340,civil,replacement,routine,concrete steps,rebuild,unit 3; no hurry,False
+F-0341,civil,installation,scheduled,slab for generator,cast,"the old building; photos, Friday noon",False
+F-0342,civil,repair,routine,rocking manhole frame,re-bed,the main building; low on list,False
+F-0343,carpentry,installation,scheduled,reception counter,build,"the old building; fire officer, the 28th",False
+F-0344,mechanical,repair,scheduled,pump gland,re-pack,"the main building; insurer visit, the end of the week",True
+F-0345,plumbing,installation,scheduled,leak detector valve,add,"the north building; opening, the 21st",False
+F-0346,plumbing,replacement,routine,kitchen sink,swap,block D; quiet time ok,False
+F-0347,plumbing,replacement,scheduled,cracked basin,swap,"the west wing; sign off, next Wednesday",False
+F-0348,electrical,installation,routine,aisle lighting,add,unit 3; not waiting any more,False
+F-0349,carpentry,installation,scheduled,handrail on deck,add,"block A; office move, Monday morning",False
+F-0350,carpentry,installation,routine,cupboard in classroom,build,block D; take your time,False
+F-0351,mechanical,installation,expedited,exhaust damper,add,the south building; painters can't start,False
+F-0352,carpentry,installation,routine,ceiling hatch,add,the old building; not in the way,False
+F-0353,mechanical,replacement,scheduled,pump motor bearing,swap,"unit 3; landlord, Friday noon",False
+F-0354,plumbing,replacement,expedited,water heater valve set,swap,unit 7; stopped now,False
+F-0355,carpentry,inspection,routine,outside stairs timber,check for rot,unit 7; slow day job,False
+F-0356,electrical,repair,routine,hanging light fitting,refix,unit 7; line ok,False
+F-0357,mechanical,replacement,expedited,pump shaft seal,swap,the south building; gang idle,True
+F-0358,civil,inspection,routine,threshold settlement,check slab,unit 3; no deadline given,True
+F-0359,mechanical,installation,routine,chain hoist,add,the east wing; not stopping anyone,False
+F-0360,civil,installation,routine,low retaining wall,build,the main building; sometime,False
+F-0361,plumbing,repair,routine,loose pipe bracket,refix,unit 7; can wait its turn,False
+F-0362,plumbing,inspection,routine,pipe noise,find cause,block D; can manage,False
+F-0363,carpentry,inspection,routine,timber deck,check for rot,block A; used to it by now,False
+F-0364,carpentry,replacement,scheduled,worktop,swap,"the east wing; L2 handover, next Wednesday",False
+F-0365,carpentry,repair,routine,broken shelf bracket,refix,block D; back to normal,False
+F-0366,mechanical,installation,routine,pallet lift table,add,the west wing; as it comes,False
+F-0367,civil,inspection,scheduled,slab crack,monitor,"unit 7; keys, Thursday",False
+F-0368,carpentry,repair,routine,jammed drawer,adjust runner,the west wing; with next job,False
+F-0369,plumbing,inspection,routine,shower temperatures,check,the main building; date dropped,False
+F-0370,electrical,inspection,scheduled,light circuit for rewire,survey,"the east wing; site mtg, the 28th",False
+F-0371,carpentry,repair,routine,sagging shelf,brace,the north building; rarely used area,False
+F-0372,electrical,inspection,routine,tripping breaker,find cause,the west wing; free hour job,False
+F-0373,mechanical,installation,routine,office air conditioner,add,unit 3; no special trip,False
+F-0374,civil,installation,scheduled,anchor blocks for canopy,cast,"the south building; audit, next Tuesday",False
+F-0375,civil,inspection,routine,trench backfill,compaction test,the north building; team carrying on,False
+F-0376,plumbing,replacement,expedited,shower valve,swap,the south building; no orders going out,False
+F-0377,electrical,installation,scheduled,door operator wiring,add push pad,"unit 3; school visit, Tuesday",False
+F-0378,electrical,repair,routine,chafed door operator cable,mend,"the old building; cosmetic, not held up",False
+F-0379,carpentry,installation,scheduled,footing shutters,build,"unit 7; keys, Friday",True
+F-0380,mechanical,inspection,scheduled,gearbox oil,sample,"the west wing; lease end, Wednesday",False
+F-0381,electrical,replacement,routine,broken socket,swap,the west wing; bottom of pile,False
+F-0382,mechanical,inspection,routine,hoist brake,test,"the west wing; visit done, no hurry",False
+F-0383,civil,installation,expedited,concrete ramp to store,cast,the main building; team idle today,False
+F-0384,civil,inspection,routine,paving trip hazards,check,block A; your choice when,False
+F-0385,plumbing,replacement,routine,worn taps,swap,the old building; orders going out ok,False
+F-0386,civil,installation,routine,dropped kerb,add,the north building; lived with it for a year,False
+F-0387,civil,replacement,scheduled,bent bollard,swap,"the south building; stock count, the end of the month",False
+F-0388,plumbing,replacement,scheduled,pressure regulator,swap,"the east wing; snag walk, the end of the week",False
+F-0389,mechanical,installation,routine,dock leveller,add,unit 3; same trip as others,False
+F-0390,plumbing,inspection,scheduled,ceiling damp patch,trace source,"unit 7; stock count, the 28th",False
+F-0391,electrical,replacement,routine,lobby light fittings,swap,unit 7; nobody stuck,False
+F-0392,plumbing,inspection,scheduled,pipe condition,check for corrosion,"the old building; new team, Wednesday",False
+F-0393,electrical,installation,scheduled,bench outlets,add,"the old building; training, Monday",False
+F-0394,electrical,installation,routine,battery light in lift lobby,add,the south building; between jobs,False
+F-0395,civil,replacement,routine,gravel surface with stone,renew,unit 7; logging only,False
+F-0396,carpentry,inspection,expedited,doors on ground floor,survey,block D; work broken off,False
+F-0397,mechanical,inspection,scheduled,duct cleanliness,check,"the old building; client demo, the end of the month",False
+F-0398,mechanical,replacement,expedited,conveyor belt,swap,the south building; stuck till done,False
+F-0399,carpentry,replacement,routine,window casing,swap,the main building; no date,False
+F-0400,civil,installation,routine,speed hump,add,the old building; nobody waiting,False
+F-0401,carpentry,replacement,scheduled,rotten window sill,swap,"block A; training, the 14th",False
+F-0402,civil,inspection,routine,ramp gradient,measure,block D; when there's a gap,False
+F-0403,mechanical,inspection,expedited,belt tracking,observe,the old building; class turned away,False
+F-0404,civil,repair,scheduled,potholes in car park,patch,"the north building; photos, the end of the month",False
+F-0405,carpentry,installation,scheduled,store shelving,add,"the south building; furniture, Tuesday",False
+F-0406,mechanical,inspection,routine,conveyor belt wear,measure,the west wing; can work round it,False
+F-0407,mechanical,repair,scheduled,compressor air leak,tighten,"the south building; site mtg, the end of the month",False
+F-0408,plumbing,inspection,scheduled,pipework before boxing in,pressure test,"the west wing; office move, the 28th",False
+F-0409,plumbing,installation,scheduled,water softener,add,"unit 7; sign off, Tuesday",False
+F-0410,mechanical,repair,routine,chiller fan bracket,weld,the old building; general list,False
+F-0411,mechanical,installation,routine,compressed air point,add,"the old building; after handover, any time",False
+F-0412,civil,inspection,scheduled,footing cracks on canopy,check,"the north building; fire officer, Monday morning",False
+F-0413,electrical,inspection,routine,dead socket row,test,unit 3; still running,False
+F-0414,electrical,replacement,routine,water heater element,swap,block D; nothing stopped,False
+F-0415,mechanical,inspection,routine,airflow at grilles,measure,block D; way round it in place,False
+F-0416,civil,installation,scheduled,compressor pad,form,"block A; furniture, Thursday",False
+F-0417,electrical,repair,routine,loose outlet,re-terminate,unit 3; next visit,False
+F-0418,electrical,replacement,scheduled,saw supply lead,swap,"the south building; evac practice, next Wednesday",False
+F-0419,civil,replacement,routine,damaged concrete post base,recast,block D; no deadline,False
+F-0420,plumbing,installation,expedited,thermostatic mixing valve,add,unit 3; goods in closed,False
+F-0421,mechanical,replacement,routine,air handler fan bearings,swap,the north building; odd jobs list,False
+F-0422,carpentry,installation,expedited,backing board,add,unit 3; 3 crews waiting now,True
+F-0423,mechanical,inspection,routine,conveyor chain,measure stretch,the south building; no hurry,False
+F-0424,carpentry,repair,scheduled,loose handrail,refix,"the old building; council visit, Friday noon",False
+F-0425,plumbing,inspection,routine,floor waste smell,find cause,block A; low on list,False
+F-0426,civil,inspection,routine,gravel road depth,check,the south building; quiet time ok,False
+F-0427,electrical,repair,scheduled,loose light switch,refix,"block A; landlord, Friday noon",False
+F-0428,carpentry,inspection,expedited,skirting for damp,check,the north building; crew in canteen,False
+F-0429,mechanical,repair,scheduled,pump coupling guard,refit,"the west wing; first night shift, next Wednesday",False
+F-0430,mechanical,installation,routine,ceiling fans,add,block D; not waiting any more,False
+F-0431,mechanical,inspection,scheduled,shutter spring,check,"unit 3; evac practice, Thursday",False
+F-0432,plumbing,repair,routine,blocked toilet,clear,the old building; take your time,False
+F-0433,electrical,installation,routine,fan starter,add,unit 7; not in the way,False
+F-0434,plumbing,inspection,routine,backflow valve,yearly test,unit 7; slow day job,False
+F-0435,carpentry,replacement,routine,ceiling hatch,swap,the south building; line ok,False
+F-0436,mechanical,installation,routine,gearbox breather,add,unit 3; no deadline given,False
+F-0437,plumbing,installation,scheduled,drain in plant room,add,"the old building; photos, Wednesday",False
+F-0438,mechanical,installation,routine,supply air fan,add,the north building; not stopping anyone,False
+F-0439,mechanical,replacement,scheduled,exhaust fan,swap,"block D; sign off, next Wednesday",False
+F-0440,electrical,inspection,routine,portable tools,yearly test,the north building; sometime,False
+F-0441,plumbing,repair,expedited,pipe lagging,refix,the main building; area shut,False
+F-0442,plumbing,replacement,expedited,corroded pipe section,swap,the main building; nothing in or out,False
+F-0443,civil,inspection,routine,slab moisture,test,the south building; can wait its turn,False
+F-0444,carpentry,replacement,routine,cupboard unit,swap,block A; can manage,False
+F-0445,electrical,replacement,routine,damaged cable run,rewire,the east wing; used to it by now,False
+F-0446,plumbing,repair,routine,shower drain,reseat trap,the east wing; back to normal,False
+F-0447,plumbing,replacement,routine,leaking water heater,swap,the old building; as it comes,True
+F-0448,carpentry,installation,routine,door in opening,hang,the west wing; with next job,False
+F-0449,electrical,inspection,scheduled,light levels,measure,"the north building; audit, the end of the week",False
+F-0450,civil,inspection,expedited,rebar before pour,check,the main building; shift can't start,True
+F-0451,mechanical,installation,scheduled,dust duct,add branch,"the south building; L2 handover, the 14th",False
+F-0452,mechanical,repair,routine,conveyor belt tracking,adjust,block A; date dropped,False
+F-0453,civil,inspection,scheduled,sinking paving,level survey,"the old building; school visit, Friday noon",False
+F-0454,plumbing,inspection,scheduled,hot water temperatures,record,"the old building; site mtg, the 9th",False
+F-0455,plumbing,repair,routine,outside tap split,patch frost damage,the south building; rarely used area,False
+F-0456,carpentry,repair,expedited,cupboard doors catching,adjust hinges,"the old building; m/c off, 4 people idle",False
+F-0457,plumbing,inspection,routine,valves in plant room,exercise and tag,unit 7; free hour job,False
+F-0458,electrical,inspection,routine,unlabelled board,identify circuits,the south building; no special trip,False
+F-0459,civil,replacement,scheduled,gabion basket,swap,"unit 7; landlord, Wednesday",False
+F-0460,plumbing,repair,scheduled,pinhole in pipe,patch,"the old building; training, next Wednesday",False
+F-0461,electrical,replacement,routine,shutter key switch,swap,unit 7; team carrying on,False
+F-0462,electrical,inspection,scheduled,switchboard torque,check connections,"the main building; tenant walk, the 21st",False
+F-0463,electrical,installation,expedited,yard floodlight,add,the main building; stuck,False
+F-0464,plumbing,repair,scheduled,weeping valve stem,pack gland,"unit 3; fire officer, the end of the month",False
+F-0465,carpentry,inspection,routine,hinges on fire doors,check,"unit 7; cosmetic, not held up",False
+F-0466,mechanical,replacement,routine,door operator arm,swap,the south building; bottom of pile,True
+F-0467,civil,inspection,expedited,manhole surround,assess,the old building; halted since 10,False
+F-0468,mechanical,replacement,scheduled,duct section,swap,"the old building; snag walk, Friday",False
+F-0469,electrical,replacement,scheduled,old tube fittings,swap for led,"block D; fire officer, Tuesday",False
+F-0470,plumbing,replacement,scheduled,toilet cistern,swap,"the north building; insurer visit, Thursday",False
+F-0471,plumbing,inspection,expedited,relief pipe drip,observe,the north building; fitters stood,True
+F-0472,electrical,installation,expedited,water heater spur,add,the north building; job dead till then,False
+F-0473,carpentry,repair,routine,dropped timber gate,rehang,"the main building; visit done, no hurry",False
+F-0474,plumbing,replacement,routine,waste pipe run,swap,unit 7; your choice when,False
+F-0475,carpentry,replacement,routine,broken shelves,swap,the east wing; orders going out ok,False
+F-0476,electrical,repair,scheduled,burnt heater connection,remake,"the east wing; furniture, the end of the month",False
+F-0477,carpentry,replacement,scheduled,damaged door leaf,swap,"the east wing; new team, Monday",False
+F-0478,mechanical,repair,routine,gearbox oil weep,reseal,the east wing; lived with it for a year,False
+F-0479,plumbing,replacement,routine,floor drain body,swap,unit 3; same trip as others,False
+F-0480,mechanical,installation,routine,belt guard,add,block A; nobody stuck,False
+F-0481,carpentry,inspection,routine,window casing,check,the west wing; between jobs,False
+F-0482,mechanical,repair,routine,gearbox mounting bolts,tighten,the old building; logging only,False
+F-0483,carpentry,inspection,scheduled,formwork before pour,check,"unit 3; school visit, the 9th",True
+F-0484,civil,replacement,routine,front paving,relay new,the main building; no date,False
+F-0485,electrical,inspection,routine,cabinet after leak,check for damp,block A; nobody waiting,False
+F-0486,carpentry,replacement,routine,broken hinges,swap,the north building; when there's a gap,False
+F-0487,mechanical,inspection,scheduled,lift table,check hydraulics,"block D; landlord, the 21st",False
+F-0488,carpentry,inspection,scheduled,sticking door,find cause,"the north building; training, the end of the month",False
+F-0489,plumbing,installation,routine,extra tap in store,add,the north building; can work round it,False
+F-0490,mechanical,inspection,routine,sluggish cooling fan,check,block A; general list,False
+F-0491,electrical,installation,routine,cabin supply,add temporary board,"block D; after handover, any time",False
+F-0492,mechanical,installation,routine,duct damper,add,block A; still running,False
+F-0493,plumbing,repair,routine,condensate line,clear,the west wing; nothing stopped,False
+F-0494,plumbing,installation,expedited,cyclist shower,add,the main building; team told to stay home,False
+F-0495,electrical,repair,routine,trapped cable,free and protect,the old building; way round it in place,False
+F-0496,mechanical,replacement,scheduled,rubber coupling,swap,"the west wing; tenant walk, Friday noon",False
+F-0497,civil,installation,scheduled,kerbs round car park,lay,"unit 3; first night shift, Thursday",False
+F-0498,electrical,replacement,expedited,burnt breaker,swap,the east wing; deliveries turned round,False
+F-0499,electrical,installation,routine,fan coil thermostat,add,the west wing; next visit,False
+F-0500,plumbing,replacement,routine,old lead pipe,swap,the east wing; no deadline,False
