@@ -88,7 +88,7 @@ def test(args: argparse.Namespace) -> None:
 def verify(_: argparse.Namespace) -> None:
     need("playwright")
     run(python(), "scripts/verify_release.py", "--release", "release")
-    run(python(), "-m", "pytest", "-m", "browser", "tests/browser")
+    run(python(), "-m", "pytest", "-m", "browser", "-n", "3", "--dist", "loadfile", "tests/browser")
 
 
 def serve(args: argparse.Namespace) -> None:
