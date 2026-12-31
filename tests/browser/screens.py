@@ -61,10 +61,13 @@ class Visitor:
 
     def show_sidebar(self) -> None:
         """On a phone the links wait behind a menu button."""
-        if self.button("Menu").is_visible():
-            self.button("Menu").click()
+        links, menu = self.nav("triage"), self.button("Menu")
+        # Streamlit draws a button a moment after the text around it
+        expect(menu.or_(links).filter(visible=True).first).to_be_visible(timeout=SLOW)
+        if menu.is_visible():
+            menu.click()
             self.ready()
-        expect(self.nav("triage")).to_be_in_viewport()
+        expect(links).to_be_in_viewport()
 
     def tab_to(self, target: Locator, limit: int = 60) -> None:
         """Press Tab until the target has the focus, like someone without a mouse."""

@@ -17,7 +17,7 @@ REVIEW_COLUMNS = (
     "label_source",
     "reviewed_at",
     "comment",
-    "suggestion_seen_before_review",
+    "trade_suggestion_seen_before_review",
 )
 _NUMBER = re.compile(r"-?\d+(\.\d+)?([eE][+-]?\d+)?")
 

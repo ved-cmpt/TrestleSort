@@ -10,6 +10,7 @@ TRESTLESORT_ALLOW_FIXTURE  "1" also accepts a test fixture found in that folder
 from __future__ import annotations
 
 import csv
+import sys
 import logging
 import os
 from collections.abc import Callable
@@ -64,10 +65,26 @@ def _load(root: str, stamp: int) -> Release:
         c.check_artifacts(folder, manifest)
         return Release(folder, stamp, True, c.load_json(folder / c.METRICS), FixturePredictor().predict)
 
+    _import_tokenizer()
     from trestlesort.models import load_bundle, predict
 
     bundle = load_bundle(folder)
     return Release(folder, stamp, bundle.is_fixture, bundle.metrics, lambda texts: predict(bundle, texts))
+
+
+def _import_tokenizer() -> None:
+    """Import NLTK without scipy, which takes over a second and serves only parts not used here.
+
+    NLTK expects that scipy can be missing. The tokenizer itself does not use it.
+    """
+    hidden = "scipy" not in sys.modules
+    if hidden:
+        sys.modules["scipy"] = None  # type: ignore[assignment]
+    try:
+        import nltk.tokenize  # noqa: F401
+    finally:
+        if hidden:
+            sys.modules.pop("scipy", None)
 
 
 def read_json(found: Release, name: str) -> Any:

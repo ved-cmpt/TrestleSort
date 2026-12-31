@@ -31,27 +31,27 @@ def render() -> None:
         st.html(f"<h2>From made-up text to one honest test</h2>{_diagram()}")
     left, right = st.columns(2, gap="medium")
     with left:
-        _section("data", "Made-up data", "All work orders are original and invented. No real company, site or person is in them.", _data(found, config))
+        _section("data", "Made-up data", "All work orders are original and invented. No real company, site or person is in them.", "How the text was written", _data(found, config))
         _section(
-            "split", "Split by family", "All wordings of one scenario stay on the same side.",
+            "split", "Split by family", "All wordings of one scenario stay on the same side.", "Why whole families",
             "<p>If one wording were in training and another in the test, the model could pass by memory. So whole families are held out, and the four development folds follow the same rule.</p>",
         )
         _section(
-            "model", "Model choice", "The best average macro F1 on development folds wins. In a near tie, the simpler model wins.",
+            "model", "Model choice", "The best average macro F1 on development folds wins. In a near tie, the simpler model wins.", "What was compared",
             f"<p>Macro F1 gives each label the same weight. Models within {config['selection']['near_tie']:.2f} count as tied. The candidates are a most-frequent baseline, logistic regression, random forest and XGBoost. They read words and pairs of words, or short letter groups.</p>",
         )
     with right:
         review = config["review"]
         _section(
-            "review", "Review rule", "Unclear orders go to a person.",
+            "review", "Review rule", _limit(found, review["min_gap"]), "When an order goes to a person",
             f"<p>A trade is suggested only when its score passes a limit and leads the next trade by {review['min_gap']:.2f}. The limit comes from development folds and aims for {review['target_accuracy']:.0%} right. Empty text, text with fewer than {review['min_tokens']} words and text with fewer than {review['min_known_tokens']} words the model knows always go to a person. Scores are not probabilities.</p>",
         )
         _section(
-            "privacy", "Privacy", "What you type stays in this visit.",
+            "privacy", "Privacy", "What you type stays in this visit.", "What happens to your text",
             "<p>Text and reviews are held in memory for your visit only. They are not saved, logged, shared between visitors or used for training. Reviews never change the benchmark.</p>",
         )
         _section(
-            "limits", "Limits", "This needs independent validation on real work orders before any real use.",
+            "limits", "Limits", "This needs independent validation on real work orders before any real use.", "What the scores cannot show",
             "<p>Shared writing rules make made-up text easier than real text. A senseless sentence made of familiar words can still get a suggestion. Scores here say nothing about real sites, savings or safety. Review order is about paperwork and never judges danger.</p>",
             _simple(found),
         )
@@ -72,6 +72,14 @@ def _data(found: services.Release | None, config: dict) -> str:
     return text
 
 
+def _limit(found: services.Release | None, gap: float) -> str:
+    """The rule in one line, with the limit of this release."""
+    limit = found.metrics["review"]["threshold"] if found else None
+    if limit is None:
+        return "Unclear orders go to a person."
+    return f"An order gets a suggestion when its top score is at least {limit:.2f} and {gap:.2f} ahead of the next trade. All others go to a person."
+
+
 def _simple(found: services.Release | None) -> str:
     """Shown only when the development studies of this release support it."""
     if found is None:
@@ -84,8 +92,8 @@ def _simple(found: services.Release | None) -> str:
     return f'<p class="also">Very simple word rules do about as well as the chosen trade model on development orders. See the <a href="{SOURCE}/blob/main/docs/results.md" target="_blank" rel="noopener">results report</a>.</p>'
 
 
-def _section(key: str, title: str, line: str, details: str, more: str = "") -> None:
+def _section(key: str, title: str, line: str, ask: str, details: str, more: str = "") -> None:
     with st.container(key=f"card_{key}"):
         st.html(f"<h2>{title}</h2><p>{line}</p>{more}")
-        with st.expander("How this works"):
+        with st.expander(ask):
             st.html(details)

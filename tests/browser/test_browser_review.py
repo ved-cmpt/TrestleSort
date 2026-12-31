@@ -103,6 +103,19 @@ def test_reset_says_that_it_worked(visitor):
     expect(visitor.page.get_by_text("Your session is empty again.")).to_be_visible()
 
 
+def test_a_quick_click_after_reset_does_not_bring_the_text_back(visitor, samples):
+    visitor.open("triage")
+    for _ in range(3):
+        visitor.write(samples[0]["description"])
+        visitor.suggest()
+        expect(visitor.result).to_be_visible()
+        visitor.button("Reset my session").click()
+        visitor.nav("triage").click()
+        visitor.page.wait_for_timeout(1_500)
+        expect(visitor.description).to_have_value("")
+        expect(visitor.key("result")).to_have_count(0)
+
+
 def test_demo_ends_when_the_visitor_goes_elsewhere(visitor):
     visitor.open("triage")
     visitor.button("Guided demo").click()
@@ -121,3 +134,13 @@ def test_filters_match_the_queue_file(visitor, release):
         visitor.choose("filter_trade", name)
         wanted = f"{found} of {len(rows)} orders" if found else "No orders match"
         expect(visitor.main).to_contain_text(wanted)
+
+
+def test_a_long_comment_is_cut_with_a_message(visitor):
+    visitor.open("queue")
+    box = visitor.key("review_comment").get_by_role("textbox")
+    box.fill("x" * 400)
+    expect(box).to_have_value("x" * 300)
+    expect(visitor.page.get_by_text("Only the first 300 characters are kept")).to_be_visible()
+    box.fill("short")
+    expect(visitor.page.get_by_text("characters are kept")).to_have_count(0)

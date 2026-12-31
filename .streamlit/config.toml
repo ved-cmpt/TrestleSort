@@ -1,6 +1,8 @@
 [server]
 enableStaticServing = true
 maxUploadSize = 1
+# Nobody edits the code of a running site, and the watcher slows the first page. Restart after a change.
+fileWatcherType = "none"
 
 [browser]
 gatherUsageStats = false

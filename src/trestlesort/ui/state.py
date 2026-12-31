@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import time
 from collections.abc import Callable
 from datetime import UTC, datetime
 from typing import Any
@@ -14,6 +15,8 @@ from trestlesort import contracts as c
 log = logging.getLogger("trestlesort.ui")
 
 FORM = {"review_trade": None, "review_issue": None, "review_priority": None, "review_comment": ""}
+TYPED = ("description", "review_comment")
+LATE = 5.0  # seconds after a reset in which the fields are told again to be empty
 FILTERS = {"filter_trade": None, "filter_priority": None, "filter_status": None}
 DEFAULTS: dict[str, Callable[[], Any]] = {
     # triage
@@ -45,6 +48,7 @@ DEFAULTS: dict[str, Callable[[], Any]] = {
     "say": lambda: None,  # one short message for the next finished run
     "menu_open": bool,
     "last_screen": lambda: None,
+    "wiped": lambda: None,  # until when the typed fields are told to be empty
 }
 
 
@@ -52,6 +56,23 @@ def prepare() -> None:
     for name, make in DEFAULTS.items():
         if name not in st.session_state:
             st.session_state[name] = make()
+    _empty_again()
+
+
+def _empty_again() -> None:
+    """A quick click after Reset interrupts the run that empties the boxes, so say it again.
+
+    Setting an empty value once more is what tells the browser. New text is left alone.
+    """
+    ss = st.session_state
+    if ss["wiped"] is None:
+        return
+    if time.monotonic() > ss["wiped"]:
+        ss["wiped"] = None
+        return
+    for name in TYPED:
+        if ss[name] == "":
+            ss[name] = ""
 
 
 def reset() -> None:
@@ -61,6 +82,7 @@ def reset() -> None:
             del st.session_state[name]
     for name, make in DEFAULTS.items():
         st.session_state[name] = make()
+    st.session_state["wiped"] = time.monotonic() + LATE
     st.session_state["say"] = "Your session is empty again."
 
 
@@ -70,6 +92,7 @@ def reset() -> None:
 def suggest(found: Any, text: str) -> None:
     """Ask the model. Blank text is refused, and a failure ends in a message, not a crash."""
     ss = st.session_state
+    ss["wiped"] = None  # from here on the text is wanted
     if ss["description"] != text:
         ss["description"] = text
     ss["refused"], ss["failed"], ss["result"] = not text.strip(), False, None
@@ -141,7 +164,7 @@ def save_review(job: str) -> bool:
             "label_source": c.REVIEW_LABEL_SOURCE,
             "reviewed_at": datetime.now(UTC).isoformat(timespec="seconds"),
             "comment": ss["review_comment"].strip(),
-            "suggestion_seen_before_review": seen,
+            "trade_suggestion_seen_before_review": seen,
         },
     )
     ss["seen"].add(job)  # the saved view compares the review with the suggestion

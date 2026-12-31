@@ -70,20 +70,20 @@ def test_suggestion_stays_hidden_until_asked_and_is_recorded(queue):
     queue.click("show_suggestion")
     assert 'class="hint"' in queue.html
     queue.label().click("save_review")
-    assert queue.state["reviews"][job]["suggestion_seen_before_review"] is True
+    assert queue.state["reviews"][job]["trade_suggestion_seen_before_review"] is True
     queue.click("next_order")
     other = queue.state["order"]
     assert other != job and 'class="hint"' not in queue.html
     queue.label("unclear", "inspection", "scheduled").click("save_review")
-    assert queue.state["reviews"][other]["suggestion_seen_before_review"] is False
-    assert "Labelled without seeing the suggestion" in queue.html
+    assert queue.state["reviews"][other]["trade_suggestion_seen_before_review"] is False
+    assert "Labelled without seeing the suggested trade" in queue.html
 
 
 def test_trade_filter_counts_as_having_seen_the_suggestion(queue):
     queue.choose("filter_trade", "electrical")
     job = queue.state["order"]
     queue.label().click("save_review")
-    assert queue.state["reviews"][job]["suggestion_seen_before_review"] is True
+    assert queue.state["reviews"][job]["trade_suggestion_seen_before_review"] is True
 
 
 def test_edit_keeps_choices_and_undo_steps_back(queue):
@@ -94,7 +94,7 @@ def test_edit_keeps_choices_and_undo_steps_back(queue):
     queue.choose("review_trade", "civil").click("save_review")
     assert queue.state["reviews"][job]["trade"] == "civil"
     # The comparison was on screen after the first save.
-    assert queue.state["reviews"][job]["suggestion_seen_before_review"] is True
+    assert queue.state["reviews"][job]["trade_suggestion_seen_before_review"] is True
     queue.click("undo")
     assert queue.state["reviews"][job]["trade"] == "plumbing"
     queue.click("undo")
@@ -128,7 +128,7 @@ def test_exports_hold_the_right_rows_and_no_formulas(queue):
     (row,) = exported(queue)
     assert (row["job_id"], row["trade"], row["issue"], row["review_order"]) == (job, "unclear", "repair", "expedited")
     assert row["label_source"] == "session_review" and row["data_source"] == exports.DATA_SOURCE
-    assert row["reviewed_at"].endswith("+00:00") and row["suggestion_seen_before_review"] == "False"
+    assert row["reviewed_at"].endswith("+00:00") and row["trade_suggestion_seen_before_review"] == "False"
     assert row["comment"].startswith("'=")
 
 
