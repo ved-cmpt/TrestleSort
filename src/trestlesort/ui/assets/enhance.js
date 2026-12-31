@@ -63,22 +63,24 @@
     waiting = true;
     requestAnimationFrame(() => { waiting = false; label(); });
   }).observe(document.body, { childList: true, subtree: true });
-  const limit = 1000;
-  const say = (text) => {
-    const line = document.getElementById("cut");
+  const say = (text, id = "cut") => {
+    const line = document.getElementById(id);
     if (line && line.textContent !== text) line.textContent = text;
   };
   // Runs before the field's own handler, which ignores a text that is too long.
   document.addEventListener("input", (event) => {
     const field = event.target;
-    if (!field.closest(".st-key-description")) return;
+    const comment = Boolean(field.closest(".st-key-review_comment"));
+    if (!comment && !field.closest(".st-key-description")) return;
+    const limit = comment ? 300 : 1000;
     const long = field.value.length > limit;
     if (long) {
       const at = Math.min(field.selectionStart, limit);
       Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, "value").set.call(field, field.value.slice(0, limit));
       field.setSelectionRange(at, at);
     }
-    say(long ? "The text was too long. Only the first 1,000 characters are kept." : "");
+    say(long ? `The text was too long. Only the first ${limit.toLocaleString("en")} characters are kept.` : "", comment ? "cut_comment" : "cut");
+    if (comment) return;
     const text = field.value;
     const count = document.querySelector(".count");
     if (count) count.textContent = `${text.length.toLocaleString("en")} / 1,000`;

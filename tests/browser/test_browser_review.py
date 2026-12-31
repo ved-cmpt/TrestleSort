@@ -121,3 +121,13 @@ def test_filters_match_the_queue_file(visitor, release):
         visitor.choose("filter_trade", name)
         wanted = f"{found} of {len(rows)} orders" if found else "No orders match"
         expect(visitor.main).to_contain_text(wanted)
+
+
+def test_a_long_comment_is_cut_with_a_message(visitor):
+    visitor.open("queue")
+    box = visitor.key("review_comment").get_by_role("textbox")
+    box.fill("x" * 400)
+    expect(box).to_have_value("x" * 300)
+    expect(visitor.page.get_by_text("Only the first 300 characters are kept")).to_be_visible()
+    box.fill("short")
+    expect(visitor.page.get_by_text("characters are kept")).to_have_count(0)

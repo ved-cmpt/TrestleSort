@@ -234,6 +234,7 @@ def _form(row: Row) -> None:
         choices = parts.names(task)
         st.selectbox("Review order" if task == "priority" else task.capitalize(), list(choices), index=None, format_func=choices.get, key=key, placeholder="Choose", filter_mode=None, persist_state="session")
     st.text_area("Comment (optional)", key="review_comment", max_chars=300, height=68, persist_state="session")
+    st.html('<p class="tip" id="cut_comment" role="status"></p>')
     if ss["form_error"]:
         markup(parts.flag("Choose all three. Pick Unclear when you cannot tell."))
     with st.container(horizontal=True, gap="small", key="review_actions"):
