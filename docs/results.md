@@ -146,7 +146,7 @@ Examples from the held-out orders:
 
 ## What simple methods reach
 
-Accuracy or share on development orders. These methods were not candidates. They show how much of the task a shortcut can solve. In this table "held-out" means the development fold that was left out of training.
+Accuracy or share on development orders. The first three methods were not candidates. The table shows how much of the task a shortcut can solve, and how the chosen model copes without its strongest clues. In this table "held-out" means the development fold that was left out of training.
 
 | Check | Value | What it is |
 | --- | --- | --- |
@@ -191,7 +191,7 @@ One order can have more than one reason.
 
 ## One unexpected finding
 
-Adding word pairs made the trade model worse. The benchmark's word features are single words plus word pairs. A check made after the evaluation, on development folds only, gave the same logistic regression single words alone: macro F1 rose from 0.57 to 0.67 for the trade, as good as the chosen forest. Lifting the limit of 5,000 terms did not help the pairs. For the review order it went the other way, 0.86 with pairs and 0.83 without, probably because its cues are phrases about dates and stopped work. The check is `scripts/followup_words.py`. It changed no model, threshold or published score. <!--m:ok-->
+Adding word pairs made logistic regression worse at the trade. The benchmark's word features are single words plus word pairs. A check made after the evaluation, on development folds only, gave the same logistic regression single words alone: macro F1 rose from 0.57 to 0.67 for the trade, as good as the chosen forest. Lifting the limit of 5,000 terms did not help the pairs. For the review order it went the other way, 0.86 with pairs and 0.83 without, probably because its cues are phrases about dates and stopped work. The check is `scripts/followup_words.py`. It changed no model, threshold or published score. <!--m:ok-->
 
 Facts computed from the same files:
 

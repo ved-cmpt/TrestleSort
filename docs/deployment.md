@@ -33,7 +33,7 @@ python scripts/build_report.py --check
 python scripts/clean_install.py
 ```
 
-`verify` recomputes the scores from the saved predictions with code that is separate from the training code, matches every number in the docs with the release, then uses the app in a real browser. `clean_install.py` installs only `requirements.txt` in a new environment and measures start time and memory.
+`verify` recomputes the scores from the saved predictions with code that is separate from the training code, matches the tagged numbers in the docs with the release, then uses the app in a real browser. `clean_install.py` installs only `requirements.txt` in a new environment and measures start time and memory.
 
 ## Checks after a release
 

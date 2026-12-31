@@ -258,7 +258,7 @@ def write_text(r: Report, finding: str | None) -> str:
         "Examples from the held-out orders:",
         examples(r),
         "## What simple methods reach",
-        "Accuracy or share on development orders. These methods were not candidates. They show how much of the task a shortcut can solve. In this table \"held-out\" means the development fold that was left out of training.",
+        "Accuracy or share on development orders. The first three methods were not candidates. The table shows how much of the task a shortcut can solve, and how the chosen model copes without its strongest clues. In this table \"held-out\" means the development fold that was left out of training.",
         table(["Check", "Value", "What it is"], [[safe(x["name"]), r.m(f"studies.easiness.{i}.value", ".2f"), safe(x["detail"])] for i, x in enumerate(r.studies["easiness"])], ok=True),
         "Following only the most telling word of each order does at least as well as the chosen trade model on these folds. Made-up text rewards single give-away words more than real orders are likely to.",
         "## Review burden",

@@ -20,7 +20,7 @@ Measured once on work orders from scenarios the models had never seen.
 
 The baseline always guesses the most frequent label. The review rule is strict: <!--m:review.test.review_share:.0%-->74%<!--/m--> of held-out orders went to a person. Of the <!--m:review.test.accepted:d-->154<!--/m--> trades it did suggest, <!--m:review.test.accuracy_accepted:.0%-->94%<!--/m--> were right.
 
-**What surprised us:** adding word pairs made the trade model worse. Single words alone, tried after the evaluation on development folds, match the chosen forest. [Results](docs/results.md) has the details, and the simple methods the benchmark should have included.
+**What surprised us:** adding word pairs made logistic regression worse at the trade. With single words alone, tried after the evaluation on development folds, it matches the chosen forest. [Results](docs/results.md) has the details, and the simple methods the benchmark should have included.
 
 See [results](docs/results.md), [data card](docs/data-card.md) and [model card](docs/model-card.md).
 
@@ -44,7 +44,7 @@ Linux and macOS: `make setup`, then `make serve PORT=8501`.
 | `tasks.py setup` | Creates `.venv` and installs the locked packages and a test browser |
 | `tasks.py demo` | Checks the release bundle, or builds it if something it depends on changed |
 | `tasks.py test` | Unit, data, leakage, numerical and screen tests |
-| `tasks.py verify` | Recalculates the scores from the saved predictions, matches every number in the docs and runs the browser checks |
+| `tasks.py verify` | Recalculates the scores from the saved predictions, matches the tagged numbers in the docs and runs the browser checks |
 | `tasks.py reproduce` | Rebuilds everything in a separate folder and compares it with the release |
 | `tasks.py track` | Opens the local experiment log |
 
