@@ -657,3 +657,443 @@ A Set a new precast ring on the drain chamber
 H yard chamber ring split, dig + new ring
 V Under the lid in the yard the round concrete collar is in two halves. Mortar won't hold it. Another collar please, and fill in round it
 N Pipes in and out are unaffected
+
+# installation | path to car park | lay | out
+S there's no paved path from the car park to the door
+S visitors cross the grass from the car park
+F lay a paved path with edging, about 20 metres
+F dig off the turf, lay a stone base and pave it
+A Lay a paved path from the car park to the front door
+A Pave the worn line across the grass
+H no path car park to door, pave 20m
+V Everyone takes the short cut over the lawn and brings half of it inside. Make the short cut official with slabs
+N Front door mat was renewed
+
+# installation | concrete ramp to store | cast | out
+S the store has a step and no ramp
+S pallets can't be wheeled into the store because of the step
+F form and pour a concrete ramp up to the door
+F cast a ramp the width of the door, brushed finish
+A Cast a concrete ramp up to the store door
+A Pour a ramp over the step at the store
+H store has step, cast conc ramp
+V Everything on wheels stops dead at the store. The ground should slope up to meet the floor there
+N Door opens inwards so it will clear
+
+# installation | kerbs round car park | lay | out
+S cars are parking on the grass as there's no kerb
+S the new car park has no kerb along the lawn side
+F lay forty metres of kerb on concrete
+F set kerbs along the edge and backfill behind
+A Lay kerbs along the lawn side of the car park
+A Put a kerb between the parking and the grass
+H car park lawn side no kerb, lay 40m
+V The lawn is slowly turning into parking spaces. A raised stone edge would show people where to stop
+N Lawn sprinklers are further back
+
+# installation | drain gully in yard | add | out
+S the low corner of the yard has no gully
+S rain collects in the yard corner, there's nothing for it to drain into
+F dig in a gully and connect it to the storm drain
+F set a gully pot in concrete and make good the surface
+A Set a new gully in the low corner of the yard
+A Dig in a yard gully and join it to the storm drain
+H yard low corner no gully, add + connect
+V A corner of the yard turns into a pool with every shower. There ought to be a grating in the ground there
+N Roof gutters go somewhere else
+
+# installation | slab for generator | cast | out
+S the generator is coming off its trailer and needs its own slab
+S no base for the new generator behind the building
+F dig out, stone, mesh and 200 of concrete
+F pour a slab 3 by 2 with a duct in it
+A Cast a slab for the generator behind the building
+A Pour a concrete base for the new generator
+H generator needs slab 3x2, duct in
+V The big engine that keeps the lights on lives on a trailer. It's getting a permanent home and that home needs a floor
+N Cables will be pulled through after
+
+# installation | trench for cable | dig | out | cable itself is another trade
+S we need a trench to the gate for a cable
+S no trench yet for the new gate cable
+F dig it 600 deep, sand in the bottom, backfill later
+F open the trench and leave it ready, someone else lays the cable
+A Dig a trench from the building to the gate for a cable
+A Open up a trench across the lawn to the gate
+H trench bldg to gate for cable, 600 deep
+V Someone will lay a wire to the gate, but they don't dig. A narrow ditch across the lawn, with sand in it, is what they've asked for
+N Gate motor is already on its post
+
+# installation | retaining edge for planter | build | out
+S the slope by the entrance has nothing to hold the soil
+S soil from the entrance bed washes over the pavement
+F build a low brick wall on a concrete strip
+F two courses of block with a concrete footing
+A Build a low wall round the entrance bed
+A Put a small retaining wall in to keep the soil off the pavement
+H entrance bed soil washing out, low wall + footing
+V After rain the flower bed is on the pavement and the flowers are in the drain. A knee high wall would keep each in its place
+N Lights in the bed are staying
+
+# installation | asphalt to parking bays | lay | out
+S the overflow car park is only loose stone
+S overflow parking has never been surfaced
+F grade it, roll it and lay asphalt
+F two coats of asphalt and a line of kerb
+A Lay asphalt on the overflow car park
+A Surface the stone parking area
+H overflow car park loose stone, lay asphalt
+V Stones fly about in the overflow car park and ping off the doors. We'd like it black and smooth like the other one
+N Lamp columns are already in
+
+# installation | anchor blocks for canopy | cast | out
+S the new canopy needs footings for its posts
+S four footings to be dug for the canopy
+F dig four holes, put cages in and pour concrete
+F cast them level with the bolts set to the template
+A Dig and pour four footings for the canopy posts
+A Cast the concrete footings for the new canopy
+H canopy 4 footings, dig, cage, pour
+V A roof over the bikes is on its way and it needs four solid feet in the ground, with bolts sticking up
+N Canopy frame arrives in one piece
+
+# installation | wheelchair landing | form | out
+S there's no level landing at the top of the ramp
+S wheelchairs roll back while people open the door
+F cast a flat landing 1500 square at the top
+F extend the concrete and make it level by the door
+A Cast a level landing at the top of the ramp
+A Extend the concrete ramp with a flat area by the door
+H ramp has no level landing, cast 1500 sq
+V At the top you need one hand for the door and two for the wheels. A flat bit of ground up there would solve it
+N Door closer has been eased
+
+# inspection | car park surface | survey | out
+S the car park surface is getting rough
+S we need to know how much of the car park is worn out
+F walk it, measure the cracked areas and mark a plan
+F survey the asphalt and send photos and sizes
+A Survey the car park surface and mark the worn areas
+A Measure the cracked asphalt in the car park
+H car park surface survey, mark worn areas
+V How much of the parking area has gone to crumbs? We can't tell from the window. A plan with circles on it please
+N Bay lines were repainted lately
+
+# inspection | paving trip hazards | check | out
+S someone tripped on the paving outside the entrance
+S uneven paving slabs along the front path
+F measure the lips and list any over ten millimetres
+F check each slab and mark the raised ones
+A Check the front path for raised paving slabs
+A Measure the uneven slabs on the front path
+H front path slabs uneven, measure lips, list
+V A visitor stubbed a toe on the way in. Go along the front path with a ruler and tell us which slabs stand proud
+N Handrail along it is firm
+
+# inspection | concrete slab after leak | check | in
+S water has been getting under the ground floor slab
+S we think the slab is hollow under the stores
+F tap test it and mark any hollow spots
+F sound the slab and send us a sketch
+A Check the stores slab for hollow spots
+A Tap test the ground floor slab and mark the voids
+H stores slab hollow? tap test, sketch
+V Drop a hammer in the stores and one part of the floor rings like a drum. How big is the hollow? Sound it out and draw it
+N The leaking pipe has been mended
+
+# inspection | trench sides | check | out
+S the open trench by the gate has been standing in the rain
+S trench sides are starting to slump by the gate
+F check the ground and the shoring and tell us how it looks
+F measure how far the edges have moved
+A Check the sides of the open trench by the gate
+A Look at the trench shoring and report on the ground
+H open trench by gate, check sides + shoring
+V It has rained on that long hole for a week and lumps are falling in. Is the ground still holding? Look and report
+N Pipe in the bottom isn't connected yet
+
+# inspection | footing cracks on canopy | check | out
+S there are cracks round the canopy footings
+S the concrete round a canopy post has cracked
+F clear the soil, measure the cracks and take photos
+F check all four footings and report
+A Check the canopy footings for cracks
+A Measure the cracks in the concrete round the canopy posts
+H canopy footings cracked, check all 4
+V What the canopy legs stand in has split like a dropped plate. Is it only the surface? Dig round one and see
+N Canopy steel is straight
+
+# inspection | gully and storm drain levels | survey | out
+S no one has the levels of the yard gullies
+S designer needs the depth of the storm drain in the yard
+F lift each cover and record the depth
+F survey the covers and pipe levels and send a table
+A Record the levels of the yard gullies and storm drain
+A Lift the covers in the yard and measure the depths
+H yard gullies + storm drain, measure levels
+V The designer asks how deep things are below the yard. Lids up, tape down, numbers on paper
+N Nothing is blocked as far as we know
+
+# inspection | kerb heights | measure | out
+S buses are catching the kerb at the stop
+S not sure the kerb height is right at the bus stop
+F measure it every metre and send us the figures
+F check the kerb height against the drawing
+A Measure the kerb height along the bus stop
+A Check the bus stop kerb against the drawing
+H bus stop kerb height, measure, compare dwg
+V Every bus gives the edge of the pavement a scrape. Is it set too high or are they too close? Start with a tape measure
+N Shelter hasn't been touched
+
+# inspection | retaining wall drainage | check | out
+S water is coming through the face of the garden wall
+S weep holes in the garden retaining wall may be blocked
+F rod the weep holes, see if they run and report
+F check behind the wall for standing water
+A Check the weep holes in the garden retaining wall
+A Find out why the garden retaining wall is wet
+H garden ret wall wet face, check weep holes
+V The wall that holds up the garden is sweating. The little holes at the bottom should be letting it out. Are they
+N Garden tap is off
+
+# inspection | new paving before use | check | out
+S the new paving by the canteen needs looking at before we accept it
+S contractor says the new paving is finished
+F check levels, joints and falls and write up any faults
+F go over it with a straight edge and list the bad ones
+A Check the new paving by the canteen and list any faults
+A Go over the new paving with a straight edge
+H new paving canteen, check levels + joints, list
+V It looks nice, the new area by the canteen. Is it flat, does water run off, are the gaps filled? Give us a list
+N Benches will be put out later
+
+# inspection | gravel road depth | check | out
+S lorries are bouncing on the gravel road
+S we don't know how much stone is left on the gravel road
+F dig a few small holes and measure the stone
+F check the depth every fifty metres
+A Measure the depth of stone on the gravel road
+A Check how much gravel is left on the back road
+H gravel rd, check stone depth every 50m
+V The back road is wearing thin, you can see mud between the stones. How much is left? A spade and a ruler in a few places
+N Road signs are all standing
+
+# repair | cracked path concrete | fill | out
+S the concrete path by the bins has a wide crack
+S crack in the bin path catches trolley wheels
+F clean it out and fill it with mortar
+F cut it wider, fill it and trowel it smooth
+A Fill the crack in the concrete path by the bins
+A Make good the cracked path to the bins
+H conc path by bins cracked, fill
+V Bin wheels drop into a crack on the way out and the lids fly open. Fill it flush, the rest of the path is good
+N Bin store gate shuts well
+
+# repair | potholes in car park | patch | out
+S there are six potholes in the staff car park
+S staff car park is full of holes after the winter
+F cut them square, clean them and patch with asphalt
+F fill them all and roll them flat
+A Patch the potholes in the staff car park
+A Fill the six holes in the staff car park
+H staff car park 6 potholes, patch
+V Driving in the staff car park is like crossing the moon. Half a dozen craters could be filled in one go
+N White lines can wait
+
+# repair | sunken gully | raise | out
+S the yard gully has sunk below the surface
+S gully grating is fifty millimetres low and wheels drop in
+F lift the frame, pack it up and set it in mortar
+F raise the frame level and make good round it
+A Raise the sunken gully in the yard
+A Re-bed the gully frame level with the yard
+H yard gully sunk 50mm, raise + rebed
+V There is a grating in the yard that sits in its own little valley. It drains well but it breaks axles. Bring it up to the surface
+N Pipe from it is clear
+
+# repair | concrete floor holes | fill | in
+S old bolt holes in the workshop floor are catching trolleys
+S twelve holes left in the slab where a machine was taken out
+F fill them with resin mortar and rub them flat
+F clean the holes and fill them flush
+A Fill the old bolt holes in the workshop slab
+A Make good the holes left in the concrete floor
+H 12 bolt holes in slab, fill flush
+V A machine went and left its footprints. Little round pits in the concrete that grab every small wheel
+N New machine is going elsewhere
+
+# repair | loose kerb | rebed | out
+S one kerb by the crossing is loose
+S kerb rocks when you step on it at the crossing
+F lift it, put fresh concrete under it and set it back
+F re-bed it and point the joints
+A Re-bed the loose kerb at the crossing
+A Set the rocking kerb back in concrete
+H kerb at crossing loose, rebed
+V Step off at the crossing and the edge tips under your foot. It's in one piece, so put it back on a firm bed
+N Crossing posts are upright
+
+# repair | paving over tree root | relevel | out
+S paving slabs on the front path have lifted
+S a root has pushed up three slabs on the front path
+F lift the slabs, trim the root and lay them again
+F take them up, level the bed and put them back
+A Lift and re-lay the raised slabs on the front path
+A Level the three slabs pushed up by the root
+H front path 3 slabs lifted by root, relay
+V The tree is slowly lifting the path like someone under a blanket. Slabs up, bed flat, same slabs down
+N Tree is healthy and stays
+
+# repair | ramp surface | resurface patch | out
+S the surface of the loading ramp has worn smooth
+S trucks slip on the concrete ramp when it's wet
+F cut grooves in it and patch the worn spots
+F roughen the concrete and make good the edges
+A Roughen and patch the worn concrete on the loading ramp
+A Cut grooves in the loading ramp so trucks can grip
+H loading ramp worn smooth, groove + patch
+V Wheels spin on the slope to the loading door when it's wet. The concrete has been polished by years of tyres. Give it some bite again
+N Ramp lights are bright enough
+
+# repair | eroded bank | make up | out
+S the bank by the culvert is washing away
+S rain has cut a gully in the bank
+F fill it with stone, compact it and cover with soil
+F make up the ground and put matting on it
+A Make up the washed out bank by the culvert
+A Fill the gully the rain has cut in the bank
+H bank by culvert washed out, fill + mat
+V The slope beside the stream loses a wheelbarrow of earth every storm. Put it back and give it something to hold on to
+N Culvert pipe is clear and whole
+
+# repair | wall coping | rebed | out
+S the coping stones on the boundary wall are loose
+S two top stones have slipped on the boundary wall
+F lift them off, fresh mortar and set them back
+F re-bed them and point the joints
+A Re-bed the loose coping stones on the boundary wall
+A Set the two slipped stones back on top of the wall
+H boundary wall 2 copings loose, rebed
+V The hats on the outside wall have slipped over one ear. Two of them, both whole. Put them straight on new mortar
+N Gate hung on the wall is fine
+
+# repair | asphalt round cover | patch | out
+S the asphalt has sunk round the drain cover on the road
+S there's a dip round the iron cover on the service road
+F cut round it, fill it with asphalt and roll it
+F patch round the cover so it's level again
+A Patch the sunken asphalt round the cover on the service road
+A Fill the dip round the drain cover on the road
+H service rd dip round cover, patch asphalt
+V Drivers swerve round a lid on the service road as the black top has dropped all round it. Bring the road back up to the lid
+N Cover and frame are solid
+
+# replacement | cracked concrete path | relay | out
+S the concrete path to the workshop is broken from end to end
+S workshop path has cracked into pieces
+F break it out and pour a new path
+F dig it up, new stone base and new concrete
+A Break out the workshop path and pour a new one
+A Lay a new concrete path to the workshop
+H workshop path broken up, new conc path
+V The path to the workshop is a jigsaw that nobody can finish. Take it all up and pour another in one piece
+N Workshop door sill is higher than it
+
+# replacement | car park surface | resurface | out
+S the visitor car park surface has failed all over
+S visitor car park asphalt is loose and full of old patches
+F plane it off and lay new asphalt
+F take the top off and re-surface the lot
+A Plane off the visitor car park and lay new asphalt
+A Lay a new surface on the visitor car park
+H visitor car park asphalt failed, plane + new
+V There are patches on the patches where our visitors park. No more filling. The black top should come off and new go down
+N Kerbs and gullies are staying
+
+# replacement | broken gully grating | swap | out
+S the gully grating by the gate has snapped
+S one bar is missing from the gully grate at the gate
+F take it out and drop a new one in
+F new grating, heavy duty, same size
+A Fit a new grating on the gully by the gate
+A Change the snapped gully grate by the gate
+H gully grate at gate snapped, new HD
+V A cycle wheel would go straight into the hole by the gate now that a bar has gone from the grid. Another grid please
+N The pit below is clean
+
+# replacement | front paving | relay new | out
+S the paving at the front is worn and most slabs are broken
+S front paving has been patched with odd slabs for years
+F lift the lot, new bed and new slabs
+F take it all up and lay new block paving
+A Take up the front paving and lay new
+A Lay new block paving at the front entrance
+H front paving worn out, lift all, lay new
+V What people walk on as they arrive is a patchwork of broken squares. We want it all up and one new kind put down
+N Entrance doors and mat are fine
+
+# replacement | rotten retaining wall | rebuild | out
+S the old retaining wall by the bins has fallen over at one end
+S retaining wall at the bins has bulged and split
+F take it down and build a new one with drainage
+F pull it down, new footing and blockwork
+A Take down the bulging retaining wall and build a new one
+A Rebuild the retaining wall by the bins
+H bins ret wall bulged + split, rebuild
+V The wall that keeps the bank off the bins has given in at one end. It's too far gone to prop. Down with it and up with another
+N Bins can be moved for the job
+
+# replacement | kerb line on road | relay new | out
+S the kerbs on the access road are crumbling
+S access road kerbs have been smashed by lorries
+F dig out ten metres and lay new kerbs
+F take the broken ones out and bed new ones in concrete
+A Lay ten metres of new kerb on the access road
+A Change the smashed kerbs along the access road
+H access rd kerbs smashed, 10m new
+V Lorries have eaten the edge of the road for years and it's mostly gravel now. Ten metres of new edging stones please
+N Verge behind can be raked over
+
+# replacement | manhole frame and lid in path | swap | out
+S the manhole lid in the front path is rusted through
+S front path manhole cover flexes when you step on it
+F take the old cover out and fit a new one level with the path
+F new cover and frame, set flush
+A Fit a new manhole cover in the front path
+A Change the rusted manhole lid in the front path
+H front path manhole lid rusted, new, flush
+V Put your weight on the iron lid in the path and it bends. Orange flakes everywhere. Time a new one was set there
+N Slabs round it are flat
+
+# replacement | sunken yard slab | break out | out
+S the yard slab at bay four has sunk and cracked
+S concrete at bay four rocks when a lorry reverses on it
+F saw it out, new stone and new concrete
+F break out the panel and cast it again with mesh
+A Break out the sunken slab at bay four and cast a new one
+A Cast a new concrete panel at bay four
+H bay 4 slab sunk + cracked, break out, recast
+V One panel of the yard goes up at one end when a lorry sits on the other. It was pumped with grout last year and that failed. New panel
+N Leveller at bay four isn't affected
+
+# replacement | gravel surface with stone | renew | out
+S the gravel in the compound has turned to mud
+S compound surface is mud, the old gravel has gone in
+F scrape it off, membrane and new stone
+F take the mud away and lay fresh gravel
+A Scrape off the compound and lay new gravel
+A Put a new stone surface down in the compound
+H compound gravel gone to mud, scrape + new
+V Boots come off in the compound. What was gravel once is soup now. Scoop out the soup and put clean stone down
+N Compound fence and gate are good
+
+# replacement | damaged concrete post base | recast | out
+S the concrete base of the sign post has broken up
+S sign post by the road leans, its footing is broken
+F dig the old footing out and pour a new one
+F new hole, new concrete, same post
+A Dig out the broken sign post footing and pour a new one
+A Cast a new footing for the leaning sign post
+H sign post footing broken, dig out, recast
+V Our sign bows to the traffic. The post is straight, but the lump in the ground it stands in has crumbled. A new lump please
+N Sign and its light are fine

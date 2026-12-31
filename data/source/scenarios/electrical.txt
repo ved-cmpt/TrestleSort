@@ -657,3 +657,443 @@ A Fit a new float to the sump pump controls in place of the waterlogged one
 H sump float waterlogged, new float switch
 V The pit pump doesn't know when to stop because the ball that hangs in the water has a leak in it. Another ball and lead will put it right
 N Pump and riser are good
+
+# installation | desk sockets | add | in
+S the new starters' desks have no sockets
+S three desks were added by the window and there's no power to them
+F run a cable round the wall and give each desk a double socket
+F two double sockets off the nearest circuit
+A Put double sockets in at the three new desks
+A Run power to the desks by the window
+H 3 new desks, no sockets, add doubles
+V Three people are sharing one wall plug between them since the desks went in. A few more plug points on that wall would end the queue
+N Desks are screwed to the floor
+
+# installation | stockroom light switch | add | in
+S there's only one light switch and it's at the far end of the stockroom
+S you have to cross the stockroom in the dark to reach the switch
+F wire a second switch by the near door
+F make it two way with a switch at each end
+A Wire a second light switch at the near end of the stockroom
+A Add another switch by the door so the lights work from both ends
+H stockroom lights, 1 switch at wrong end, make 2 way
+V Whoever locks up walks back through the dark with their hands out. We want to turn the lamps off from the door as well
+N Door and frame aren't affected
+
+# installation | canopy lights | add | out
+S the new canopy has no lights under it
+S smokers' canopy was put up without any lighting
+F two weatherproof light fittings on the outside circuit
+F run a cable from the lobby and hang two lights
+A Put two weatherproof lights under the new canopy
+A Run a cable out and light the canopy
+H canopy no lights, 2 w/proof fittings
+V People stand under the new roof outside in the gloom. A lamp or two on the underside is all it's missing
+N Canopy posts are bolted to good footings
+
+# installation | pump isolator | add | plant
+S the transfer pump has no isolator near it
+S you have to walk to the main board to switch off the transfer pump
+F put a lockable isolator on the wall beside the pump
+F break into the cable and fit an isolator within reach
+A Fit a lockable isolator beside the transfer pump
+A Give the transfer pump its own switch within reach
+H transfer pump no local isolator, fit one
+V To work on that pump you must go up a floor and turn off half the board. There should be a red handle right next to it
+N Pump, coupling and pipework are recent
+
+# installation | fan starter | add | plant
+S the new roof fan is up but has no starter
+S roof fan is bolted down with its cable left coiled
+F mount a starter, wire it to the board and set the overload
+F take the cable to a new starter in the plant room
+A Wire the new roof fan through a starter
+A Mount a starter for the roof fan and connect its cable
+H new roof fan needs starter + wiring
+V The big blower on the roof is ready to go as far as nuts and bolts are concerned. It has no way of being switched on
+N Ductwork is on and the belts are tight
+
+# installation | spare circuit for ovens | add | in
+S the second oven has no circuit
+S new oven arrived and the kitchen board has no breaker for it
+F run a new cable from the board on its own breaker
+F fit a breaker and a cooker outlet for it
+A Run a new circuit for the second oven
+A Put in a breaker and cable for the new oven
+H 2nd oven, own circuit reqd, breaker + cable
+V Our new oven is a very big bread bin until someone brings it power. It can't share with the first one
+N Extract hood above it is ready
+
+# installation | corridor sensor | add | in
+S the corridor lights are on day and night
+S corridor lights have no sensor, they are switched at the board
+F fit two motion sensors and wire them to the lighting circuit
+F sensors at each end so the lights only come on when needed
+A Fit motion sensors to the corridor lights
+A Wire two sensors into the corridor lighting
+H corridor lights 24/7, fit 2 motion sensors
+V We are lighting an empty corridor all night. Could the lamps notice when somebody is there and only then come on
+N Ceiling tiles are easy to lift
+
+# installation | gate intercom cable | add | out
+S the new gate has no intercom
+S visitors at the gate have to phone us to be let in
+F run a cable to the gate post and fit an intercom with a release
+F call button at the gate, handset at the desk
+A Wire an intercom from the gate to the front desk
+A Run a cable out and fit a call button at the gate
+H gate no intercom, run cable + fit
+V People arriving at the fence wave their arms until someone looks up. A button that rings the desk would be kinder
+N Gate post was concreted in last week
+
+# installation | battery light in lift lobby | add | in
+S the lift lobby has no emergency light
+S no battery light was ever put in the lift lobby
+F add one on the lighting circuit with a test key
+F one self contained emergency light by the lift
+A Put an emergency light in the lift lobby
+A Add a battery light by the lift
+H lift lobby no emerg light, add 1
+V If the supply went, whoever steps out of the lift steps into black. All the other lobbies have a lamp that stays on
+N Lift itself was serviced in March
+
+# installation | extra panel meter | add | plant
+S no meter on the main panel so we can't see what we use
+S we'd like to see the load on the main panel
+F fit a meter with current clamps in the panel door
+F add a power meter, there is a blank space for it
+A Fit a power meter to the main panel
+A Add a meter in the blank space on the panel door
+H main panel no meter, fit in blank
+V We get a bill and no clue where it went. A little screen on the big grey board showing the amps would tell us
+N Panel room fan is running
+
+# inspection | dead socket row | test | in
+S a whole row of sockets in the office is dead
+S four sockets along the window wall have no power
+F test the circuit and find out where it stops
+F check the breaker and the cable and let us know
+A Find out why the window wall sockets are dead
+A Test the socket circuit along the window wall and report
+H window wall sockets dead, test, report
+V All the plugs on one side of the office gave up together. Which bit of wire is to blame? Tell us before opening the wall up
+N Wall lining there was painted last month
+
+# inspection | outside lights | check | out
+S some of the outside lights don't come on at night
+S not sure how many outside lights are out
+F go round after dark and list the dead ones
+F check each light and mark the bad ones on a plan
+A Go round the outside lights after dark and list the dead ones
+A Check which outside lights aren't working
+H outside lights, list dead ones after dark
+V Some lamps round the building shine and some sulk. A walk after dark with a pencil and a plan would give us the count
+N Columns and bases look fine
+
+# inspection | portable tools | yearly test | in
+S plugs and leads in the workshop are due their yearly test
+S test stickers on the workshop drills have run out
+F test each lead and tool and sticker the good ones
+F check them all and give us a list of any that fail
+A Test the plugs and leads on the workshop tools
+A Do the yearly lead and plug test in the workshop
+H workshop tools, leads + plugs test, list fails
+V Every drill and kettle has a little dated sticker and all the dates have gone by. Someone with a tester needs to work through them
+N Bench guards were checked in May
+
+# inspection | cable on the roof | check condition | out
+S the cables on the roof have been in the sun for years
+S sheath on the roof cables looks cracked
+F check the cables from end to end and take photos
+F see if the insulation is still sound and report
+A Check the condition of the cables on the roof
+A Look over the roof cables for cracked sheath and report
+H roof cables sheath cracking? check, photos
+V Up on the roof the black leads have gone grey and brittle. Would they last another winter? Look, test, tell
+N Roof covering and gutters are fine
+
+# inspection | switchboard torque | check connections | plant
+S connections in the main switchboard haven't been checked since it was built
+S main board is due a check of its terminals
+F check each terminal is tight and write the readings down
+F torque check only, tell us if any are hot
+A Check the terminals in the main switchboard
+A Go through the main board and record any loose terminal
+H main sw/board terminal check, record
+V Screws in the big switch cupboard work loose over the years. Someone should go along them all with the right tool and a sheet of paper
+N Room is dry and the door closes
+
+# inspection | light circuit for rewire | survey | in
+S we need to know what lighting circuits the first floor has
+S no drawings for the first floor lighting
+F trace each light back to its breaker and draw it up
+F survey the wiring and send us a sketch
+A Survey the lighting circuits on the first floor
+A Trace the first floor lights back to the board and draw them up
+H 1st floor lighting ccts, trace + sketch
+V Nobody drew up which lamp belongs to which breaker upstairs. We want a sketch before talking about new ones
+N Ceiling is staying as it is
+
+# inspection | motor overload trips | check settings | plant
+S the starter for the extract motor keeps tripping
+S overload on the extract starter has gone three times this month
+F measure the current and compare with the overload setting
+F check the setting and the supply and let us know
+A Check the overload setting on the extract motor starter
+A Measure what the extract motor draws and tell us why the starter trips
+H extract starter tripping, check o/l setting + amps
+V The little red flag in the starter box keeps popping up. Is the box too touchy or is it telling the truth? Measure it please
+N Fan spins freely and the belt is good
+
+# inspection | alarm panel fault light | check | in
+S the alarm panel has a fault light on
+S yellow light showing on the alarm panel since last week
+F read the log and find which loop it is
+F check the battery and the wiring and report
+A Check why the alarm panel shows a fault light
+A Read the log on the alarm panel and tell us what the fault is
+H alarm panel fault light on, read log
+V There's a small yellow eye staring at us from the box by the entrance. What does it want? Just find out
+N Entrance doors close properly
+
+# inspection | generator changeover | test | plant
+S the generator hasn't been tried on load this year
+S standby supply is due its test run
+F switch over, time it and note the volts
+F run it for an hour and fill in the log
+A Test the changeover from mains to generator
+A Run the generator on load and record the readings
+H generator changeover test, log volts + time
+V If the lights go out, does the thing in the shed really take over? Try it one evening and write down how long it took
+N Fuel tank is full and its slab is dry
+
+# inspection | sockets in new partition | test | in
+S sockets in the new partition have never been tested
+S new wall has eight sockets and no test sheet
+F test them all and send the sheet
+F check earth and polarity on each and sign the sheet
+A Test the eight sockets in the new partition
+A Check the sockets in the new wall and send us the test sheet
+H 8 sockets in new wall, test + sheet
+V The new wall is up and it has plug points. Nobody will say in writing that they're good to use
+N Partition is boarded and painted
+
+# repair | loose light switch | refix | in
+S the light switch in the meeting room is coming off the wall
+S meeting room switch moves when you press it
+F tighten the screws and check the wires behind
+F fix it back to the box, switch works fine
+A Fix the loose light switch in the meeting room
+A Tighten up the wobbly switch by the meeting room door
+H mtg room lt switch loose, tighten
+V Press for light and the whole plate goes into the wall. It works well, only its screws have given up
+N Door frame beside it is solid
+
+# repair | dead office lights | trace and fix | in
+S half the lights in the open office are out, the tubes are good
+S two rows of office lights went off together
+F there's a wire off in one of the fittings, find it and re-make it
+F get them back on, probably a bad connection in the ceiling
+A Get the two dead rows of office lights working again
+A Find the broken connection and get the office lights back on
+H 2 rows office lights out, loose wire, fix
+V Half of us work in daylight and half in dusk since yesterday. The lamps are good. Something has come undone above the tiles
+N Ceiling grid has no damage
+
+# repair | socket with burnt wire | make good | in
+S the kettle socket smells hot and one wire is brown
+S one wire behind the kettle socket has overheated
+F cut the wire back and re-make it, socket tested fine
+F make good the cable end and tighten it
+A Make good the overheated wire behind the kettle socket
+A Cut back and re-make the wire at the kettle socket
+H kettle socket wire overheated, cut back + remake
+V There's a warm smell when we make tea, from the plug point and not from the kettle. One of the wires in the back needs trimming to clean metal
+N Worktop isn't marked
+
+# repair | trapped cable | free and protect | in
+S a cable has been trapped under the racking foot
+S racking is standing on a cable and the sheath is squashed
+F jack the foot, pull it out and sleeve the damaged bit
+F free it and tape up the sheath, cores tested good
+A Free the cable trapped under the racking and sleeve it
+A Get the squashed cable out and make the sheath good
+H cable trapped under racking foot, free + sleeve
+V When they put the racks up, one leg landed on a black lead. It has a dent but still works. Pull it clear and wrap it
+N Rack foot can be jacked without unloading
+
+# repair | dim emergency light | clean and reset | in
+S the emergency light in the store stays dim
+S green charging lamp is off on the store emergency light
+F clean the battery contacts and reset it
+F contacts are dirty, clean them and test it again
+A Clean the contacts and reset the emergency light in the store
+A Get the dim emergency light in the store charging again
+H store emerg light dim, clean contacts + reset
+V The little lamp that says charging has gone off on the one in the store. It only needs its battery ends scraping and a reset
+N Shelves below can be moved
+
+# repair | conveyor sensor wiring | reconnect | in
+S the photo sensor on the conveyor has a broken wire
+S conveyor stops at random because a sensor wire is broken
+F join the wire and clip it away from the rollers
+F re-make the plug on the sensor cable
+A Mend the broken sensor wire on the conveyor
+A Re-make the plug on the conveyor sensor cable
+H conveyor sensor wire broken, re-make plug
+V The line stops as if something were in the way, and nothing is. The thin lead to the little eye has a break in it
+N Belt, rollers and motor are fine
+
+# repair | outside light water | dry and seal | out
+S water has got into the light over the back door
+S the back door light trips the circuit when it rains
+F dry it out, seal the cable entry and put it back
+F new gasket and a dab of sealant, the fitting is good
+A Dry out and seal the light over the back door
+A Stop the rain getting into the back door light
+H back door light wet, trips in rain, dry + seal
+V Each time it rains the lamp by the back door takes half the building's lights with it. Tip the water out and seal it up
+N Door and canopy don't leak
+
+# repair | panel cooling fan wire | reconnect | plant
+S the little fan in the control panel has stopped, its wire is off
+S control panel is getting hot since its fan lead came off
+F push the lead back on and secure it
+F re-make the connection to the panel fan
+A Reconnect the cooling fan inside the control panel
+A Put the loose lead back on the panel fan
+H ctrl panel fan lead off, reconnect
+V The grey cabinet used to hum and now it's silent and hot. One of the leads inside has slipped off its tab
+N Fan blades turn by hand
+
+# repair | heater thermostat wiring | tighten | wash
+S the water heater cuts in and out, wire loose on its thermostat
+S loose wire on the water heater thermostat
+F tighten it and check the heater comes up to temperature
+F re-make the terminal on the thermostat, it tested all right
+A Tighten the loose wire on the water heater thermostat
+A Sort out the bad connection on the water heater thermostat
+H water heater stat wire loose, tighten
+V Hot one minute and cold the next. The part that decides how hot is healthy but one of its wires is wobbling
+N Tank, valve and pipes are all dry
+
+# repair | alarm sounder | rewire | in
+S the alarm sounder in the canteen is quiet, one wire has pulled out
+S canteen bell didn't ring in the drill, the wire is out
+F put the wire back and test the bell
+F re-connect it and try it with the panel
+A Reconnect the alarm bell in the canteen
+A Put the canteen alarm sounder back on its wires and test it
+H canteen alarm sounder dead, wire out, reconnect
+V Everyone else heard the drill and the canteen carried on eating. The bell in there has a wire hanging down
+N Ceiling round it is sound
+
+# replacement | broken outlets | swap | in
+S two outlets in the workshop have broken faces
+S workshop outlets are cracked and one has a piece missing
+F take them off and fit new metal ones
+F new outlets on the same boxes please
+A Change the two broken outlets in the workshop
+A Fit new metal outlets in place of the cracked ones
+H workshop 2 outlets cracked, new metal ones
+V You can see inside two of the plug points by the benches. They've been hit once too often. Tougher new ones on the same spots
+N Benches don't need to move
+
+# replacement | lobby light fittings | swap | in
+S the light fittings in the lobby have yellowed and two are dead
+S lobby lights are past it, you can't get parts for them
+F take the old lights down and fit new LED ones
+F six new light fittings in the same places
+A Change the six old light fittings in the lobby
+A Take down the lobby lights and fit new LED ones
+H lobby 6 old light fittings, swap for LED
+V Visitors walk in under lamps the colour of old teeth. The shop stopped selling the parts years ago. Six fresh ones please
+N Lobby ceiling was painted last year
+
+# replacement | main isolator | swap | plant
+S the isolator for the chiller won't turn any more
+S chiller isolator handle has snapped and the switch is stuck
+F take it out and fit a new isolator of the same rating
+F new isolator is in the store, swap it over
+A Change the broken isolator for the chiller
+A Fit a new isolator in place of the stuck one
+H chiller isolator stuck, handle snapped, new one
+V The red handle that turns the big cooler off has come away in someone's hand. What is behind it is stuck too. There's a new one in the store
+N Chiller fans and pump are running well
+
+# replacement | damaged cable run | rewire | in
+S rats have eaten the cable above the kitchen ceiling
+S kitchen cable has been chewed through in several places
+F pull it out and run a new cable
+F too many bites to join, run a new length
+A Run a new cable above the kitchen in place of the chewed one
+A Pull out the chewed cable and put a new one through
+H kitchen cable chewed by rats, run new
+V Something with teeth has been living over the kitchen and it likes the taste of wire. The whole length should come out and another go in
+N Holes in the wall have been filled
+
+# replacement | outdoor socket | swap | out
+S the outside socket by the garage has corroded
+S cover has come off the garage outside socket and it is full of rust
+F take it off and put a new weatherproof one on
+F new outdoor socket with a cover, same position
+A Change the corroded outside socket by the garage
+A Put a new weatherproof socket by the garage
+H garage o/s socket corroded, new w/proof one
+V The plug point on the garage wall has gone green and orange inside. Even a dry day trips it. A new one with a lid please
+N Garage door runs well
+
+# replacement | motor starter coil unit | swap | plant
+S the starter on the return fan has burnt out
+S return fan starter is black inside and smells
+F fit a new starter and set the overload
+F new starter in the same box, old one out
+A Change the burnt starter on the return fan
+A Fit a new starter for the return fan
+H return fan starter burnt out, new one
+V The fan is fine but the box that starts it went bang and left soot. Another box of the same size please
+N Fan belt and bearings are good
+
+# replacement | motion sensors | swap | in
+S the motion sensors in the toilets have failed
+S lights stay off in the toilets as the sensors are dead
+F take the old sensors out and fit new ones
+F three new sensors, same type
+A Change the dead light sensors in the toilets
+A Fit new motion sensors in the toilets
+H toilets light sensors dead x3, new ones
+V You sit there waving your arms and still it stays dark. The three little eyes in the ceiling have gone blind for good. New ones please
+N Cisterns and taps are fine
+
+# replacement | alarm panel batteries | swap | in
+S the batteries in the alarm panel are flat and swollen
+S alarm panel batteries failed their test
+F take them out and fit two new ones
+F new pair of batteries, date them
+A Change the batteries in the alarm panel
+A Fit two new batteries in the alarm panel and date them
+H alarm panel batts swollen, fit 2 new
+V The box by the entrance would last about ten seconds without the mains. What it leans on in a power cut has puffed up. Two fresh ones
+N Panel shows no other faults
+
+# replacement | wall heater | swap | in
+S the wall heater in the gatehouse has burnt out
+S gatehouse panel heater is dead and its element is broken
+F take it off the wall and wire in a new one
+F new heater on the same spur
+A Change the dead wall heater in the gatehouse
+A Wire in a new panel heater at the gatehouse
+H gatehouse wall heater dead, new one same spur
+V The guard sits in his coat since the white box under the window went cold. It's been opened and it's beyond help. A new one to go on the same wires
+N Window and door seals are good
+
+# replacement | distribution board cover | swap | plant
+S the distribution board in the workshop is rusted through
+S workshop board has rusted and its breakers are loose
+F take the old board out and fit a new one, same circuits
+F new board and breakers, move the cables across
+A Change the rusty distribution board in the workshop
+A Fit a new board in the workshop and move the circuits over
+H workshop dist board rusted, new board, same ccts
+V Years of damp have eaten the box that feeds the workshop. The switches in it rattle. A complete new box and the same wires going back
+N Roof leak above it was mended in summer

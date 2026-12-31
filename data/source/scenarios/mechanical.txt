@@ -657,3 +657,443 @@ A Fit a new lifting ram to the bay one leveller
 H bay 1 leveller ram scored, new ram
 V The plate that comes up to meet the lorry just groans and leaks. The shiny rod under it has deep scratches so there's no saving it
 N Pit walls and edge angles are fine
+
+# installation | kitchen extract fan | add | in
+S the new servery has no extract fan
+S steam from the servery drifts into the canteen
+F fit an extract fan and duct it to the outside wall
+F needs a fan and about three metres of duct
+A Fit an extract fan over the new servery
+A Put a fan and duct in to take the steam out of the servery
+H new servery no extract, fan + 3m duct
+V Glasses steam up all through lunch since the servery opened. Something has to draw it out through the wall
+N Power point is there for it
+
+# installation | second conveyor | add | in
+S line two is packed by hand as it has no conveyor
+S the new belt conveyor for line two is in crates
+F assemble it, level it and set the belt running
+F put it together and bolt it to the floor
+A Build and level the new conveyor on line two
+A Assemble the belt conveyor for line two
+H line 2 conveyor in crates, assemble + level
+V Line one has a moving belt and line two has tired arms. Everything for another is in crates along the wall
+N Power drop is already above it
+
+# installation | transfer pump | add | plant
+S we empty the wash tank with buckets, there's no pump on it
+S new transfer pump and motor for the wash tank has arrived
+F mount the pump and motor and line up the coupling
+F bolt the pump down, align it and guard the shaft
+A Mount the new transfer pump and motor by the wash tank
+A Set the wash tank pump on its frame and align the motor
+H wash tank pump + motor, mount, align, guard
+V Emptying the wash tank is a bucket job. The machine that will do it instead is in a box, motor and shaft included
+N Hoses and valves will be fitted after
+
+# installation | bearing guards | add | in
+S the shaft ends on the conveyor stick out with no caps
+S no covers on the conveyor bearings, sleeves catch on them
+F make caps and bolt them on
+F fit end covers to all eight bearings
+A Fit covers over the conveyor shaft ends
+A Put end caps on the eight conveyor bearings
+H conveyor shaft ends bare, fit 8 covers
+V There are spinning stubs at elbow height all down the line. They want something over them
+N Emergency stops were tested in June
+
+# installation | supply air fan | add | plant
+S the paint booth has extract but no supply fan
+S booth sucks the door shut because no air is blown in
+F fit a supply fan and duct with a filter
+F add a fan on the inlet side to balance it
+A Fit a supply fan to the paint booth
+A Add a fan and filter to blow air into the booth
+H paint booth no supply air, add fan + filter
+V You need two hands to open the booth door when it's running. It breathes out and never breathes in. Give it something that blows
+N Booth door and frame are straight
+
+# installation | compressed air point | add | in
+S the new bench has no compressed air
+S we drag an air hose across the floor to the new bench
+F take a drop off the air main with a regulator and coupling
+F run the air line over and fit two outlets
+A Run a compressed air drop to the new bench
+A Add an air outlet with a regulator at the new bench
+H new bench no comp air, add drop + reg
+V Tools at the new bench need puff and there's none there. A line down from the pipe the compressor feeds would do it
+N Bench is fixed and lit
+
+# installation | gearbox breather | add | plant
+S oil is pushed out of the new gearbox because it has no breather
+S new gearbox was sent without a breather plug
+F fit a breather in the top port and check the oil level
+F there is a port for it on top, it only needs one adding
+A Fit a breather to the new gearbox
+A Add a breather plug to the gearbox on the mixer
+H new gbox no breather, fit in top port
+V When it gets warm it dribbles from its seals as the air inside can't get out. A little vent on the top is missing
+N Motor flange is tight
+
+# installation | exhaust damper | add | plant
+S cold air falls back down the exhaust duct when the fan is off
+S no backdraught damper on the exhaust fan
+F fit a gravity damper after the fan
+F put a non return flap in the duct
+A Fit a backdraught damper to the exhaust duct
+A Put a flap in the exhaust duct so the cold can't come back
+H exh duct cold air blowing back, fit damper
+V With the fan off, winter walks in through the grille. The duct has nothing to close behind it
+N Fan and starter are fine
+
+# installation | pallet lift table | add | in
+S people are bending down to load pallets all day
+S new lift table is still in the crate
+F bolt it down, fill it with oil and test it
+F set it in place and fix it to the floor
+A Set up the new lift table at the loading point
+A Bolt down the pallet lift table and fill it with oil
+H new lift table in crate, bolt down + test
+V Backs are suffering at the end of the line. The thing that brings pallets up to waist height has come and nobody has put it in
+N Floor there is flat and strong
+
+# installation | office air conditioner | add | in
+S the server room has no cooling
+S server room is at thirty degrees with the door open
+F mount a wall unit and a condenser outside
+F put a small air conditioner in, pipes through the back wall
+A Put an air conditioner in the server room
+A Mount a cooling unit for the server room
+H server room no cooling, fit split unit
+V The room with all the computers could bake bread. We'd like a cooler in there, it only has a door to prop open now
+N A spare power feed is there
+
+# inspection | extract fan noise | check | in
+S the toilet extract fan has got loud
+S extract fan in the toilets rattles at night
+F check the bearings and the mounting and report
+F find what is rattling and let us know
+A Find out what is rattling in the toilet extract fan
+A Check the bearings on the toilet extract fan
+H toilet extract fan rattling, check brgs + mounts
+V Something over the toilets sounds like a tin of nails. It still pulls air. What is it, and how long has it got
+N Lights on the same switch work
+
+# inspection | drive belts | check | plant
+S the drive belts in the plant room haven't been looked at since spring
+S we don't know which fan belts are due
+F check each belt for cracks and tension and list them
+F go round the fans and note the belt sizes and wear
+A Check all the fan belts in the plant room
+A Go round the drive belts and list the worn ones
+H plant room belts, check wear + tension, list
+V Every fan up there hangs on a loop of rubber. We'd like to know which loops are close to snapping
+N Panels and lights up there are fine
+
+# inspection | pump bearing temperature | measure | plant
+S the condenser pump bearing feels hot
+S bearing housing on the condenser pump is too hot to touch
+F take the temperature every hour for a shift
+F measure it and check the grease, then let us know
+A Take temperatures on the condenser pump bearings
+A Check why the condenser pump bearing runs hot
+H cond pump brg hot, log temps + check grease
+V You could fry an egg on one end of that pump. Its twin is barely warm. Find out what's going on in there
+N Pipes and valves round it are normal
+
+# inspection | air compressor service check | check | plant
+S the air compressor hours are past the service mark
+S compressor is asking for a service on its screen
+F check the oil, belt and filters and tell us what it needs
+F give it a once over and send a list of parts
+A Check the oil, belt and filters on the air compressor
+A Give the compressor a once over and list what it needs
+H compressor past svc hrs, check oil/belt/filter
+V The air machine says it wants attention. Before we order the big kit, see which bits really need it
+N Isolator and cable are sound
+
+# inspection | duct cleanliness | check | in
+S black dust is coming out of the ceiling grilles
+S dust from the ducts is settling on the desks
+F open the duct in two places and take photos
+F put a camera in the duct and see how dirty it is
+A Check how dirty the ducts are above the office
+A Open the duct in two places and send photos
+H black dust from grilles, check inside duct
+V We wipe the desks and by noon they're speckled again. It blows down from above. What does the inside of that metal tunnel look like
+N Filters were changed in April
+
+# inspection | hoist brake | test | in
+S the hoist lets the load slip a bit when it stops
+S brake on the workshop hoist may be worn
+F load test it and measure the slip
+F test the brake and tag it, tell us what you find
+A Test the brake on the workshop hoist
+A Load test the hoist and measure how far it slips
+H hoist slipping on stop, brake test
+V Let go of the button and the load carries on for a hand's width. Is that allowed? Someone should measure it with a proper weight
+N Pendant and wiring were tested in July
+
+# inspection | conveyor chain | measure stretch | in
+S the drive chain on the pallet conveyor is noisy
+S pallet conveyor chain looks slack
+F measure the stretch and check the sprockets
+F check the wear on the chain and report
+A Measure the wear on the pallet conveyor chain
+A Check the chain and sprockets on the pallet conveyor
+H pallet conveyor chain slack, measure stretch
+V The metal links that pull the pallets along droop in the middle. Are they worn out or only loose? Put a gauge on them
+N Drive motor is running cool
+
+# inspection | cooling tower gearbox | check oil | out
+S the cooling tower gearbox may be low on oil
+S oil streaks on the outside of the cooling tower gearbox
+F check the level and look for the leak
+F dip it, take a photo and send us the level
+A Check the oil level in the cooling tower gearbox
+A See whether the cooling tower gearbox is losing oil
+H cooling twr gbox oil streaks, check level
+V There are dark tears down the side of the gear case on the tower. How much is left inside
+N Fan blades and motor sound normal
+
+# inspection | air handler belt guard gap | check | plant
+S the air handler shakes when it starts
+S air handler has a wobble on start up
+F look at the fan, belts and mounts and say what's loose
+F watch it start, check the pulleys and report
+A Check why the air handler shakes on start up
+A Look at the belts and pulleys on the air handler and report
+H AHU shakes at start, check pulleys + mounts
+V For the first minute the big air box dances and then it calms down. Come and see it start and tell us what you think
+N Ceiling below has no cracks
+
+# inspection | damper actuator travel | check | in
+S the damper on the fresh air duct doesn't seem to open fully
+S we think the fresh air damper only opens halfway
+F stroke it, watch the blade and note the angle
+F check the travel and the linkage and let us know
+A Check how far the fresh air damper opens
+A Watch the fresh air damper move and record the angle
+H fresh air damper half open? check travel
+V On hot days the rooms stay stuffy. Somebody ought to look in the duct and see how far the flap really swings
+N Control signal was measured and is right
+
+# repair | noisy extract fan | tighten and balance | in
+S the extract fan in the kitchen vibrates, its bolts are loose
+S kitchen extract fan shakes the ceiling
+F tighten the mounts and balance the wheel
+F clean the grease off the blades and tighten it down
+A Tighten the mounts on the kitchen extract fan
+A Stop the kitchen extract fan shaking
+H kitchen extract fan vibrating, clean + tighten
+V The cutlery dances when the hood is on. The fan above is caked in grease and loose on its bolts. Clean it and pull it tight
+N Hood and lights are fine
+
+# repair | conveyor belt tracking | adjust | in
+S the belt on the packing conveyor rubs the side frame
+S packing conveyor belt has run off to one side
+F adjust the end roller and get it running central
+F track it back to the middle, belt isn't damaged
+A Adjust the packing conveyor so the belt runs in the middle
+A Track the conveyor belt away from the side frame
+H packing conveyor belt off centre, track it
+V The belt on the packing line leans on the frame and squeaks. It needs steering back to the middle, a turn on the end roller or so
+N Motor and sensors work well
+
+# repair | stiff conveyor bearing | grease | in
+S a bearing on the conveyor is dry and squeaking
+S conveyor bearing squeaks all shift
+F clean it and pump some grease in
+F flush it and re-grease, there's no play in it
+A Grease the squeaking bearing on the conveyor
+A Clean and re-grease the dry conveyor bearing
+H conveyor brg squeaking, clean + grease
+V A mouse lives in the end of the line and it screams all day. That shaft end hasn't seen grease in years
+N Belt and guards are good
+
+# repair | pump coupling guard | refit | plant
+S the coupling guard on the water pump has come loose and rubs the shaft
+S guard on the pump drive is touching the coupling
+F bend it back, bolt it down and check the clearance
+F re-fix it with new bolts, the guard is fine
+A Re-fix the loose coupling guard on the water pump
+A Bolt the guard back clear of the pump shaft
+H pump coupling guard rubbing, refix
+V A scraping sound from the pump, and it's only the tin cover touching what spins. Pull it clear and bolt it properly
+N No water round the pump
+
+# repair | air line leak | seal | in
+S the air line over the benches is leaking at a tee
+S hissing from a compressed air joint above the benches
+F take the tee apart, seal it and do it up
+F shut that leg off and re-seal the joint
+A Seal the leaking compressed air joint over the benches
+A Stop the hiss from the air line above the benches
+H comp air tee hissing over benches, reseal
+V Even with every tool hung up you can hear the money hissing away over the benches. One joint wants sealing
+N Lights are clear of the line
+
+# repair | air handler drive | realign | plant
+S the air handler eats belts because the pulleys are out of line
+S pulleys on the air handler don't line up
+F line them up with a straight edge and re-tension
+F shift the motor over and set the belts right
+A Line up the pulleys on the air handler
+A Re-align the motor and fan pulleys on the air handler
+H AHU pulleys out of line, realign
+V Rubber dust builds up inside the air unit, as the two wheels the belts run on aren't opposite each other. Shift one across
+N Motor current is normal
+
+# repair | gearbox mounting bolts | tighten | in
+S the gearbox on the turntable has worked loose on its base
+S turntable jerks because the gearbox moves on its bolts
+F pull the bolts up, lock them and check the chain
+F re-torque the bolts and put lock nuts on
+A Tighten the loose gearbox on the turntable
+A Re-torque the turntable gearbox bolts and lock them
+H turntable gbox loose on base, re-torque
+V Pallets get a jolt halfway round. The gear lump underneath rocks on its feet. Tighten its feet
+N Floor bolts for the frame are tight
+
+# repair | sticking hoist trolley | clean and free | in
+S the hoist trolley sticks halfway along the beam
+S trolley wheels on the hoist are full of dirt
+F clean the wheels, oil them and dress the burr on the beam
+F free it up and run it end to end
+A Free the sticking hoist trolley
+A Clean and oil the trolley wheels on the hoist
+H hoist trolley sticks mid beam, clean + oil
+V Lifting is fine, moving along isn't. The little cart on the beam stops dead in the middle as if it had met a wall
+N Beam is straight
+
+# repair | cooler fan blade | straighten | out
+S a fan blade on the outside cooler is bent and hits the grille
+S cooler fan ticks against its guard
+F straighten the blade and check it runs true
+F bend it back and set the guard straight
+A Straighten the bent fan blade on the outside cooler
+A Stop the cooler fan hitting its guard
+H o/s cooler fan ticking on guard, straighten blade
+V Tick, tick, tick from the cooler outside. A stone must have bent one of the blades. Ease it back so it misses the grille
+N Cooler pad and pipes are fine
+
+# repair | duct support | rehang | in
+S a hanger has come off the duct over the workshop
+S workshop duct is sagging where a rod has dropped
+F jack it up and fix the hanger rod back
+F re-hang it, the duct isn't dented
+A Re-hang the sagging air duct over the workshop
+A Put the dropped hanger back on the workshop duct
+H workshop duct sagging, hanger off, rehang
+V The big silver tube over the machines has a dip in it. One of the rods it hangs from has let go of the roof
+N Roof steel is sound
+
+# replacement | supply fan belts | swap | plant
+S the belts on the supply fan are cracked and shiny
+S supply fan is slipping, belts are worn out
+F fit a new matched set and tension them
+F both belts to be new, they are on the hook
+A Fit new belts to the supply fan
+A Change the worn belts on the supply fan
+H supply fan belts worn, new set
+V There's a burnt rubber smell from the big fan and what drives it has more cracks than an old tyre. A new pair hangs on the hook
+N Pulleys are in line
+
+# replacement | conveyor bearing | swap | in
+S the head bearing on the conveyor has broken up
+S conveyor end bearing is grinding, balls are falling out
+F pull it off and press a new one on
+F new bearing and seal at the drive end
+A Change the broken bearing at the head of the conveyor
+A Fit a new drive end bearing to the conveyor
+H conveyor head brg broken up, new brg + seal
+V We found little steel balls on the floor under the end of the line. The shaft wobbles like a loose tooth. New bearing please
+N Belt isn't torn
+
+# replacement | exhaust fan | swap | out
+S the exhaust fan on the roof has rusted through
+S roof exhaust fan casing has holes in it and the wheel is bent
+F lift the old one off and put a new fan on the same curb
+F complete new fan, same size
+A Take the rusted exhaust fan off the roof and fit a new one
+A Change the roof exhaust fan
+H roof exh fan rusted out, new unit
+V That thing on the roof that breathes out for the building is more hole than metal. We want another of the same dropped in its place
+N Isolator beside it is good
+
+# replacement | compressor filter and oil | change | plant
+S the oil in the air compressor is black
+S compressor oil and filter are long overdue
+F drain it, fit new filters and fill it with new oil
+F new oil, oil filter and air filter
+A Change the oil and filters in the air compressor
+A Fit new filters to the compressor and fill it with fresh oil
+H compressor oil black, new oil + filters
+V What comes out of the air machine's dipstick looks like treacle. New filters, new oil and bin the old lot
+N Pressure is holding well
+
+# replacement | hoist hook | swap | in
+S the hook on the hoist has opened up
+S hoist hook is stretched and the latch won't close
+F fit a new hook and latch and test it
+F new bottom block with hook, old one to be cut up
+A Fit a new hook to the hoist
+A Change the stretched hoist hook and its latch
+H hoist hook opened up, new hook + latch
+V The big steel finger that holds the load isn't as curled as it was. It can't be bent back. Another one with a catch that shuts
+N Chain and beam measured fine
+
+# replacement | pump and motor set | swap | plant
+S the old transfer pump has worn out and the shaft is scored
+S transfer pump casing is cracked and its bearings are gone
+F take the pump and motor out and set the new one in
+F new pump set on the same base, align it after
+A Swap the worn transfer pump for the new one
+A Take the old transfer pump out and mount the new pump and motor
+H transfer pump worn out, new pump set, align
+V It rattles, it groans, it hardly moves a drop. The whole thing, motor and all, is to go and the one in the crate takes its place
+N Valves each side hold tight
+
+# replacement | conveyor motor gearbox | swap | in
+S the drive unit on the outfeed conveyor has failed
+S outfeed conveyor gear motor is locked solid
+F unbolt it and fit the spare drive unit
+F spare is on the shelf, swap it and tension the chain
+A Change the failed drive unit on the outfeed conveyor
+A Fit the spare gear motor to the outfeed conveyor
+H outfeed conv gear motor seized, fit spare
+V The end of the line won't budge and what turns it is jammed solid. We have a spare on the shelf with a tag on it
+N Supply to it tested good
+
+# replacement | guard mesh | swap | in
+S the mesh on the conveyor guard is torn
+S holes in the machine guard big enough for a hand
+F cut the old mesh off and fix new on
+F new mesh panel on the same frame
+A Fit new mesh to the conveyor guard
+A Change the torn mesh on the machine guard
+H conveyor guard mesh torn, new mesh
+V The wire net that keeps hands away from the rollers has a hole a cat could use. New net on the old frame
+N Interlock switch works
+
+# replacement | air handler fan bearings | swap | plant
+S the fan bearings in the air handler are worn
+S air handler fan shaft has play in both bearings
+F lift the shaft and fit two new bearings
+F new bearings both ends, then re-tension the belts
+A Fit new fan bearings in the air handler
+A Change both worn bearings on the air handler fan
+H AHU fan brgs worn, 2 new
+V Grab the shaft in the big air box and it moves up and down. It shouldn't. What it runs in should be new at both ends
+N Belts and pulleys are recent
+
+# replacement | duct section | swap | in
+S a length of duct over the kitchen has rusted out
+S greasy water drips through holes in the kitchen duct
+F take the bad section down and fit a new one
+F two metres of new duct, sealed at both ends
+A Fit a new length of duct over the kitchen
+A Change the rusted section of kitchen duct
+H kitchen duct rusted, 2m new section
+V Brown drops land on the chef from the metal tunnel overhead. That part of it is lace now. Take it down and put a new piece in
+N Fan at the end of it runs well

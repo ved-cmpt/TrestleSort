@@ -657,3 +657,443 @@ A Change the broken timber on the bench outside
 H courtyard bench slats broken, all new
 V You can't sit in the courtyard without falling through. The iron ends will outlive us all but the wood between them has had its day
 N Paving under it is level
+
+# installation | cupboard in classroom | build | in
+S the classroom has no cupboard for books
+S books are piled on the window sill in the classroom
+F build a cupboard with doors along the back wall
+F make a unit with shelves and two doors
+A Build a book cupboard along the back wall of the classroom
+A Fit a cupboard with doors in the classroom
+H classroom no cupboard, build w/ 2 doors
+V Thirty children and not one place to put a book away. Something with doors and a few levels inside, on the back wall
+N Radiator is on the other wall
+
+# installation | door to new office | hang | in
+S the new office has a frame but no door
+S door for the new office is leaning on the wall
+F hang it on three hinges and fit the lock
+F cut it to size, hang it and put the handle on
+A Hang the door in the new office
+A Fit the new office door, hinges and lock
+H new office door not hung, hinges + lock
+V The new manager waves at everyone who walks by, since there's nothing in the doorway to shut. It's leaning on the wall, waiting
+N Light switch is on the right side
+
+# installation | shelf over desks | add | in
+S we want a shelf over the desks for box files
+S no shelf space above the reception desks
+F put up a long shelf on strong brackets
+F two timber shelves, fixed to the studs
+A Put up a shelf above the reception desks
+A Fix two shelves on the wall over the desks
+H shelf above reception desks, strong brackets
+V Box files cover every desk and the wall above is empty. That empty wall could be working for us
+N Sockets are lower down
+
+# installation | partition in store | build | in
+S the store needs dividing so half can be locked
+S we want to close off half of the store
+F put a timber partition across with a door
+F stud wall, plywood both sides and a lockable door
+A Build a timber partition across the store
+A Divide the store with a stud wall and a door
+H store, partition across + lockable door
+V Half of what is in the store is worth stealing. We'd like that half behind a wall of its own with a door that locks
+N Lights already cover both halves
+
+# installation | handrail on deck | add | out
+S the deck has a drop at one end and no rail
+S nothing to hold on to along the edge of the deck
+F put up posts and a timber handrail
+F timber rail and balusters along the open side
+A Fit a timber handrail along the edge of the deck
+A Put posts and a rail on the open side of the deck
+H deck open edge, add timber rail
+V Lean back too far on the wooden terrace and you meet the flower bed. The open side should have something to stop you
+N Deck boards are sound
+
+# installation | threshold strip at doors | add | in
+S there's a gap in the floor where the two rooms meet
+S no strip in the doorway between the carpet and the vinyl
+F cut an oak strip and screw it down
+F fit a wooden threshold across the opening
+A Fit a wooden threshold strip in the doorway
+A Put an oak strip across the gap in the doorway
+H doorway carpet/vinyl gap, fit oak strip
+V Heels catch where the carpet stops and the other floor starts. A neat strip of wood across there would hide the gap
+N Door clears by a finger
+
+# installation | loft ladder and hatch | add | in
+S there's no hatch to get into the loft
+S we can't get up to the loft over the hall
+F cut an opening between the joists and fit a hatch
+F frame a hatch and put a folding ladder on it
+A Cut and frame a hatch into the loft
+A Fit a loft hatch with a ladder over the hall
+H no loft access, frame hatch + ladder
+V There's a whole empty space above the hall and no way in but a dream. A square lid with steps that fold down would do
+N Cables run well clear of the spot
+
+# installation | shuttering for steps | build | out | concrete is poured by others
+S the new steps need formwork
+S nothing is made up yet to pour the new steps in
+F make shutters for five steps and brace them
+F cut the risers in ply and prop them well
+A Make the formwork for the new steps
+A Build and brace the shutters for the five steps
+H formwork for 5 new steps, build + brace
+V Five steps will be poured at the back. First someone has to make the wooden mould for them, good and stiff
+N Digging out is finished
+
+# installation | bench seating | build | in
+S the changing room has no benches
+S people stand on one leg to change their shoes
+F make slatted benches along two walls
+F timber benches with hooks above
+A Build slatted timber benches in the changing room
+A Fit benches and a coat hook rail in the changing room
+H changing rm no benches, slatted timber x2
+V Getting your boots off in the changing room is a balancing act. Somewhere to sit along the walls would help everybody
+N Floor drain is in the middle
+
+# installation | window trim | add | in
+S the new office windows have no trim round them
+S you can see foam round the new windows
+F cut and fix architrave round each window
+F fit timber casing to four windows
+A Fit timber trim round the new office windows
+A Case the four new windows in wood
+H 4 new windows no casing, fit trim
+V Yellow foam bulges out all round the new windows. A bit of wooden edging would make them look finished
+N Blinds go up afterwards
+
+# inspection | doors on ground floor | survey | in
+S several doors on the ground floor don't shut properly
+S we need a list of the ground floor doors that stick
+F check every door, hinge and frame and write it down
+F go round and note which ones drag, drop or rattle
+A Check every door on the ground floor and list the bad ones
+A Go round the ground floor doors and note which ones stick
+H grd floor doors, check each, list faults
+V Some doors downstairs need a push, some a pull and some a prayer. Which is which? Give us a list with numbers
+N Key card readers aren't part of this
+
+# inspection | hinges on fire doors | check | in
+S some hinges on the corridor doors squeak and look worn
+S not sure the corridor door hinges are the right type
+F check the hinges and screws on each door and report
+F look at each hinge, count the loose screws
+A Check the hinges on the corridor doors
+A Look at every corridor door hinge and count the loose screws
+H corridor doors, check hinges + screws
+V The heavy doors down the corridor groan when they swing. Are what they hang on still good? Have a look at each
+N Closers were adjusted in June
+
+# inspection | outside stairs timber | check for rot | out
+S the wooden steps at the back feel spongy
+S outside timber stairs haven't been checked this year
+F probe the treads and the strings and mark any rot
+F check each step and send us photos
+A Check the outside timber stairs for rot
+A Probe the wooden steps at the back and mark the soft ones
+H o/s timber stairs spongy, probe for rot
+V Going out the back way, the steps give a little under you like cake. Which of them can still be trusted? Prod them all
+N Concrete pad at the bottom is good
+
+# inspection | cupboard locks and doors | check | in
+S we don't know how many lockers have broken doors
+S locker doors in the changing room are in a bad way
+F count the broken hinges and doors and list them
+F check them one by one and send a list
+A Check the wooden locker doors and list the broken ones
+A Count the broken locker doors in the changing room
+H lockers, count broken doors + hinges
+V Half of the wooden lockers flap open by themselves. Before we order timber we want to know which numbers
+N Benches are fine
+
+# inspection | skirting for damp | check | in
+S the skirting in the hall is coming away and looks damp
+S paint is flaking off the hall skirting
+F take a length off, look behind and tell us what you see
+F put a damp meter on the wood and note the readings
+A Check behind the hall skirting for damp
+A Take a length of hall skirting off and look at the back
+H hall skirting flaking, damp? look behind
+V The painted wood at the bottom of the hall wall is peeling like a sunburn. Is it wet behind? One piece off and a look
+N Pipes in that wall were tested dry
+
+# inspection | partition for shelves | check strength | in
+S we want to hang shelves on the meeting room partition
+S will the meeting room partition take the weight of shelves
+F find the studs and tell us where they are
+F open a small hole and see if there's ply behind the board
+A Check whether the meeting room partition can carry shelves
+A Find and mark the studs in the meeting room partition
+H mtg rm partition, take shelves? find studs
+V We'd love to put books on that thin wall. Would it stay up? Knock on it, find the timbers and mark where they are
+N Screen on the other side stays
+
+# inspection | window frames | check for rot | out
+S the wooden window frames on the north side need checking
+S paint has gone from the north side window frames
+F probe the sills and joints and mark any soft wood
+F go round the frames and list the bad ones
+A Check the wooden window frames on the north side for rot
+A Probe the north side sills and frames and list the soft ones
+H north side timber window frames, check rot
+V On the side that never sees the sun, the windows look grey and tired. How much of the wood is still hard? Poke each one
+N Glass is all in one piece
+
+# inspection | cabinet doors alignment | check | in
+S the new cabinet doors don't line up
+S gaps between the new kitchen cabinet doors are uneven
+F measure the gaps and check if the carcass is square
+F check it against the drawing and send us your notes
+A Check why the new kitchen cabinet doors don't line up
+A Measure the gaps on the new cabinet doors
+H new kitchen cabinet doors uneven, measure
+V The brand new kitchen looks as if it was hung by a sailor. Is it the hinges or the boxes? Measure and tell us who to ring
+N Tap and sink are already in
+
+# inspection | deck fixings | check | out
+S screws are coming up out of the deck
+S nobody has checked the deck for two years
+F check the screws and joist hangers and count the loose ones
+F go over the whole deck and mark the loose boards
+A Check the deck for loose boards and screws
+A Go over the deck fixings and mark any that have lifted
+H deck screws lifting, check all, mark
+V Bare feet and raised screw heads don't mix. How many are sticking up on the terrace? Walk it with a stick of chalk
+N Lights along the edge are flush
+
+# inspection | stair handrail fixing | check | in
+S the handrail on the side stairs moves a bit
+S not sure how the side stairs handrail is fixed
+F check each bracket and what it's screwed into
+F pull test the rail and tell us which brackets move
+A Check the brackets on the side stairs handrail
+A Pull test the handrail on the side stairs
+H side stairs h/rail moves, check brackets
+V Put your weight on the rail on the side stairs and it thinks about it. Which of its brackets are to blame? No fixing yet
+N Stair lights are on a sensor
+
+# repair | door off its hinge | rehang | in
+S the canteen door has dropped on its hinges
+S canteen door drags on the floor
+F take it off, pack the hinges and hang it again
+F longer screws in the top hinge and plane the bottom
+A Re-hang the canteen door so it stops dragging
+A Pack the hinges on the canteen door and hang it straight
+H canteen door dropped, repack hinges, rehang
+V The way in to the canteen has drawn a neat arc on the floor. It hangs low on one side. Lift it back up
+N Floor there was polished last month
+
+# repair | split door frame | glue and screw | in
+S the frame round the staff room door has split
+S staff room door frame has cracked by the lock
+F glue it, clamp it and screw a plate over it
+F fill and screw the split, the frame can stay
+A Glue and screw the split door frame at the staff room
+A Make good the cracked frame by the staff room lock
+H staff rm door frame split at lock, glue + screw
+V Someone forgot a key and used a shoulder. The wood beside the lock has a long crack. Glue and a couple of screws would hold it
+N Lock and door are undamaged
+
+# repair | broken shelf bracket | refix | in
+S a shelf in the store has come off its brackets
+S one end of the store shelf has dropped
+F put the bracket back with longer screws
+F fix the shelf back up, the board is fine
+A Fix the dropped shelf back up in the store
+A Screw the shelf bracket back to the wall in the store
+H store shelf dropped one end, refix bracket
+V Paint tins slid down one after another when the plank they stood on tipped at one end. Put that end back where it was
+N Light above still works
+
+# repair | gap in partition | fill | in
+S the partition has cracked along a joint
+S long crack in the plasterboard next to the lift
+F rake it out, tape it and fill it
+F screw the board back and fill the joint
+A Fill the crack in the partition by the lift
+A Screw back and fill the plasterboard joint by the lift
+H partition jt cracked by lift, tape + fill
+V A line runs from floor to ceiling on the thin wall beside the lift. The board has come away from its stud. Pull it in and hide the line
+N Lift call button is on the other wall
+
+# repair | cupboard doors catching | adjust hinges | in
+S the kitchen cupboard doors rub against each other
+S two cupboard doors in the tea room won't close
+F adjust the hinges and check they line up
+F turn the hinge screws and set the gap even
+A Adjust the hinges on the tea room cupboard doors
+A Get the two cupboard doors closing without rubbing
+H tea room cupbd doors rub, adjust hinges
+V Close one in the tea room and the other pops open, like an old comedy. A few turns of a screwdriver on the hinges would do it
+N Sink and tap are nothing to do with it
+
+# repair | loose deck step | refix | out
+S the bottom step of the deck is loose
+S deck step moves when you put your foot on it
+F take the old screws out and bolt it back
+F fix a block under it and screw it down
+A Fix the loose bottom step on the deck
+A Bolt the deck step back to its frame
+H deck btm step loose, bolt back
+V The first tread up to the wooden terrace tips forward and throws you at the door. The board is good, what holds it isn't
+N Paving in front of it is firm
+
+# repair | window that won't close | ease | in
+S the office window won't shut, the wood has swollen
+S wooden window in the office sticks open
+F plane the edge and re-paint it
+F ease it, oil the catch and check it shuts
+A Plane the swollen office window so it closes
+A Ease the wooden window that won't shut
+H office timber window swollen, ease + shut
+V There's a draught as the window next to the printer won't go back in its hole. It has soaked up the rain. Shave the edge a little
+N Glass and lock are whole
+
+# repair | loose stair nosing | refix | in
+S the wooden edge on a stair is loose
+S stair nosing has come up on the third step
+F glue it and screw it down flush
+F re-fix the nosing, plug the screw holes
+A Fix the loose nosing on the third stair
+A Glue and screw the stair edge back down
+H 3rd stair nosing loose, glue + screw
+V The front lip of the third step clicks when you tread on it. It's a strip of wood that has let go. Stick it down before it goes missing
+N Carpet stops at the landing
+
+# repair | formwork leaking | seal | out | fault shows up in the concrete
+S the formwork for the wall leaks at a joint
+S there's a gap in the shutters at the corner
+F seal the joint and wedge the corner tight
+F tape the gap and add a clamp, panels are good
+A Seal the gap in the wall formwork
+A Tighten the corner of the shutters and close the gap
+H wall shutters gap at corner, seal + wedge
+V Grey milk will run out at the corner if that wooden mould isn't closed up better. The panels are good, they only need drawing together
+N Steel inside is fixed
+
+# repair | scuffed counter front | patch | in
+S the front of the reception counter has a hole kicked in it
+S reception counter panel is dented and split
+F patch it with ply and laminate over the top
+F glue the split, fill it and touch it up
+A Patch the kicked in front of the reception counter
+A Make good the split panel on the reception counter
+H reception counter front split, patch
+V Years of impatient shoes have broken through the front of the desk where visitors stand. A patch and a bit of filler should hide it
+N Cables behind it are clipped back
+
+# replacement | warped door | swap | in
+S the door to the boiler room has warped
+S boiler room door is bent and won't close
+F take it off and hang a new one
+F new solid door, use the old hinges
+A Hang a new door on the boiler room
+A Change the warped boiler room door
+H boiler rm door warped, new door
+V Heat has given the way in to the boiler room a curve like a banana. No plane will save it. A flat one in the same frame please
+N Boiler and pipes aren't part of this
+
+# replacement | broken hinges | swap | in
+S the hinges on the gym doors have worn out
+S gym door hinges are bent and one has snapped
+F take the doors down and fit new heavy hinges
+F six new hinges, same holes if they line up
+A Fit new hinges to the gym doors
+A Change the worn hinges on the gym doors
+H gym doors hinges worn, 6 new HD
+V The big pair into the gym clank and lean on each other. What they swing on is metal paste by now. New ones, heavier this time
+N Doors themselves are flat and solid
+
+# replacement | rotten outside door frame | swap | out
+S the frame of the garden door has rotted all the way up
+S garden door frame is soft and the screws won't hold
+F take it out and fit a new hardwood frame
+F new frame and sill, hang the same door in it
+A Fit a new frame to the garden door
+A Take out the rotten garden door frame and put a new one in
+H garden door frame rotten, new hardwood frame
+V The wood round the garden door is held together by its paint. Filling it again would be a joke. New timber on all sides
+N Step outside is level
+
+# replacement | broken shelves | swap | in
+S two shelves in the kitchen store have snapped
+S shelf boards in the kitchen store are broken and stained
+F take them out and fit new boards
+F cut two new shelves from thicker ply
+A Fit two new shelves in the kitchen store
+A Change the snapped shelf boards in the kitchen store
+H kitchen store 2 shelves snapped, new ply
+V Tins of tomatoes were too much for two of the boards in the kitchen store. Thicker ones cut to the same length please
+N Brackets are strong enough
+
+# replacement | partition panel | swap | in
+S a panel of the office partition is smashed
+S desk went through the office partition and broke a full sheet
+F take the broken sheet off and fix a new one
+F new board from floor to ceiling, tape the joints
+A Fix a new sheet on the smashed office partition
+A Change the broken board on the office partition
+H office partition board smashed, new full sheet
+V They were moving a desk and it went straight through the thin wall. That sheet is in three pieces. New one, floor to ceiling
+N Studs behind are straight
+
+# replacement | deck stairs | rebuild | out
+S the timber steps up to the deck have rotted
+S deck steps are rotten and one has broken
+F take them away and build new ones
+F new treads and sides in treated timber
+A Build new timber steps up to the deck
+A Take down the rotten deck steps and make new ones
+H deck steps rotten, build new, treated timber
+V Getting up to the wooden terrace means picking which plank might hold. They have all had their day. A new set of steps please
+N Deck itself was passed in spring
+
+# replacement | cupboard unit | swap | in
+S the cupboard in the cleaner's room has fallen apart
+S cleaner's cupboard is chipboard and has soaked up water
+F take it out and fit a new unit
+F new cupboard in ply, same size
+A Fit a new cupboard in the cleaner's room
+A Take out the swollen cleaner's cupboard and build another
+H cleaners cupbd collapsed, new unit in ply
+V Where the mops live has turned to porridge from the bottom up. The doors fell off last. A new one made of something better
+N Tap over it no longer drips
+
+# replacement | window casing | swap | in
+S the wooden casing round the stair window is split and loose
+S stair window trim has been painted so often it's falling off
+F take the old trim off and fit new
+F new timber casing on all four sides
+A Fit new wooden casing round the stair window
+A Change the split trim on the stair window
+H stair window casing split, new trim 4 sides
+V Pieces of painted wood from round the window keep turning up on the stairs. There isn't enough left to nail back. New all the way round
+N Window opens and shuts well
+
+# replacement | formwork props and panels | swap | out | site materials shared with concrete crew
+S two shutter panels for the column are broken
+S column formwork panels are split and won't clamp up
+F make two new panels and scrap the old ones
+F new ply and timbers for both panels
+A Make two new formwork panels for the column
+A Change the split column shutter panels
+H column formwork 2 panels split, make new
+V Two sides of the wooden box for the column have cracked where the clamps go. They can't take another pour. Knock up a new pair
+N Clamps and props are good
+
+# replacement | door handles and lock | swap | in
+S the lock on the office door has broken and the handle hangs down
+S office door latch is worn out and won't hold
+F take it off and fit a new lock and handles
+F new mortice lock, same size, two keys
+A Fit a new lock and handles to the office door
+A Change the broken latch on the office door
+H office door lock broken, new lock + handles
+V The door is shut but any breeze opens it. What should click doesn't click any more and the handle droops. New set, same holes
+N Door and frame are square

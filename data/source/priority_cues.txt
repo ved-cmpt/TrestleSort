@@ -26,6 +26,26 @@ Nobody has given us a deadline | there's no deadline | no deadline given
 It is not stopping anyone from working | it isn't stopping anyone | not stopping anyone
 Would be good to have at some point | at some point | sometime
 We only noticed it on Monday and it can wait its turn | it can wait its turn | can wait its turn
+Not a rush job, we have a spare to use meanwhile | we have a spare to use meanwhile | spare in use
+We've put a sign up and people walk round it | people just walk round it for now | sign up, people walk round
+Work stopped for ten minutes when it happened, all normal again since | all normal again since | back to normal
+Whoever is waiting for this hasn't told us, so take it as it comes | take it as it comes | as it comes
+Handy to do when you're here for something else | when you're here for something else | with next job
+There used to be a date for this but it was dropped | the date for it was dropped | date dropped
+We only use that part of the building now and then | we only use that part now and then | rarely used area
+Put it down for whenever you have a free hour | whenever you have a free hour | free hour job
+Not something to come out specially for | no need to come out specially | no special trip
+The team can carry on as they are | the team can carry on as they are | team carrying on
+It doesn't hold anybody up, it just looks bad | it just looks bad, nobody is held up | cosmetic, not held up
+Bottom of the pile is fine | bottom of the pile is fine | bottom of pile
+The visit went ahead without it, so there's no hurry now | the visit went ahead without it | visit done, no hurry
+Season is quiet, choose your own moment | choose your own moment | your choice when
+Orders are still going out as normal | orders are still going out as normal | orders going out ok
+We've lived with it since last summer | we've lived with it since last summer | lived with it for a year
+Do it in the same trip as the others if you can | in the same trip as the others | same trip as others
+A few people have mentioned it, nobody is stuck | nobody is stuck | nobody stuck
+One to pick up between other work | between other work | between jobs
+Just logging it so it's written down | just logging it | logging only
 
 [expedited]
 The packing crew is standing about until this is done | the packing crew is standing about until then | packing crew stood
@@ -44,24 +64,52 @@ The painters turned up and couldn't start | the painters are here and can't star
 We are at a stop now, the handover on Friday is not the worry | we are at a stop now | stopped now
 The gang is on site and idle | the gang is on site and idle | gang idle
 No orders are going out until somebody deals with this | no orders are going out until then | no orders going out
-Whole team is on their hands today because of it | the whole team is idle today | team idle today
+The whole team is sat on its hands today because of it | the whole team is idle today | team idle today
 Work next door had to break off halfway | work next door had to break off | work broken off
 We can't do another thing till it's finished | we can't do another thing till then | stuck till done
 The room is shut and the class has been turned away | the class has been turned away | class turned away
 Goods in is closed, drivers are being sent off | drivers are being sent off | goods in closed
 Three trades are waiting behind this one right now | three crews are waiting behind this right now | 3 crews waiting now
+My whole crew is in the canteen drinking tea until it's fixed up | my whole crew is drinking tea until then | crew in canteen
+We have had to shut the area and send people away | we've had to send people away | area shut
+Nothing can go in or out of there now | nothing can go in or out now | no way in or out
+Day shift can't start | day shift can't start | shift can't start
+The machine is off and four people with it | the machine is off and four people with it | m/c off, 4 people idle
+We're stuck, next step can't begin without this | we're stuck without it | stuck
+Work halted at ten this morning | work halted at ten this morning | halted since 10
+Fitters are here now with nothing they can do | the fitters are here with nothing they can do | fitters stood
+The job is dead in the water till this is out of the way | the job is dead in the water till then | job dead till then
+Floor team have been told to stay at home | the floor team have been told to stay at home | team told to stay home
+All deliveries are being turned round at the gate | deliveries are being turned round at the gate | deliveries turned round
+Everybody is waiting on this one thing | everybody is waiting on this | everyone waiting
+The contractor has pulled off site until it is dealt with | the contractor has pulled off site | contractor off site
+Not one box has left the building today | not one box has left the building today | no boxes out today
+We've parked the whole job because of this | we've parked the whole job because of it | whole job parked
+The hire crane is here by the hour and can't be used | the hire crane is here and can't be used | crane hired + idle
+Kitchen has closed and lunch is off | the kitchen has closed and lunch is off | kitchen closed today
+It was due on Thursday anyway, but now nobody can get on | nobody can get on at all now | nobody can get on
+Machine operators have been sent to sweep the yard | the operators have been sent to sweep up | operators idle
+There is no work happening here at the moment | there's no work happening here now | no work happening
 
 [scheduled]
-Has to be done before {event} {on} | before {event} {on} | b4 {brief} {by}
-{Event} is {on} and we'd like it finished by then | in time for {event} {on} | {brief} {by}
-It's on the list for {event} {on} | ahead of {event} {on} | for {brief} {by}
-We're not held up yet, but it is needed by {by} | by {by} at the latest | by {by}
-Nothing is stopped at the moment, it just has to be ready for {event} {on} | ready for {event} {on} | ready for {brief} {by}
-{By} is the date we were given, {event} comes straight after | by {by}, {event} comes straight after | due {by}
-No panic today, though {event} is {on} | no later than {by}, for {event} | {brief} is {by}
-Please have it done by {by} | by {by} please | by {by} pls
-We've promised it for {event} {on} | promised for {event} {on} | promised for {by}
-There is {event} {on} and this is one of the open items | as {event} is {on} | open item, {brief} {by}
+Has to be done before {event} {on} | before {event} {on} | b4 {brief} {short}
+{Event} is {on} and we'd like it finished by then | in time for {event} {on} | {brief} {short}
+It's on the list for {event} {on} | ahead of {event} {on} | for {brief} {short}
+We're not held up yet, but it is needed by {by} | by {by} at the latest | by {short}
+Nothing is stopped at the moment, it just has to be ready for {event} {on} | ready for {event} {on} | ready for {brief} {short}
+{By} is the date we were given, {event} comes straight after | by {by}, {event} comes straight after | due {short}
+No panic today, though {event} is {on} | no later than {by}, for {event} | {brief} is {short}
+Please have it done by {by} | by {by} please | by {short} pls
+We've promised it for {event} {on} | promised for {event} {on} | promised for {short}
+{Event} is {on} and this is one of the open items | as {event} is {on} | open item, {brief} {short}
+Our lease says it must be finished by {by} | to be finished by {by} | finish by {short}
+Would you fit it in ahead of {event}, that's {on} | some time ahead of {event} {on} | ahead of {brief} {short}
+Everyone is working as usual, but {event} {on} can't go ahead with it like this | {event} {on} depends on it | {brief} {short} depends on it
+{Event} was moved to {by}, so that's our new date for this | new date is {by}, same as {event} | new date {short}
+I need to be able to say it's done at {event} {on} | so it's done for {event} {on} | done for {brief} {short}
+Can wait a few days but not past {by} | not past {by} | not past {short}
+Whoever comes, please work to {by}, that's {event} | work to {by}, that's {event} | work to {short}
+There's still time, {event} isn't until {by} | {event} isn't until {by} but it must be ready | ready for {short}
 
 [events]
 the tenant walk round | tenant walk
@@ -89,19 +137,20 @@ the new team starting | new team
 the site meeting | site mtg
 the ribbon cutting | opening
 
+# after a sentence | after "by" | short
 [days]
-on Monday | Monday
-on Tuesday | Tues
-on Wednesday | Wednesday
-on Thursday | Thurs
-on Friday | Friday
-on the 9th | the 9th
-on the 14th | the 14th
-on the 21st | the 21st
-on the 28th | the 28th
-next Tuesday | next Tuesday
-next Wednesday | next Weds
-first thing Monday | Monday morning
-at the end of the week | the end of the week
-at the end of the month | the end of the month
-on Friday afternoon | Friday noon
+on Monday | Monday | Mon
+on Tuesday | Tuesday | Tues
+on Wednesday | Wednesday | Weds
+on Thursday | Thursday | Thurs
+on Friday | Friday | Fri
+on the 9th | the 9th | 9th
+on the 14th | the 14th | 14th
+on the 21st | the 21st | 21st
+on the 28th | the 28th | 28th
+next Tuesday | next Tuesday | next Tues
+next Wednesday | next Wednesday | next Weds
+first thing Monday | Monday morning | Mon am
+at the end of the week | the end of the week | end of week
+at the end of the month | the end of the month | end of month
+on Friday afternoon | Friday noon | Fri noon

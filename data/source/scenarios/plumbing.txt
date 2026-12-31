@@ -657,3 +657,443 @@ A Fit a new filter and bowl to the ice machine feed
 H ice m/c water filter bowl split, new housing
 V There's parcel tape round the clear bowl that cleans the water for the ice. It has split top to bottom. New bowl and insert
 N Ice machine and its plug are fine
+
+# installation | extra tap in store | add | in
+S there's no tap in the cleaner's store on the top floor
+S cleaners carry water up from the floor below
+F tee into the cold pipe and put a tap over a small sink
+F a tap and a bucket sink, waste into the stack
+A Put a tap and bucket sink in the top floor cleaner's store
+A Run a cold pipe to the cleaner's store and fit a tap
+H top flr cleaners store no tap, add tap + sink
+V Our cleaners climb a floor with full buckets every evening. Water on tap up there would save their backs
+N Shelves in there can come down
+
+# installation | toilet in site office | add | in
+S the site office has no toilet
+S space for a toilet has been left behind the site office
+F fit a toilet and basin and connect to the drain
+F run water in and waste out to the soil pipe
+A Put a toilet and basin in the site office
+A Pipe up a new toilet behind the site office
+H site office no wc, fit wc + basin
+V It's a five minute walk when nature calls at the site office. A room has been set aside with nothing in it yet
+N Door and light for it are done
+
+# installation | valve on hose line | add | out
+S the hose line outside has no shut off
+S no way of isolating the garden hose pipe in winter
+F fit a valve inside the wall and a drain down point
+F put a stop valve on it before it goes through the wall
+A Fit a shut off valve on the outside hose line
+A Put a valve on the garden pipe so we can drain it
+H hose line no isolation, fit valve + drain pt
+V Every frost we worry about the pipe to the garden, as it can't be shut off or emptied. It wants a small valve indoors
+N Wall is brick and sound
+
+# installation | second water heater | add | wash
+S the new shower room runs out of hot water
+S one water heater isn't enough for the new shower room
+F fit a second heater and pipe it in beside the first
+F link another tank to the hot pipe with its own valves
+A Pipe in a second water heater for the shower room
+A Add another water heater and connect it to the hot pipe
+H shower rm short of HW, add 2nd heater, pipe in
+V The third person in the shower room always screams. The tank is too small for the crowd and needs a friend next to it
+N Spur for it has been put in
+
+# installation | drain in plant room | add | plant
+S the plant room has no floor drain
+S water from the valves has nowhere to go in the plant room
+F put a floor drain in and run it to the gully
+F connect a new drain and trap to the pipe below
+A Put a floor drain in the plant room
+A Run a new drain from the plant room to the gully
+H plant room no fl drain, add + connect
+V Any time someone empties a pipe up there it's mops and towels. It should run away through the floor by itself
+N Hole through the floor is cored already
+
+# installation | drinking fountain | add | in
+S we want a drinking fountain in the gym
+S gym has no drinking water
+F run a cold pipe and a waste from the changing room
+F fit the fountain on the wall and pipe it in
+A Pipe in a drinking fountain in the gym
+A Fit a water fountain on the gym wall with a drain
+H gym no drinking water, fit fountain
+V People come out of the gym with dry mouths and nowhere to go. The new fountain is in a box in the office
+N Wall is solid block
+
+# installation | grease trap | add | in
+S the kitchen sinks have no grease trap
+S grease from the sinks goes straight down the drain
+F fit a trap under the pot sink and connect both wastes
+F put a grease trap in line before the drain
+A Fit a grease trap to the kitchen sinks
+A Put a grease trap on the pot sink waste
+H kitchen sinks no grease trap, fit in line
+V Everything fatty from the pans goes straight into the pipe and sets like candle wax. We should be catching it first
+N Floor under the sinks is tiled
+
+# installation | shower drain pump pipe | add | in
+S the basement shower has no pipe up to the drain
+S basement shower tray is in and the waste isn't connected
+F run the waste to the lift pump and up to the stack
+F connect the tray and take a riser to the main drain
+A Connect the basement shower waste to the main drain
+A Run a waste pipe from the basement shower
+H basement shower waste not connected, run pipe
+V A lovely new shower in the basement, and the hole in the tray leads nowhere
+N Lift pump has been wired
+
+# installation | water softener | add | plant
+S the pipes scale up because we have no softener
+S taps and heaters are full of limescale
+F fit a softener on the cold main with a bypass
+F cut one in after the meter with three valves
+A Fit a water softener on the cold main
+A Put a softener in after the meter
+H hard water, no softener, fit w/ bypass
+V Kettles, taps, shower heads, all furred up like old bones. We'd like the water treated where it comes in
+N Socket for its controls is there
+
+# installation | leak detector valve | add | plant
+S if a pipe bursts at night nothing shuts the water off
+S no automatic shut off on the server room water pipe
+F fit a shut off valve and a probe under the pipe
+F cut in a valve that closes when the floor gets wet
+A Fit an automatic shut off valve on the pipe over the server room
+A Cut a leak shut off valve into the server room water pipe
+H server rm pipe, no auto shut off, fit valve
+V There's a water pipe above our most expensive computers. We'd sleep better if it could shut itself when it leaks
+N Pipe itself is only a year old
+
+# inspection | dripping taps count | check | wash
+S several taps in the washrooms drip
+S we'd like a list of dripping taps
+F go round every washroom and note which ones drip
+F check the taps and basins and send us the list
+A Go round the washrooms and list the dripping taps
+A Check every tap in the washrooms and note the bad ones
+H dripping taps in washrooms, make list
+V Walk through any washroom and you hear plop, plop. How many are doing it, and where? A list will do for the moment
+N Mirrors and lights are fine
+
+# inspection | drain before works | check | out
+S we need to know if the drain by the kitchen is sound before building over it
+S no record of the drain under the new extension
+F put a camera through it and send the film
+F check the drain for cracks and roots
+A Run a camera through the drain by the kitchen
+A Check the drain under the extension for cracks
+H drain under extension, camera survey
+V They want to build on top of a pipe nobody has looked in for thirty years. Send something with a lens down it first
+N Ground above hasn't been dug yet
+
+# inspection | valves in plant room | exercise and tag | plant
+S no one has turned the plant room valves for years
+S plant room valves have no tags
+F open and close each one and note any that stick
+F check them and give us a list with positions
+A Check every valve in the plant room and note any that stick
+A Turn each plant room valve and list the stiff ones
+H plant room valves, turn + tag, list stiff ones
+V When we need them, will all those wheels and levers actually turn? Try each one, put it back and write it down
+N Pumps can stay running
+
+# inspection | leak under sink | find source | in
+S water is collecting in the cupboard under the kitchen sink
+S cupboard under the kitchen sink is wet
+F find out if it's the tap, the trap or the hose
+F run the tap, look for the drip and let us know
+A Find where the water under the kitchen sink comes from
+A Check the trap and hoses under the kitchen sink for leaks
+H wet under kitchen sink, trap or hose? check
+V The bottles under the kitchen sink are standing in a puddle. We mop it and it comes back. Where does it come from
+N Cupboard base is swollen, leave it
+
+# inspection | toilet flush water use | test | wash
+S the toilets seem to use too much water
+S not sure the toilet cisterns are set right
+F measure the flush on each one and note it
+F check the water level in each cistern
+A Measure how much water each toilet uses per flush
+A Check the level in every toilet cistern
+H wc flush volumes, check each cistern
+V Each pull of the handle sounds like a waterfall. How many litres is it really? Measure a few and tell us
+N Cubicle doors are fine
+
+# inspection | roof tank | look inside | plant
+S the cold water tank hasn't been opened for two years
+S tank in the loft is due a look inside
+F lift the lid, take photos and note the temperature
+F check the tank for rust and dirt and report
+A Look inside the cold water tank and take photos
+A Check the loft water tank for dirt and rust
+H loft CW tank due check, photos + temp
+V All our cold water sits in a big box in the loft and nobody has seen inside it lately. Lift the lid and tell us if we'd still drink from it
+N Loft boards and light are good
+
+# inspection | heater pressure valve | test | wash
+S the relief valve on the canteen water heater hasn't been tested
+S no test record for the canteen heater safety valve
+F lift the lever, see that it seats again and note it
+F test it and write the date on the tag
+A Test the relief valve on the canteen water heater
+A Check that the canteen heater relief valve opens and shuts
+H canteen heater relief valve, test + tag
+V There's a small lever on the tank in the canteen that should be lifted once a year. The tag beside it is blank
+N Element and thermostat are new
+
+# inspection | pipe noise | find cause | in
+S there's a humming noise in the pipes near reception
+S pipes behind reception whistle when a tap is open
+F find which tap or valve sets it off and tell us
+F listen along the pipe and see where it starts
+A Find out what makes the pipes hum behind reception
+A Check which valve sets off the whistle in the pipes
+H pipes humming behind reception, trace source
+V Reception has a ghost that sings when someone runs water. Which pipe is it, and why
+N Air con was off when we heard it
+
+# inspection | shower temperatures | check | wash
+S showers in the gym run at different temperatures
+S one gym shower is much hotter than the rest
+F measure each shower and note the setting
+F check the mixing valves and send us the figures
+A Measure the temperature at each gym shower
+A Check the mixing valves on the gym showers
+H gym showers temps vary, measure each
+V Pick the wrong cubicle in the gym and you come out pink. Take a thermometer round them all and write down what you find
+N Extract in there is working
+
+# inspection | sewer smell in stairwell | trace | in
+S there's a drain smell in the basement stairwell
+S basement stairs smell of sewage after rain
+F smoke test the pipe and find out where it gets out
+F check the traps and the stack and let us know
+A Trace the drain smell in the basement stairwell
+A Smoke test the soil pipe by the basement stairs
+H basement stairs drain smell, smoke test
+V Hold your nose on the way down to the basement. It's worse when it has rained. Which joint is it leaking out of
+N Floor there is dry and uncracked
+
+# repair | leaking kitchen tap | reseal | in
+S the kitchen tap leaks round the base
+S water runs out under the kitchen tap when it's on
+F take it off, put new seals in and fit it back
+F new o ring and tighten the nut below
+A Stop the kitchen tap leaking at the base
+A Re-seal the kitchen tap where it meets the sink
+H kitchen tap leaking at base, new o ring
+V Turn it on and a second little river appears at the bottom of the spout. The tap is nearly new, its seal isn't
+N Worktop hasn't swelled yet
+
+# repair | leaking valve joint | tighten | plant
+S a valve on the cold main is leaking at the joint
+S water is dripping from the flange of the main valve
+F tighten the bolts evenly or put a new gasket in
+F drain that part and re-make the joint
+A Re-make the leaking joint at the cold main valve
+A Tighten the flange on the main valve so it stops dripping
+H cold main valve flange dripping, tighten/gasket
+V A saucer under the big wheel valve fills up by lunch. It drips from where it bolts to the pipe. Pull the bolts up
+N Pump next to it isn't leaking
+
+# repair | blocked toilet | clear | wash
+S the toilet by reception is blocked
+S reception toilet fills to the brim when you flush
+F plunge it, rod it and flush it a few times
+F clear the pipe, it's probably paper towels
+A Unblock the toilet by reception
+A Clear the blocked pan in the reception toilet
+H reception wc blocked, clear
+V Flush the one near reception and the water comes up when it should go down. Someone has put paper towels in it again
+N Floor has been mopped and closed off
+
+# repair | slow basin waste | clean | wash
+S the washroom basins drain slowly
+S basin in the washroom takes ages to empty
+F clean the trap and the waste and flush them
+F take the hair out and re-fit the trap
+A Clean out the slow washroom basins
+A Clear the trap on the slow draining basin
+H washroom basins slow, clean traps
+V You wash your hands in the water of the person before you. Soap and hair in the bend below, I'd guess. Clean it out
+N Basins are firm on the wall
+
+# repair | dripping shower head | descale | wash
+S the shower in the gym drips and sprays sideways
+S gym shower head is full of limescale
+F soak it, clean the jets and fit a new washer
+F descale it and put it back
+A Descale the dripping gym shower
+A Clean the gym shower head and stop it dripping
+H gym shower drips, descale + washer
+V One jet hits the wall, one hits the ceiling and it goes on dripping for an hour. Chalk in the holes. Soak it and put it back
+N Tray drains well
+
+# repair | leaking drain pipe joint | reseal | in
+S a drain pipe in the basement leaks at a joint
+S waste water is dripping from the pipe in the basement
+F clean the joint and fit a new seal
+F pull the joint apart, re-seal it and clip the pipe
+A Re-seal the leaking drain pipe joint in the basement
+A Stop the waste pipe dripping in the basement
+H basement drain pipe jt leaking, reseal
+V It isn't clean water, that drip in the basement, you can tell by the nose. One joint on the fat grey pipe has slipped
+N Slab below was washed down
+
+# repair | low water pressure at sink | clean strainer | in
+S hardly any water comes out of the lab tap
+S lab sink has almost no flow
+F clean the strainer and the valve below the sink
+F take the end off the tap, clean the filter and try again
+A Clean the strainer so the lab tap flows again
+A Get the flow back at the lab sink
+H lab tap no flow, clean strainer
+V Filling a beaker in the lab takes a full song on the radio. Next door is fine. Grit in the little gauze most likely
+N Lab bench and sink are sound
+
+# repair | outside tap split | patch frost damage | out
+S the pipe to the outside tap split in the frost
+S outside tap pipe has a crack from the ice
+F cut the bad bit out, put a coupling on and lag it
+F solder a sleeve over it and wrap it
+A Mend the split pipe to the outside tap
+A Put a sleeve on the frost damaged pipe outside
+H o/s tap pipe split by frost, sleeve + lag
+V Ice did what ice does and there's a neat little slot in the pipe on the outside wall. The tap survived. Join it and wrap it
+N Paving below is only wet
+
+# repair | toilet flush handle | adjust | wash
+S the toilet handle upstairs has to be pumped to flush
+S upstairs toilet only flushes on the third try
+F adjust the linkage and the water level
+F re-connect the lever inside the cistern
+A Adjust the flush on the upstairs toilet
+A Get the upstairs toilet flushing first time
+H upstairs wc handle, adjust linkage
+V You pump the handle upstairs like an old well and on the third go something happens. A link inside the tank has slipped
+N Pan and seat are fine
+
+# repair | water heater leak at valve | tighten | wash
+S the inlet valve on the water heater is leaking
+S water heater drips from the valve on the cold side
+F nip up the joint and dry it off
+F re-pack the valve, the tank is all right
+A Tighten the leaking inlet valve on the water heater
+A Stop the drip at the water heater cold valve
+H water heater inlet v/v dripping, nip up
+V There's a drip under the tank in the washroom but it comes from the small tap on the pipe, not from the tank. Pinch it up
+N Cable and spur are dry
+
+# replacement | worn taps | swap | wash
+S the washroom taps are worn out and won't close
+S push taps in the washroom stay on
+F take them off and fit new ones
+F six new taps for the basins
+A Fit new taps on the washroom basins
+A Change the six worn taps in the washroom
+H washroom 6 taps worn, new ones
+V Push down for water and it runs until teatime. New rubbers were tried twice. All six should go and new ones go on
+N Basins are staying
+
+# replacement | leaking valve | swap | plant
+S the valve on the tank outlet leaks through its body
+S tank outlet valve has a crack in the casting
+F drain the tank and fit a new valve
+F cut it out and put a full bore valve in
+A Fit a new valve on the tank outlet
+A Change the cracked valve at the tank
+H tank outlet v/v body cracked, new valve
+V Water beads out of the solid brass of the valve at the tank, so nothing can be tightened. Another valve please
+N Tank and stand aren't rusty
+
+# replacement | old lead pipe | swap | in
+S the drinking water pipe to the kitchen is lead
+S old lead pipe still feeds the kitchen tap
+F take it out and run a new pipe in plastic
+F new pipe from the meter to the kitchen
+A Change the lead water pipe to the kitchen
+A Run a new pipe to the kitchen tap and take the lead one out
+H kitchen feed is lead pipe, run new
+V The pipe that feeds the kitchen is older than all of us and made of the wrong metal. We want modern pipe from the meter up
+N Kitchen floor is coming up anyway
+
+# replacement | kitchen sink | swap | in
+S the kitchen sink has rusted through at the corner
+S kitchen sink leaks from a hole in the bowl
+F take it out and fit a new sink in the same hole
+F new steel sink, use the same tap and waste
+A Fit a new kitchen sink in place of the rusted one
+A Change the leaking kitchen sink and reconnect the waste
+H kitchen sink bowl holed, new sink, same tap
+V What we wash up in has a hole you can put a match through. It has been patched with putty. A new steel one for the same cut-out
+N Worktop is dry and sound
+
+# replacement | toilet seat and flush valve | swap | wash
+S the flush valve in the gents has worn out
+S gents toilet runs all the time, flush valve is finished
+F take the old valve out and fit a new one
+F new flush valve and washer for the cistern
+A Fit a new flush valve in the gents toilet
+A Change the worn flush valve in the gents cistern
+H gents cistern flush valve worn, new valve
+V The one in the gents never goes quiet as the bit that lets the water down no longer seals. We've a new insert for it
+N Cubicle lock was done in May
+
+# replacement | waste pipe run | swap | in
+S the waste pipe from the lab sinks is eaten away
+S lab waste pipe has gone brittle and leaks in three places
+F take it all down and run a new pipe
+F new pipe in acid proof plastic, same route
+A Run a new waste pipe from the lab sinks
+A Change the brittle waste pipe under the lab
+H lab waste pipe brittle, 3 leaks, renew
+V Whatever the lab pours away has been eating the pipe it goes through. Tape is no answer. The entire length should be new
+N Cable tray beside it is clean
+
+# replacement | outdoor hose tap | swap | out
+S the outside tap has snapped off
+S garden tap was knocked and the body has broken
+F shut it off and fit a new tap
+F new brass tap with a hose end
+A Fit a new outside tap by the garden door
+A Change the broken garden tap
+H o/s tap snapped off, new hose tap
+V A van door met the garden tap and won. There's a bung in the pipe for now. New one with a hose thread please
+N Wall and door weren't marked
+
+# replacement | drain pump pipework | swap | plant
+S the rubber hoses on the drain pump are perished
+S drain pump discharge pipe has split along its length
+F take the old pipe off and fit new from pump to stack
+F new pipe and clips, pump stays where it is
+A Fit a new discharge pipe to the drain pump
+A Change the split pipe between the drain pump and the stack
+H drain pump discharge pipe split, new pipe
+V The pump pushes and most of it lands on the floor, as the tube going up the wall is slit from end to end. New tube, same pump
+N Pump motor and float are good
+
+# replacement | water heater valve set | swap | wash
+S the relief valve on the washroom heater won't reseat
+S heater safety valve is passing all the time and is scaled up
+F take it off and fit a new one
+F new relief valve, same pressure
+A Fit a new relief valve to the washroom water heater
+A Change the scaled up safety valve on the water heater
+H washroom heater relief v/v passing, new one
+V The little valve that protects the tank lifted once and never closed again. Tapping it doesn't help. A new one costs less than the water
+N Tank and heating element are fine
+
+# replacement | shower tray | swap | wash
+S the shower tray in the staff changing room is cracked
+S cracked shower tray lets water into the floor
+F take the tray out and fit a new one on the drain
+F new tray and waste, seal it round
+A Fit a new shower tray in the staff changing room
+A Change the cracked shower tray and connect the waste
+H staff shower tray cracked, new tray + waste
+V Stand in the staff shower and the floor of it creaks and splits under your heel. Sealant lasted a week. A new base on the same outlet
+N Tiles stop above the tray
