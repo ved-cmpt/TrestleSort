@@ -40,9 +40,3 @@ weight = 600
 family = "Overpass"
 url = "app/static/fonts/overpass-latin-800-normal.woff2"
 weight = 800
-
-[theme.sidebar]
-backgroundColor = "#2A1631"
-secondaryBackgroundColor = "#3B2344"
-textColor = "#FFFFFF"
-borderColor = "#8E7797"
