@@ -1,0 +1,29 @@
+{
+  "about": "Light spelling noise, applied the same way for every label. Rates are shares of descriptions.",
+  "typo_rate": 0.24,
+  "second_typo_rate": 0.05,
+  "shorthand_rate": 0.12,
+  "lowercase_rate": 0.14,
+  "misspellings": {
+    "adjust": ["ajust"], "again": ["agian"], "bearing": ["bering", "bearng"], "bearings": ["berings"],
+    "before": ["befor"], "bracket": ["braket", "brackit"], "building": ["bulding", "buidling"], "cable": ["cabel"],
+    "ceiling": ["cieling", "celing"], "channel": ["chanel"], "clamp": ["clammp"], "compressor": ["compresser"],
+    "concrete": ["concrte", "conrete"], "conveyor": ["conveyer", "convayor"], "corridor": ["coridor", "corridoor"],
+    "cracked": ["craked", "crakced"], "cupboard": ["cubboard", "cuboard"], "damper": ["dampner"], "doesn't": ["doesnt"],
+    "don't": ["dont"], "drain": ["drian"], "existing": ["exisiting"], "faulty": ["falty"], "fitting": ["fiting"],
+    "floor": ["flor", "foor"], "frame": ["frme"], "gearbox": ["geerbox"], "grate": ["graet"], "handrail": ["hand rail"],
+    "heater": ["heeter"], "hinge": ["hindge"], "isn't": ["isnt"], "joint": ["jont"], "kerb": ["curb"], "kerbs": ["curbs"],
+    "leaking": ["leeking", "leakin"], "leak": ["leek"], "level": ["levle"], "lights": ["ligths"], "loose": ["lose", "looose"],
+    "manhole": ["man hole"], "motor": ["moter"], "needs": ["neeeds"], "partition": ["partion", "partishun"], "paving": ["pavin"],
+    "pipe": ["pip"], "pipes": ["pips"], "please": ["plese", "pleas"], "pump": ["pmup"], "report": ["reprt"],
+    "retaining": ["retaning"], "rotten": ["roten"], "seized": ["siezed", "seazed"], "shelves": ["shelfs"], "shutter": ["shuter"],
+    "someone": ["somone"], "surface": ["surfce"], "switch": ["swich"], "there's": ["theres"], "through": ["thru", "throught"],
+    "tighten": ["tihgten"], "until": ["untill"], "valve": ["vavle", "valv"], "waiting": ["wating"], "washroom": ["wash room"],
+    "water": ["watre"], "we're": ["were"], "weeping": ["weaping"], "where": ["were"], "won't": ["wont"], "wooden": ["woden"],
+    "working": ["workin"], "worktop": ["work top"]
+  },
+  "shorthand": {
+    "and": "&", "with": "w/", "please": "pls", "because": "cos", "between": "btwn", "about": "abt", "building": "bldg",
+    "approximately": "approx", "temporary": "temp", "minutes": "mins", "required": "reqd", "without": "w/o", "through": "thru"
+  }
+}

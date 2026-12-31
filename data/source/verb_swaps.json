@@ -1,0 +1,8 @@
+{
+  "about": "The four plain verbs people do use, put in now and then so that they are known words. Kept rare so that they do not give the answer away.",
+  "rate": 0.16,
+  "installation": [["Put an ", "Install an "], ["Put a ", "Install a "], ["Fit an ", "Install an "], ["Fit a ", "Install a "], ["Add a ", "Install a "], ["Hang ", "Install "], ["Mount ", "Install "]],
+  "inspection": [["Check the ", "Inspect the "], ["Check how ", "Inspect and tell us how "], ["Go over the ", "Inspect the "], ["Look over the ", "Inspect the "]],
+  "repair": [["Fix the ", "Repair the "], ["Make good the ", "Repair the "], ["Mend the ", "Repair the "], ["Patch the ", "Repair the "], ["Weld the ", "Repair the "], ["Sort out the ", "Repair the "]],
+  "replacement": [["Change the ", "Replace the "], ["Change all ", "Replace all "], ["Swap the ", "Replace the "]]
+}
