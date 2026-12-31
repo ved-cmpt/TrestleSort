@@ -1,0 +1,107 @@
+# Shared by every trade. Columns: sentence | inline ending | short form.
+# A routine order may also have no cue at all: nothing said means nothing waiting.
+
+[routine]
+No date on this one, fit it in when you're nearby | whenever you are nearby | no date
+Nobody is waiting on it | nobody is waiting on it | nobody waiting
+It can sit on the list until there's a gap | when there's a gap in the week | when there's a gap
+We can work round it for now | we can work round it for now | can work round it
+Add it to the general list please | one for the general list | general list
+The handover has already been, so whenever suits | whenever suits, the handover has already been | after handover, any time
+We're still up and running, so no pressure | no pressure, we're still running | still running
+Nothing has stopped because of it | nothing has stopped because of it | nothing stopped
+It held us up for an hour last week but we have a way round it now | we have a way round it now | way round it in place
+Next time someone is in the building will do | next time someone is in the building | next visit
+No visit or sign off hangs on this | no sign off hangs on it | no deadline
+Do it with the other odd jobs | along with the other odd jobs | odd jobs list
+It's been like this for ages, another few weeks won't matter | another few weeks won't matter | no hurry
+Low on our list, we just don't want it forgotten | so it isn't forgotten | low on list
+Any quiet afternoon is fine | any quiet afternoon | quiet time ok
+We were waiting on this in spring but not any more | nobody is waiting any more | not waiting any more
+Take your time with it | in your own time | take your time
+The crew has moved to another area, so it isn't in anyone's way | it isn't in anyone's way | not in the way
+Leave it for a slow day | on a slow day | slow day job
+The line is running fine without it | the line is running fine without it | line ok
+Nobody has given us a deadline | there's no deadline | no deadline given
+It is not stopping anyone from working | it isn't stopping anyone | not stopping anyone
+Would be good to have at some point | at some point | sometime
+We only noticed it on Monday and it can wait its turn | it can wait its turn | can wait its turn
+
+[expedited]
+The packing crew is standing about until this is done | the packing crew is standing about until then | packing crew stood
+We've had to stop work in that area | we've had to stop work in that area | area stopped
+Nobody can carry on until it is done | nobody can carry on until it's done | can't carry on
+Two of ours are sat in the van until it's sorted | two of ours are sat in the van until then | 2 men sat waiting
+The night shift was sent home because of it | the night shift was sent home because of it | shift sent home
+Production is at a standstill | production is at a standstill | at a standstill
+The tilers have downed tools and are waiting on it | the tilers have downed tools | tilers waiting on site
+Everything after it is on hold as of this morning | everything after it is on hold | all on hold
+We're losing the whole day here, not a thing is moving | not a thing is moving here | nothing moving
+The line has been down since seven | the line has been down since seven | line down since 7
+Six people have nothing to do until this is out of the way | six people have nothing to do until then | 6 people idle
+Loading has come to a halt | loading has come to a halt | loading halted
+The painters turned up and couldn't start | the painters are here and can't start | painters can't start
+We are at a stop now, the handover on Friday is not the worry | we are at a stop now | stopped now
+The gang is on site and idle | the gang is on site and idle | gang idle
+No orders are going out until somebody deals with this | no orders are going out until then | no orders going out
+Whole team is on their hands today because of it | the whole team is idle today | team idle today
+Work next door had to break off halfway | work next door had to break off | work broken off
+We can't do another thing till it's finished | we can't do another thing till then | stuck till done
+The room is shut and the class has been turned away | the class has been turned away | class turned away
+Goods in is closed, drivers are being sent off | drivers are being sent off | goods in closed
+Three trades are waiting behind this one right now | three crews are waiting behind this right now | 3 crews waiting now
+
+[scheduled]
+Has to be done before {event} {on} | before {event} {on} | b4 {brief} {by}
+{Event} is {on} and we'd like it finished by then | in time for {event} {on} | {brief} {by}
+It's on the list for {event} {on} | ahead of {event} {on} | for {brief} {by}
+We're not held up yet, but it is needed by {by} | by {by} at the latest | by {by}
+Nothing is stopped at the moment, it just has to be ready for {event} {on} | ready for {event} {on} | ready for {brief} {by}
+{By} is the date we were given, {event} comes straight after | by {by}, {event} comes straight after | due {by}
+No panic today, though {event} is {on} | no later than {by}, for {event} | {brief} is {by}
+Please have it done by {by} | by {by} please | by {by} pls
+We've promised it for {event} {on} | promised for {event} {on} | promised for {by}
+There is {event} {on} and this is one of the open items | as {event} is {on} | open item, {brief} {by}
+
+[events]
+the tenant walk round | tenant walk
+the handover of level 2 | L2 handover
+the insurer's visit | insurer visit
+the fire officer's visit | fire officer
+the stock count | stock count
+the open day | open day
+the client demo | client demo
+the first night shift | first night shift
+the school visit | school visit
+the key handover | keys
+the council visit | council visit
+the yearly audit | audit
+the furniture delivery | furniture
+the practice evacuation | evac practice
+the photo shoot | photos
+the section sign off | sign off
+the snagging walk | snag walk
+the end of the lease | lease end
+the first training course | training
+the move from the old office | office move
+the landlord's walk round | landlord
+the new team starting | new team
+the site meeting | site mtg
+the ribbon cutting | opening
+
+[days]
+on Monday | Monday
+on Tuesday | Tues
+on Wednesday | Wednesday
+on Thursday | Thurs
+on Friday | Friday
+on the 9th | the 9th
+on the 14th | the 14th
+on the 21st | the 21st
+on the 28th | the 28th
+next Tuesday | next Tuesday
+next Wednesday | next Weds
+first thing Monday | Monday morning
+at the end of the week | the end of the week
+at the end of the month | the end of the month
+on Friday afternoon | Friday noon

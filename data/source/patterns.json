@@ -1,0 +1,10 @@
+{
+  "about": "Sentence patterns shared by every trade, issue and review order. S statement, F follow-up, A ask, Q ask as a question, P polite ask, V indirect wording, H short form, N neighbouring item, R background remark, C cue sentence. A slot joined with +c or +k takes the cue inline or short. L puts the place first, +l puts it last. Slots with no text are skipped.",
+  "statement": ["L S F C", "S F C", "C S F", "S+f C", "S C F", "S+l F C", "S N F C", "S F N C", "S F+c", "R S F C", "L S+f C", "S F C R", "S+f+c", "N S F C"],
+  "ask": ["A C", "A+c", "L A+c", "Q C", "C A", "C Q", "P C", "P+c", "A N C", "N A C", "A+l C", "L A C", "A C R", "R A+c", "Q N C", "A C N"],
+  "short": ["H+k", "L H+k", "k+H", "H+l+k", "H+k R", "L H k", "H k"],
+  "indirect": ["V C", "C V", "V+c", "L V C", "V N C", "V C N", "V C R", "R V C"],
+  "questions": ["Can someone {ask}?", "Could you {ask}?", "Any chance someone could {ask}?", "Can we get someone to {ask}?"],
+  "polite": ["Please {ask}", "We need someone to {ask}", "Would you {ask}", "Need to {ask}", "Asking for someone to {ask}"],
+  "routine_without_cue": 0.35
+}

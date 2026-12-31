@@ -1,0 +1,21 @@
+challenge_id,kind,description,note
+C-01,novel,The stairlift stops one step short of the landing and beeps.,"Equipment the generator never names. Drive or controls, a person should ask."
+C-02,novel,Solar inverter on the canopy shows a red triangle since the storm.,New equipment. Reads as a power supply matter.
+C-03,novel,Turnstile at the staff entrance spins backwards.,"New equipment, moving parts."
+C-04,novel,Rainwater harvesting tank tastes of rubber according to the gardener.,"Water system, odd wording, no clear action."
+C-05,novel,Lath and plaster has blown behind the dado in the old library.,Old building terms outside the vocabulary.
+C-06,novel,Reset the cat ladder fixings at parapet height.,Terse and uses terms the generator does not.
+C-07,multi_trade,"New island in the staff kitchen: needs a sink, two sockets and a stone top.",Three trades in one order. It should be split.
+C-08,multi_trade,Take the wall down between bays 4 and 5 and move the radiator and light switches that are on it.,"Partition, pipework and wiring together."
+C-09,multi_trade,"Digger pulled up a pipe and a cable, and the hole is filling with water.",Ground works with two damaged services.
+C-10,multi_trade,Lift shaft pit is wet and the pump in it is dead.,"Water, power and drive all possible."
+C-11,multi_trade,Automatic door hits the raised paving outside.,Could be the ground or the operator.
+C-12,multi_trade,Boiler room: replace whatever is leaking and whatever is buzzing.,"Two faults, two trades."
+C-13,irrelevant,Can the canteen do a vegetarian option on Wednesdays?,Not maintenance work.
+C-14,irrelevant,Lost a blue umbrella near reception last week.,Lost property.
+C-15,irrelevant,Please approve my holiday from the 3rd to the 12th.,Not maintenance work. Contains dates.
+C-16,irrelevant,The projector slides for the board meeting are attached.,Not maintenance work. Contains a meeting.
+C-17,irrelevant,asdf test test 123,Keyboard noise.
+C-18,irrelevant,Thanks everyone for a great summer party!,Not a request.
+C-19,novel,Nothing works.,Too little to judge.
+C-20,novel,Same as last time please.,Depends on history that is not given.

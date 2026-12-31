@@ -1,0 +1,659 @@
+# installation | dropped kerb | add | out
+S there's no dropped kerb by the side entrance
+S trolleys have to be bumped up the kerb at the side entrance
+F drop two kerbs and ramp the paving down to it
+F form a flush crossing, there isn't one now
+A Form a dropped kerb at the side entrance
+A Make a flush crossing for trolleys at the side entrance
+H side entrance no dropped kerb, form one
+V Anyone with wheels has to go round the block to get up to the side door. The edge should slope down there
+N The door itself is wide enough
+
+# installation | compressor pad | form | plant
+S the new compressor needs a pad to stand on
+S the spot for the compressor is bare floor, it wants a raised base
+F cast a base 150 high with a chamfer
+F pour a pad with holding down bolts cast in
+A Cast a concrete pad for the new compressor
+A Pour a raised base ready for the compressor
+H new comp needs conc pad 150 high
+V The air machine that's coming mustn't sit straight on the floor. It should stand on something solid and raised that isn't there yet
+N Air pipes and cable will come later
+
+# installation | bollards | add | out
+S lorries keep getting close to the corner of the loading bay
+S nothing protects the loading bay door posts
+F core out and concrete three posts in
+F set steel bollards in the ground each side
+A Set bollards in the ground beside the loading bay doors
+A Concrete three protective posts in at the loading bay corner
+H loading bay corner unprotected, 3 bollards
+V One day a lorry will take that corner off. We'd like some stout posts sunk in front of it
+N Door track hasn't been hit so far
+
+# installation | lighting column footings | form | out | power comes later from others
+S the new light columns have no bases yet
+S four light columns are lying in the yard waiting for foundations
+F dig and pour a footing for each with the bolt cage in
+F cast four bases with a duct through each
+A Cast four footings for the new light columns
+A Dig and pour bases for the yard light columns
+H 4 lt columns need bases, dig + pour
+V Tall posts for the car park are stacked on the grass. Holes, cages and something to bolt them down to come first. Lamps and cables are someone else's
+N Cable is being pulled by others afterwards
+
+# installation | surface channel | add | out
+S rain runs off the yard straight in under the shutter
+S there is nothing at the shutter to catch the water off the yard
+F cut a channel across the front and connect to the gully
+F lay a line of drainage channel in concrete there
+A Lay a drainage channel across the front of the shutter
+A Cut a channel into the yard to catch rain before the shutter
+H rain runs under shutter, lay channel across
+V When it pours, the yard empties itself into our store. A slot across the ground in front of the big shutter would catch it
+N Shutter seal is good as it goes
+
+# installation | gravel path | add | out
+S people have worn a mud track across the grass to the bike shed
+S no path to the bike shed
+F edge it, membrane down and compacted gravel on top
+F lay a proper gravel path about a metre wide
+A Lay a gravel path to the bike shed
+A Put a path in where the mud track to the bike shed is
+H mud track to bike shed, lay gravel path
+V Everybody arrives from the bike shed with brown shoes. There's only trodden grass. Something firm to walk on please
+N Shed door and lights are done
+
+# installation | low retaining wall | build | out
+S soil from the bank keeps sliding onto the car park
+S nothing holds the bank back behind the parking bays
+F build a low block wall with weep holes
+F put a two course retaining wall along the foot of it
+A Build a low wall to hold the bank back behind the parking bays
+A Put a small retaining wall along the foot of the bank
+H bank sliding onto car park, build low wall
+V Each wet week the slope behind the parking creeps a little nearer the bumpers. It should have something at the bottom to lean on
+N Fence at the top is upright
+
+# installation | service trench | dig and backfill | out | pipe belongs to another trade
+S we need a trench across the yard for the new water main
+S water main to the annexe has no trench yet
+F dig it a metre deep, sand bed, backfill after the pipe is laid
+F open it up, wait for the pipe crew, then fill and compact
+A Dig a trench across the yard for the new water main
+A Open up the ground for the annexe water main and backfill after
+H trench for water main, dig, bed, backfill
+V Somebody else is bringing the blue pipe. Before they can lay it there must be a long hole across the yard, and after they've gone it must be filled in
+N Pipe and fittings are with others
+
+# installation | speed hump | add | out
+S vans come past the gate far too fast
+S nothing slows traffic between the gate and the crossing
+F put a hump in, tarmac not rubber
+F form a raised table in asphalt ahead of the crossing
+A Form a speed hump inside the gate
+A Lay an asphalt hump before the crossing
+H vans speeding at gate, form asphalt hump
+V Drivers treat the entrance road like a race track. A bump that makes them think twice is what we would like
+N Barrier works and stays as it is
+
+# installation | bin store base | add | out
+S bins stand on grass and sink in winter
+S new bin store has walls planned but no ground slab
+F dig off and cast a slab with a fall to the front
+F lay concrete for six bins
+A Cast a slab for the new bin store
+A Lay a hard base where the bins stand on grass
+H bins sinking in grass, cast slab for 6
+V It takes two people to drag the bins out of the mud. They want something hard to stand on
+N Timber screens go up afterwards
+
+# installation | tactile paving | add | out
+S there are no blister slabs at the crossing
+S crossing has plain paving on both sides
+F lift two rows and bed tactile units in
+F lay tactile paving at the drop on each side
+A Lay tactile paving at the crossing
+A Bed blister slabs at both sides of the crossing
+H crossing has no tactile, lay both sides
+V A person who can't see has no way of feeling where the pavement ends at the crossing. Those bumpy ones are needed there
+N Crossing lights are working
+
+# installation | soakaway | add | out
+S downpipe at the back empties onto the ground and makes a pond
+S no soakaway behind the garage
+F dig a pit, crates and stone, and take the rain into it
+F needs a soakaway five metres off the wall
+A Dig a soakaway behind the garage
+A Form a stone pit to take the roof water behind the garage
+H rear downpipe ponds, dig soakaway
+V The back of the garage has its own duck pond after each shower. The water off the roof should vanish underground somehow
+N Downpipe and gutter are sound
+
+# installation | fence post bases | form | out
+S the new fence needs its posts concreting in
+S fence panels are on site but there are no holes for the posts
+F dig twenty holes and set the posts in concrete
+F core through the tarmac where needed and concrete each one
+A Dig and concrete the post holes for the new fence
+A Set the new fence posts in concrete along the boundary
+H fence posts, 20 holes, concrete in
+V The panels are leaning against the wall with nothing to be fixed to. Twenty uprights should be sunk in the ground first
+N Panels and gate will be hung by others
+
+# installation | road crossing duct | lay | out | duct is for cables
+S no ducts under the access road for the future cables
+S we don't want to dig the new road up again for cables
+F lay two ducts across, concrete surround and draw ropes
+F cut the road, set the ducts down and reinstate
+A Lay empty ducts under the access road
+A Put two ducts across the road with a concrete surround
+H 2 empty ducts under access rd, conc surround
+V One day someone will want to get wires to the far side of the road. Bury a couple of empty tubes now, while the surface is off
+N Nothing to be pulled through yet
+
+# installation | tank bund | build | out
+S the new oil tank has no bund around it
+S tank is on its slab with nothing to hold a spill
+F build a block wall round it and render the inside
+F cast an upstand on the slab, 110 percent of the volume
+A Build a bund round the new oil tank
+A Cast a kerb upstand on the slab round the oil tank
+H oil tank no bund, build + render
+V If the tank let go, it would all head for the ditch. A low wall right round it, sealed inside, would keep it in
+N Pump and gauge on the tank are connected
+
+# inspection | slab crack | monitor | in
+S a crack has opened across the warehouse slab
+S crack in the warehouse floor looks wider than last year
+F put tell tales on it and measure it monthly
+F map it, measure the width and give us a view
+A Measure the crack in the warehouse slab
+A Record the width and length of the floor crack and report
+H warehouse slab crack wider? measure, map
+V There's a line across the warehouse floor you can now post a coin into. Is it moving or has it always been like that
+N Racking legs are still level
+
+# inspection | sinking paving | level survey | out
+S the paving by the entrance has gone down
+S there's a dip in the paving at the front steps
+F take levels and see if it is still moving
+F lift one slab, look at the bed and report
+A Survey the levels of the sunken paving at the entrance
+A Find out why the paving has dipped at the front steps
+H paving dipped at front, take levels, report
+V Your foot finds a hollow just before the front steps that it didn't find in spring. We want to know if there's a void beneath
+N Door threshold hasn't moved
+
+# inspection | ponding | check falls | out
+S water stands in the middle of the car park for days
+S big puddle in the car park nowhere near a gully
+F shoot some levels and mark up the low spot
+F check the falls and send us a sketch
+A Check the falls where water stands in the car park
+A Take levels over the puddle area and send a sketch
+H car park ponding, shoot levels, sketch
+V There is a lake with its own ducks in the middle of the parking. The gullies run freely. Which way does the ground actually slope
+N Gullies and pipes were jetted and run clear
+
+# inspection | leaning retaining wall | check | out
+S the retaining wall behind the stores is leaning
+S top of the retaining wall is out by about 40 mm
+F measure the lean, check the weep holes and report
+F have someone look at it and tell us if it is getting worse
+A Check the lean on the retaining wall behind the stores
+A Measure how far the wall behind the stores has moved
+H ret wall leaning ~40mm, measure + report
+V The one holding the bank up behind the stores doesn't look as upright as it was. Has it shifted? We'd like measurements
+N Handrail on top is firmly fixed
+
+# inspection | manhole surround | assess | out
+S the ground round the manhole by the gate is breaking up
+S tarmac round the manhole cover has cracked in a ring
+F lift the cover, look at the brickwork and report
+F check the chamber and frame bed and take photos
+A Look at the manhole by the gate and report on its surround
+A Check the chamber under the cracked manhole surround
+H manhole by gate, surround cracked, check chamber
+V A ring of cracks has formed round the iron lid by the gate. Is it only skin deep, or is what's under it going too? Have a look down
+N Flow in the pipe looked normal
+
+# inspection | footing depth | trial pit | out
+S we don't know how deep the footing goes on the old wall
+S engineer wants the old wall foundation exposed
+F dig a small pit, measure it and take photos
+F one trial pit, record depth and width, then fill it in
+A Dig a trial pit and measure the old wall footing
+A Find out how deep the foundation is under the old wall
+H old wall footing depth? trial pit + photos
+V Before another floor goes on top, someone has to look at what the old wall stands on. A hole beside it, a tape measure, a photo
+N Timber floor inside stays put
+
+# inspection | concrete strength | rebound test | in
+S no strength results for the loading dock slab
+S cube results from the dock pour went missing
+F hammer test it on a grid and send us the numbers
+F take rebound readings, no cores unless you must
+A Rebound test the loading dock concrete
+A Test the strength of the dock slab
+H dock slab strength? hammer test on grid
+V They poured the dock and lost the paperwork. Will it take a truck? Tap it with whatever you tap it with and tell us the numbers
+N Dock leveller pits aren't part of this
+
+# inspection | slab moisture | test | in
+S the floor layers want to know if the screed is dry
+S new screed was laid five weeks ago, no moisture reading yet
+F put a hygrometer box down and send the reading
+F test it in three places and let us know
+A Take moisture readings on the new screed
+A Test whether the new floor screed is dry enough
+H new screed dry yet? moisture test x3
+V Vinyl can't go on something damp. The grey floor looks dry on top. Prove it with a meter in a few places
+N Underfloor pipes have been pressure tested
+
+# inspection | storm channel silt | check | out
+S we don't know how full the storm channel is
+S storm channel hasn't been opened since autumn
+F lift a few gratings, measure the silt and tell us
+F check depth of silt along it and mark the worst part
+A Check how much silt is in the storm channel
+A Lift the channel gratings and measure the silt
+H storm channel silt level? lift grates, measure
+V The long slot across the yard is meant to swallow the rain. How choked is it down there? A few lids up and a ruler should tell
+N Pump at the outfall is running
+
+# inspection | trench backfill | compaction test | out
+S the trench across the road was filled without a test
+S backfill over the new pipe needs a compaction result
+F plate test it in three spots
+F test each layer and send the sheet
+A Test the compaction of the trench backfill
+A Plate test the filled trench across the road
+H road trench backfill, plate test x3
+V They buried the pipe and drove a roller over the top. Will it sink in a year? We would like a number from whatever machine tells you that
+N Pipe was tested before it was buried
+
+# inspection | ramp gradient | measure | out
+S a visitor said the entrance ramp is too steep
+S no record of the slope on the entrance ramp
+F measure the rise and length and tell us the gradient
+F check it against 1 in 12 and note the landing sizes
+A Measure the slope of the entrance ramp
+A Check the gradient and landings on the concrete ramp
+H entrance ramp too steep? measure gradient
+V Wheelchair users arrive out of breath at the top. Is it as gentle as it should be? Tape, level, answer
+N Handrails both sides are solid
+
+# inspection | rebar before pour | check | out | formwork belongs to another trade
+S steel is tied for the new footing and nobody has gone over it
+S footing cage is in, nobody has checked the cover
+F check spacing and cover and sign the pour card
+F measure the cover all round and let us know
+A Check the steel and cover in the new footing
+A Look over the footing reinforcement and sign the pour card
+H footing rebar in, check cover + sign card
+V The steel cage is sitting in the hole. Has it enough space all round it for the concrete? One look and a signature
+N Shutters are braced and oiled
+
+# inspection | threshold settlement | check slab | in | shows up as a door problem
+S the floor has dropped at the back door and there's a gap beneath it
+S slab seems to have sunk at the back door
+F check the slab level against last year's marks
+F the door is all right, tell us what the ground is doing
+A Check whether the slab has sunk at the back door
+A Take levels on the floor inside the back door
+H gap under back door, slab sunk? take levels
+V You can see daylight under the back door. The door hasn't moved, so has the floor? Measure it against the pencil marks on the wall
+N Door and frame are square
+
+# inspection | pump plinth | check for cracks | plant
+S the base under the big pump has a crack at one corner
+S crack in the concrete below the main pump
+F see how deep it goes and if the bolts are still held
+F mark the end of it with a date and report
+A Check the cracked concrete base under the main pump
+A Find out if the pump base is still holding its bolts
+H main pump plinth cracked, how deep? report
+V What the large pump stands on has a split at the corner. The pump runs smoothly. Is the block still good
+N Pump, motor and pipes show no movement
+
+# inspection | asphalt edge | condition check | out
+S the edge of the access road is starting to crumble
+S access road edges need a yearly look
+F walk it, photograph the bad spots and measure them
+F give us a list with lengths so we can price it
+A Walk the access road and list where the edge is failing
+A Measure the crumbling lengths along the access road
+H access rd edges crumbling, list + measure
+V Bits of black stuff are lying in the verge all along the way in. How many metres of it are bad? A list will do
+N Road drains run freely
+
+# repair | pothole | patch | out
+S there's a pothole just inside the gate
+S pothole by the gate is deep enough to lose a wheel in
+F cut it square and patch it with hot asphalt
+F fill it and roll it flat with the road
+A Patch the pothole inside the gate
+A Fill the hole in the road by the gate
+H pothole at gate, cut square + patch
+V Coffee jumps out of the cup every time you drive in. You know the spot, just past the barrier. Fill it in
+N Barrier loop is a metre away from it
+
+# repair | loose pavers | relay | out
+S some pavers outside the canteen are rocking
+S pavers have lifted over the tree root by the canteen
+F lift them, level the sand and lay them back
+F re-bed the same ones, none are broken
+A Re-lay the loose pavers outside the canteen
+A Level the rocking pavers by the canteen door
+H canteen pavers rocking, lift + relay
+V Step out for lunch and the ground tips and squirts water up your leg. Those blocks could be put down again on fresh sand
+N Canteen door clears them
+
+# repair | slab edge at doorway | patch | in | next to a door frame
+S the concrete edge at the workshop doorway has broken away
+S floor edge has spalled where trolleys cross at the workshop door
+F cut it back and fill it with fast mortar
+F make good the edge, flush with the floor inside
+A Make good the broken floor edge at the workshop doorway
+A Fill the spalled concrete where the trolleys come through the door
+H w/shop doorway conc edge spalled, patch
+V Every trolley goes bang as it comes through the workshop door. It's the lip of the floor that has crumbled, not the door
+N Frame and hinges haven't been touched
+
+# repair | displaced kerb | reset | out
+S a kerb by the exit has been pushed out of line
+S lorry shoved two kerbs over at the exit
+F dig round, pull them back and re-bed
+F they aren't broken, set them back in concrete
+A Set the displaced kerbs back in line at the exit
+A Re-bed the kerbs the lorry pushed over
+H 2 kerbs shoved over at exit, reset
+V A lorry cut the corner on the way out and the stone edge now points at the hedge. Nudge it back and bed it in
+N Lamp post there wasn't touched
+
+# repair | cracked ramp | inject | out
+S the delivery ramp has a long crack down the middle
+S crack in the delivery ramp lets water through to the store below
+F clean it out and inject resin
+F chase it and seal it, the ramp is sound otherwise
+A Inject the crack in the delivery ramp
+A Seal the long split in the concrete ramp
+H delivery ramp crack, inject resin
+V Rain that lands on the delivery ramp comes out in the store underneath. There's a line down the middle of it that should be closed up
+N Lights in the store below are covered
+
+# repair | yard slab joints | reseal | out
+S the joints in the yard slab have lost their filler
+S weeds are growing in the yard slab joints
+F rake them out and pour new sealant
+F clean and re-seal them, about sixty metres
+A Rake out and re-seal the yard slab joints
+A Fill the open joints between the concrete bays
+H yard slab jts open, reseal 60m
+V Dandelions between the concrete bays, and grit in every gap. The black stuff that used to be there has gone. Clean and fill them
+N Slabs are level with each other
+
+# repair | rocking manhole frame | re-bed | out
+S the manhole cover in the lane clanks whenever a van goes over
+S iron frame round the lane manhole has come loose
+F take the frame up and bed it on fresh mortar
+F re-seat the frame, the lid is not cracked
+A Re-bed the loose manhole frame in the lane
+A Stop the manhole cover in the lane rocking
+H lane manhole clanking, rebed frame
+V Clank, clank, each van that goes down the lane. The iron lid is all right, what it sits in has worked loose
+N Drain beneath is running well
+
+# repair | washed out path | make up | out
+S the storm has washed the gravel off the garden path
+S ruts in the gravel path after the rain
+F rake it back, top it up and roll it
+F make it up to level and compact it
+A Make good the washed out gravel path
+A Top up and roll the rutted path
+H gravel path washed out, top up + roll
+V Last week's weather carried half the garden path down to the gate. Bring it back and press it down
+N Timber edging is still in place
+
+# repair | wall pointing | repoint | out
+S mortar is falling out of the retaining wall by the steps
+S joints are open in the block wall by the steps
+F rake out and re-point it
+F point up the open joints and clear the weep holes
+A Re-point the retaining wall by the steps
+A Fill the open mortar joints in the wall by the steps
+H ret wall jts open by steps, repoint
+V You can pull sand out of the wall by the steps with a finger. The blocks are strong. It wants fresh stuff between them
+N Hand rail posts are tight
+
+# repair | sunken trench | top up | out
+S last year's trench has sunk and left a dip across the path
+S trench line for the old cable has settled
+F open the top, compact it and bring it up level
+F fill the dip and re-surface it flush
+A Bring the sunken trench line back up to level
+A Fill the dip left where the cable trench settled
+H old trench sunk across path, make up level
+V You can see exactly where they buried the cable, as there's a long shallow ditch across the path. Fill and flatten it
+N Cable itself was tested and is fine
+
+# repair | channel drain surround | patch | out | drain wording overlaps with pipework
+S concrete has broken away beside the channel drain at the dock
+S channel drain at the dock is loose as its surround has crumbled
+F break out the loose bits and haunch it again
+F make good the concrete each side, channel can stay
+A Make good the concrete round the dock channel drain
+A Haunch up the loose channel drain at the dock
+H dock channel drain surround broken, re-haunch
+V The metal slot in front of the dock wobbles. Water still goes down it, but what holds it in the ground has broken up
+N Outlet pipe flows freely
+
+# repair | pump base corner | build up | plant | next to rotating equipment
+S a corner has broken off the pump base
+S grout has fallen out from under the pump base plate
+F shutter it and build the corner up again
+F pack fresh grout under the plate
+A Build up the broken corner of the pump base
+A Re-grout under the pump base plate
+H pump plinth corner off, rebuild + grout
+V The pump is happy but the block it stands on has lost a corner. Build that back up
+N Pump and motor stay in line
+
+# repair | honeycombed concrete | make good | in | found when formwork was struck
+S there are voids in the new column where the shutters came off
+S honeycombing at the foot of the new wall
+F cut back to sound concrete and fill it
+F make it good with repair mortar and rub it down
+A Make good the honeycombed concrete at the foot of the wall
+A Fill the voids found when the shutters came off
+H honeycomb at foot of new wall, cut + fill
+V They took the boards off and the bottom of the wall looks like a sponge. Can the holes be filled so it's as it should be
+N Shutters are stacked and cleaned
+
+# repair | verge ruts | level | out
+S vans have left deep ruts in the verge
+S verge by the turning area is all churned up
+F fill with topsoil, level it and seed it
+F grade it off and put stone in the worst part
+A Fill and level the ruts in the verge
+A Level the churned up ground by the turning area
+H verge rutted, fill, level + seed
+V Delivery vans have ploughed the grass by the turning area. It should go back to being flat and green
+N Kerb behind it is in line
+
+# repair | concrete step | rebuild nosing | out
+S the front edge of the bottom step has crumbled
+S bottom concrete step has lost its edge
+F form it up and cast the nosing back on
+F build the edge up in mortar, the rest is solid
+A Build up the crumbled edge on the concrete step
+A Make good the front of the bottom step
+H btm conc step edge gone, rebuild
+V Your heel slides off the last step because its front has worn round and broken. Give it back its edge
+N Rail and door above are fine
+
+# replacement | broken floor slab bay | break out | in
+S one bay of the workshop floor has broken up completely
+S workshop slab has been patched so often it's all patches
+F break it out and pour a new bay
+F saw cut round it, dig it out and cast it new
+A Break out the failed bay of the workshop floor and pour a new one
+A Cast a new floor bay where the old one has broken up
+H workshop slab bay shot, break out + repour
+V One square of the workshop floor rocks and crumbles like stale cake. Patching is a waste of time. Out with the square and a fresh one in
+N Machine next to it can keep running
+
+# replacement | channel gratings | swap | out
+S two gratings on the yard channel have been crushed
+S yard channel grate is bent and cars catch it
+F take them out and drop heavy duty ones in
+F new gratings, same width, higher load class
+A Change the crushed gratings on the yard channel
+A Put heavy duty gratings on the yard drain channel
+H yard channel 2 grates crushed, new HD ones
+V The lids over the slot in the yard look like crisps where the crane turned. A couple of new ones, thicker this time
+N The channel under them is clean and straight
+
+# replacement | cracked kerbs | swap | out
+S three kerbs along the bus stop are cracked right through
+S kerbs at the bus stop are broken into pieces
+F dig them out and lay new ones
+F new kerbs on a fresh bed, same profile
+A Lay new kerbs where the broken ones are at the bus stop
+A Take out the cracked kerbs and set new ones
+H bus stop 3 kerbs broken, lay new
+V What edges the pavement at the bus stop is in lumps. Three lengths should go and three fresh ones be bedded in
+N Bus stop sign is lit and upright
+
+# replacement | failed asphalt patch | resurface | out
+S the asphalt outside bay two has broken up again
+S last year's repair outside bay two has come away in lumps
+F plane off the whole area and lay new
+F no more patches, take it up and re-surface it
+A Take up the failed asphalt outside bay two and lay new
+A Plane off and re-surface the area by bay two
+H bay 2 asphalt failed again, plane + relay
+V We've filled that bit outside bay two three times. This time it's the whole black surface out and a new one down
+N Dock leveller there is working
+
+# replacement | cracked paving slabs | swap | out
+S five paving slabs by the reception door are cracked
+S reception paving has snapped slabs from the delivery truck
+F lift them and bed new slabs to match
+F new ones are stacked behind the shed
+A Change the cracked paving slabs by reception
+A Lift the snapped slabs and lay the spare ones
+H 5 slabs cracked at reception, lay new
+V A truck parked where people walk, and five of the big square stones outside reception paid for it. There are spares behind the shed
+N Reception door opens clear of them
+
+# replacement | manhole cover | swap | out
+S the manhole cover in the yard is cracked
+S cover on the yard manhole has a piece missing
+F new cover and frame, heavy duty
+F take the old lid and frame out and set a new set
+A Fit a new heavy duty cover on the yard manhole
+A Change the cracked manhole cover and frame
+H yard manhole cover cracked, new HD cover+frame
+V There's a board over the round iron lid as a piece has dropped out of it. We want another, strong enough for lorries
+N Chamber walls and pipe are good
+
+# replacement | bent bollard | swap | out
+S the bollard outside the shutter is bent over
+S steel post by the shutter has been hit and snapped at the ground
+F core it out and concrete a new one in
+F dig out the stump and set another
+A Dig out the bent bollard and set a new one
+A Concrete a new post in where the snapped one was
+H bollard by shutter bent, dig out + new
+V One of the yellow posts guarding the shutter now takes a bow. It did its job and is finished. Same again in the same hole
+N Shutter guide wasn't touched
+
+# replacement | collapsed storm drain | dig up and relay | out | pipe outdoors, storm water only
+S the storm drain under the yard has collapsed
+S survey shows the yard rain drain is crushed for four metres
+F dig it up and lay new pipe, then reinstate the yard
+F excavate that length, re-lay it and put the surface back
+A Dig up the collapsed storm drain and lay a new length
+A Excavate the yard and re-lay the crushed rain drain
+H storm drain collapsed 4m, dig + relay
+V Nothing that falls on the yard gets away any more. The camera saw the clay pipe squashed flat below the concrete. Digger, new length, make the ground good
+N Foul line beside it is intact
+
+# replacement | access ramp | rebuild | out
+S the concrete ramp at the rear is breaking up all over
+S rear ramp has dropped away from the building
+F take it down and cast a new one
+F break it out, new base, new ramp
+A Break out the rear ramp and cast a new one
+A Rebuild the failed concrete ramp at the rear
+H rear conc ramp failed, demolish + recast
+V The slope up to the back entrance is parting company with the wall and has more cracks than surface. Start again with a fresh one
+N Rear door and rail can stay
+
+# replacement | gabion basket | swap | out
+S a gabion basket on the slope has burst
+S wire has rusted through on the bottom gabion
+F take it down, new basket, use the same stone
+F new cage needed, refill and lace it to the next
+A Change the burst gabion on the slope
+A Put a new basket in the slope where the old one burst
+H gabion burst on slope, new basket, reuse stone
+V Rocks are rolling out of their cage at the foot of the slope. The wire has rusted to nothing. New cage, same rocks
+N Fence above is upright
+
+# replacement | concrete steps | rebuild | out
+S the steps to the lower yard have broken loose
+S outside steps are cracked right through, held with props
+F knock them out and cast new ones
+F take them away and set precast steps in
+A Take out the broken steps to the lower yard and cast new ones
+A Set new precast steps where the cracked ones are
+H lower yard steps cracked thru, recast
+V Getting to the lower yard is like climbing rubble. They've been filled so often there is nothing left to fill. New flight please
+N Hand rail can be bolted back
+
+# replacement | machine base | break out and recast | plant
+S the old fan base is too soft and the bolts have pulled out
+S concrete base under the exhaust fan has crumbled away
+F break it out and pour a new one with new bolts
+F cast a complete new plinth, fan is off already
+A Break out the crumbled fan base and cast another
+A Pour a new plinth for the exhaust fan where the old one was
+H fan plinth crumbled, bolts out, recast
+V The fan has been lifted off as what it stood on turned to powder. Dig out the powder and pour something that will hold a bolt
+N Fan and motor are in the workshop, both good
+
+# replacement | soft ground | dig out | out
+S the ground under the crane mat is too soft
+S soft spot on the haul road, trucks sink to the axle
+F dig out the bad stuff and put compacted stone in
+F take out half a metre and build it up in layers
+A Dig out the soft spot on the haul road and fill with stone
+A Change the soft ground under the haul road for compacted stone
+H haul rd soft spot, dig out + stone
+V Trucks go down like a spoon in porridge halfway along the track. The clay should come out and good hard stuff take its place
+N Pipe crossing is twenty metres away
+
+# replacement | rubber speed hump | swap | out
+S the rubber speed hump has come apart
+S half the speed hump is missing and the bolts stick up
+F clear the old one and lay an asphalt hump
+F take off what is left and fix a new one down
+A Take off the broken speed hump and lay a new one
+A Swap the worn rubber hump for an asphalt one
+H speed hump in bits, remove + new
+V The thing that slows cars by the crossing is down to its bolts. Get the remains up and put another there
+N Crossing sign lights up fine
+
+# replacement | drain chamber ring | swap | out
+S the top ring of the drain chamber has cracked in two
+S precast ring on the yard chamber has split
+F dig round it, lift it out and set a new ring
+F new ring, bed it in mortar, backfill
+A Change the cracked ring on the yard drain chamber
+A Set a new precast ring on the drain chamber
+H yard chamber ring split, dig + new ring
+V Under the lid in the yard the round concrete collar is in two halves. Mortar won't hold it. Another collar please, and fill in round it
+N Pipes in and out are unaffected

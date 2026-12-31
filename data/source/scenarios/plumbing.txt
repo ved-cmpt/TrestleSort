@@ -1,0 +1,659 @@
+# installation | bottle filler | add | in
+S there is nowhere to fill a bottle on the second floor
+S people walk down two flights for drinking water
+F tee off the riser and put a bottle filler on the wall
+F a filler point with its own waste please
+A Put a bottle filler on the second floor wall
+A Run a drinking water point to the second floor
+H 2nd floor no drinking water, add bottle filler
+V You need a flight of stairs and some patience to get a drink up here. We would like something to fill a bottle from on our own floor
+N There's a socket already for a chilled one
+
+# installation | branch isolation valve | add | plant
+S the whole floor has to be shut down to work on one branch
+S no isolation on the kitchen branch
+F cut in a lever valve near the riser
+F put a stop valve in so we can shut that leg alone
+A Cut an isolating valve into the kitchen branch
+A Fit a stop valve on the kitchen leg
+H kitchen branch no isolation, cut in lever valve
+V Each time a tap is changed in the kitchen, all the toilets go dry too. We need a way of shutting just that leg
+N Ceiling hatch is directly below
+
+# installation | second sink | add | wash
+S the prep room has one sink and needs two
+S health visitor asked for a separate hand wash sink in the prep room
+F feed and waste can come off the existing one
+F hang a small basin and tie it into the same waste
+A Add a hand wash basin in the prep room
+A Pipe up a second sink beside the first in the prep room
+H prep room needs 2nd basin, tie into waste
+V We rinse vegetables and hands in the same place. There should be one for each. Space has been left to the right
+N Worktop has a gap cut for it
+
+# installation | outside tap | add | out
+S there's no tap in the yard to hose the paving down
+S yard gets washed with buckets from the kitchen
+F take a feed through the wall and fit a bib tap
+F outside tap with a frost cover, off the nearest pipe
+A Put an outside tap on the yard wall
+A Run a feed through the wall for a hose tap
+H no tap in yard, add bib tap thru wall
+V Cleaning the yard means twenty trips with a bucket. We'd love somewhere to screw a hose on out there
+N Paving falls to the gully
+
+# installation | new heater pipework | connect | wash
+S the new water heater is on its bracket with no pipes to it
+S water heater was wired up on Friday but never piped
+F connect cold in, hot out and the relief to the drain
+F pipe it up and flush it through
+A Pipe up the new water heater
+A Connect hot and cold to the new water heater and run the relief pipe
+H new heater wired not piped, connect h+c
+V The tank on the wall has power and nothing to heat. Join it to the cold and take the hot across to the taps
+N Supply and element are already tested
+
+# installation | condensate drain | add | plant
+S the new air handler has nowhere to drain its tray
+S tray under the new cooling unit is being emptied by hand
+F run a trapped waste to the nearest gully
+F needs a drain line with a trap on it, none was fitted
+A Run a condensate drain from the new air handler
+A Take a waste from the cooling unit tray to the gully
+H new AHU tray no drain, run trapped waste
+V Somebody tips out a tray from beneath the new cooling unit twice a day. It ought to run away by itself
+N Fans and filters are commissioned
+
+# installation | pressure regulator | add | plant
+S mains pressure is hammering the taps since the works in the road
+S pressure on the ground floor is over eight bar
+F put a regulator in after the stop valve
+F fit a reducing valve and gauge on the main
+A Put a pressure regulator on the incoming main
+A Add a reducing valve on the ground floor supply
+H mains 8bar+, add PRV + gauge
+V Turn a tap a quarter and it takes the plate out of your hand. Something to calm it down where the supply comes in, we have nothing there now
+N Booster pump is on a separate leg
+
+# installation | wash-down gully | add | in
+S the wash-down area has no drain and water is brushed out of the door
+S cutting room is hosed down daily and the water just sits
+F set a gully in and connect it to the soil line
+F others will cut the floor, bring the waste pipe up and connect the gully
+A Connect a new floor gully in the cutting room
+A Put a drain in the wash-down area and run it to the soil line
+H cutting room no drain, new gully to soil line
+V After hosing the cutting room we push the water out with a broom. It should have somewhere to go in the floor
+N Floor cutting is arranged with others
+
+# installation | backflow preventer | add | plant
+S the hose point in the lab has no backflow protection
+S water company says the lab hose line needs protecting
+F fit a check valve set with test points
+F cut a double check in before the hose
+A Fit a backflow preventer on the lab hose line
+A Put a double check valve into the lab supply
+H lab hose no backflow prot, fit double chk
+V The water company doesn't like that a hose could suck lab stuff back into the mains. There's a gadget for that and we haven't got one
+N Lab benches stay in place
+
+# installation | eyewash | add | in
+S there's no eyewash near the battery charging area
+S new chemical store was opened without an eyewash
+F run tepid water over and mount one
+F put one by the door with a drain under it
+A Give the chemical store an eyewash with its own feed
+A Mount an eyewash by the chemical store and pipe it up
+H chem store no eyewash, mount + pipe
+V If a splash went in someone's face, the closest tap is forty metres away. We want the green thing with two jets by the chemical store
+N Lighting over the spot is good
+
+# installation | water sub meter | add | plant
+S we can't tell how much water the canteen uses
+S tenant wants their water measured separately
+F cut a meter into their branch
+F fit a sub meter with a reader on it
+A Cut a water meter into the canteen branch
+A Put a sub meter on the tenant's supply
+H canteen water use unknown, cut in meter
+V The water bill arrives as one number and we argue over it. A dial on the pipe to the canteen would settle that
+N Data point is within a metre
+
+# installation | cyclist shower | add | wash
+S the cycle to work group want a shower on the ground floor
+S old cleaner's cupboard is being turned into a shower
+F first fix pipes for a mixer and a waste for the tray
+F bring hot, cold and waste across from the toilets
+A Run hot, cold and waste for a new shower
+A Set a tray and pipe in a shower in the old cupboard
+H old cupbd to shower, run h+c + waste
+V People who cycle in have nowhere to freshen up. The cupboard has been cleared and boarded for it, only the wet side is missing
+N Walls are lined and the door is hung
+
+# installation | pump strainer | add | plant
+S grit keeps getting into the heating pump, there is no strainer before it
+S no strainer was ever put on the pump suction
+F cut a strainer in with a valve each side
+F put a Y strainer in the pipe ahead of it
+A Cut a strainer into the pipe before the heating pump
+A Fit a Y strainer on the pump suction line
+H no strainer on pump suction, cut one in
+V Bits of rust travel round with the water and end up in the pump. Something in the pipe to catch them would be sensible
+N Motor and coupling are recent
+
+# installation | thermostatic mixing valve | add | wash
+S hand basins in the nursery run straight off the hot main
+S no blending valves on the nursery taps
+F put a mixing valve under each basin
+F fit blenders set to 41 degrees
+A Put mixing valves under the nursery basins
+A Fit a blending valve to each nursery tap
+H nursery basins no TMV, fit under each
+V Water comes out far hotter than small hands should have. It needs something under each basin that blends it, there's nothing now
+N Heater thermostat has to stay where it is
+
+# installation | dishwasher waste and feed | add | in
+S a dishwasher has been delivered and there is no water point for it
+S gap for the dishwasher is ready but it has no feed or waste
+F add a valve and a standpipe off the sink
+F take a cold feed and a trapped waste to the gap
+A Run a feed and waste for the dishwasher
+A Add a water point and standpipe where the dishwasher goes
+H dishwasher gap, needs cold feed + waste
+V Our new machine for cups is boxed up in the hall since there's no pipe to feed it and nowhere for it to empty
+N Socket and cupboard door are done
+
+# inspection | slow drain | camera survey | in
+S the long drain under the kitchen is slow every few weeks
+S we've rodded the kitchen drain three times since summer
+F put a camera down and send us the footage
+F find out what is catching in there, no digging or rodding
+A Run a camera through the kitchen drain
+A Survey the slow kitchen drain and tell us what is in it
+H kitchen drain slow again, camera + report
+V It gurgles, backs up, clears itself and starts over a month later. We want eyes inside it this time
+N Floor above has no cracks
+
+# inspection | top floor pressure | measure | wash
+S the top floor taps dribble when the lower floors are busy
+S top floor showers go weak around eight o'clock
+F put a gauge on and log it over a morning
+F measure flow and pressure up there and report
+A Log the water pressure on the top floor
+A Measure flow at the top floor taps
+H top floor weak flow, log pressure
+V Around eight in the morning you can count the drops upstairs. We need figures before deciding on anything
+N Booster pump sounds and runs as normal
+
+# inspection | ceiling damp patch | trace source | in
+S there is a brown ring on the ceiling under the washrooms
+S damp patch on the ceiling has grown since last week
+F trace where it is coming from and tell us
+F lift a tile, see which pipe it is, and report
+A Trace the source of the damp patch below the washrooms
+A Find out which pipe is marking the ceiling
+H damp patch below washrooms, trace source
+V A tea coloured stain is spreading over our heads and there are toilets above. Where is it from? Boards can be sorted later
+N Lights nearby are off for now
+
+# inspection | hot water temperatures | record | wash
+S monthly tap temperatures haven't been written up
+S sheet for the hot tap temperatures is blank since spring
+F run each outlet and note what it reaches
+F take the readings and fill in the sheet
+A Take the monthly temperatures at the hot taps
+A Record how hot each tap gets after a minute
+H monthly tap temps overdue, record
+V There is a form by the cleaner's sink asking how warm it runs at each outlet. Nobody has filled it in for months
+N Heater control panel shows no faults
+
+# inspection | backflow valve | yearly test | plant
+S the backflow valve is due its yearly test
+S test certificate for the backflow valve runs out this month
+F test it and send the certificate
+F hook the gauges up and record the readings
+A Test the backflow valve and send the certificate
+A Do the yearly gauge test on the backflow valve
+H backflow valve cert due, test
+V The water company wants a bit of paper each year saying that the one way device still works one way. That time has come
+N It's behind the panel, which unclips
+
+# inspection | running cistern | find out why | wash
+S the cistern in the end cubicle never stops running
+S end cubicle keeps trickling, float was replaced last month
+F see where it is passing and tell us which part to buy
+F dye test it and report, don't strip it down
+A Find out why the end cubicle keeps running
+A Dye test the trickling cistern and tell us the result
+H end cubicle trickling, find cause, report
+V You can hear a stream in the last cubicle at night. Is it the inlet or the bottom washer? Tell us so we can order the right bit
+N Cubicle lock is stiff but works
+
+# inspection | pipe condition | check for corrosion | plant
+S pipes in the undercroft haven't been looked at for years
+S lagging in the undercroft has rust stains coming through
+F take a few sections of lagging off and photograph what is beneath
+F walk the line and mark anything that looks thin
+A Check the undercroft pipes for corrosion
+A Look under the lagging in the undercroft and send photos
+H undercroft pipes rust stains, check, photos
+V Orange marks are coming through the white wrapping under the building. We would like to know what state things are in beneath it
+N Cable tray above is clear of it
+
+# inspection | weeping pump flange | monitor | plant | water at a pump may come from the shaft
+S there's a drip at the pump and we don't know if it is the flange or the valve
+S small wet patch under the pump valves
+F wipe it dry, watch it and tell us which joint it is
+F tissue test each joint, tell us which one is wet
+A Find which joint is dripping beside the pump
+A Dry off the valves by the pump and see where it weeps from
+H drip by pump, flange or valve? check + tell us
+V Something near the pump is crying, one tear at a time. The shaft end is dry. Which of the pipe joints is it
+N Shaft end and motor are dry
+
+# inspection | floor waste smell | find cause | wash
+S there's a bad smell from the floor waste in the changing room
+S changing room smells of drains on Mondays
+F check if the trap holds water and report
+F see whether the trap is dry or the seal has gone
+A Check the floor waste that smells in the changing room
+A Find where the drain smell in the changing room comes from
+H changing rm drain smell, trap dry? check
+V After a weekend with nobody in, the changing room greets you with a sniff of something nasty near the grid in the floor. Why
+N Extract fan runs and pulls well
+
+# inspection | main stop valve | locate and test | in
+S nobody can find the main stop valve for the annexe
+S stop valve on the drawing isn't where it says
+F find it, tag it and see if it turns
+F locate it and let us know whether it shuts
+A Find the main stop valve for the annexe and see if it turns
+A Locate and tag the annexe water shut off
+H annexe stop valve location? find + tag
+V If something burst in the annexe we wouldn't know what to turn. Walk the pipe, find the thing and tell us if it moves
+N Ceiling tiles and hatches can be lifted
+
+# inspection | dead legs | survey | in
+S there may be capped off pipes left from the old canteen
+S old canteen sinks went but we think the pipes stayed
+F walk the runs and mark any dead ends on the plan
+F list every capped branch you find
+A Survey the old canteen pipes for dead ends
+A Mark up any pipes left behind when the sinks came out
+H old canteen pipes, find capped dead legs
+V Sinks were taken away years ago. Water could be sitting still in whatever they left behind the wall. We'd like a map of it
+N Partition has access panels
+
+# inspection | overnight water use | read meter | plant
+S the water meter creeps round at night with everyone gone
+S water use is up a third and no tap is left open
+F read it at close and at opening and compare
+F shut the branches one by one and note when it stops
+A Read the water meter overnight and tell us what it does
+A Work out which branch is using water at night
+H meter turning at night, isolate legs, report
+V The building is empty and the little wheel on the dial still turns. Someone, somewhere, is losing it. Track down which leg
+N Yard surface is dry all over
+
+# inspection | relief pipe drip | observe | wash | could be the thermostat
+S the relief pipe on the water heater drips now and again
+S copper pipe beside the water heater has a drip on the end
+F check the relief valve and the pressure and report
+F see if it lets by when cold as well, only a report
+A Check why the water heater relief pipe drips
+A Watch the relief valve on the water heater and tell us what you find
+H heater relief pipe dripping, check valve/pressure
+V The small pipe that ends over the tundish by the tank keeps dripping. Is it doing its job or is the valve tired? We'd like to know
+N Thermostat and element tested correct
+
+# inspection | internal downpipe | check | in
+S the boxed in rainwater pipe is noisy when it rains
+S damp smell near the boxed in downpipe in the stairwell
+F take the panel off and check the joints
+F look at each joint while it's raining and tell us
+A Check the joints on the boxed in downpipe
+A See whether the rainwater pipe in the stairwell is weeping
+H stairwell boxed RWP, check joints for weep
+V On wet days there's a trickle behind the panel by the stairs and a cellar smell after. Take the cover off and see what the pipe is up to
+N Panel is held by four screws
+
+# inspection | pipework before boxing in | pressure test | wash
+S new pipes in the washroom need testing before the wall is closed
+S first fix pipes are in and not yet tested
+F pressurise it for an hour and write down the drop
+F hold it at ten bar and send us the sheet
+A Pressure test the new washroom pipes before they are covered
+A Test the first fix pipework and sign the sheet
+H washroom 1st fix, pressure test b4 boxing
+V Once the boards go on we won't see those pipes again. Pump them up, leave them, and tell us if the needle moves
+N Studs are up and boards are stacked
+
+# repair | dripping tap | new washer | wash
+S the hot tap in the cleaner's cupboard drips all day
+S cleaner's tap won't shut off fully
+F a new washer should cure it
+F re-washer it, the tap body is good
+A Stop the cleaner's hot tap dripping
+A Put a washer in the dripping tap in the cleaner's cupboard
+H cleaners hot tap drips, washer
+V Plink, plink from the cleaner's cupboard, day and night, however hard you turn it. It's a decent tap, it only needs its rubber
+N Heater is set correctly
+
+# repair | blocked sink | clear | wash
+S the canteen sink won't empty
+S canteen sink takes an hour to go down
+F take the trap off, clear it and put it back
+F rod it through and flush with hot water
+A Clear the blocked waste on the canteen sink
+A Get the canteen sink running away properly
+H canteen sink blocked, clear trap
+V Yesterday's coffee is still looking at us from the canteen sink. Something is wedged below. Shift it please
+N Cupboard under it is empty
+
+# repair | loose pipe bracket | refix | in
+S the hot pipe has come off its brackets above the corridor
+S pipe over the corridor is sagging between clips
+F lift it and fix the clips back
+F re-clip it every metre, no leaks so far
+A Re-fix the sagging hot water pipe above the corridor
+A Put the loose clips back on the pipe over the corridor
+H hw pipe sagging above corr, reclip
+V Above the ceiling the copper has a belly in it like a washing line. Hoist it up and hold it there
+N Tray and cables next to it are secure
+
+# repair | joint at pump | remake | plant | looks like a pump fault
+S the union next to the circulation pump is dripping
+S water on the floor by the circulation pump, it's the pipe joint not the pump
+F drain that bit down and re-make the joint
+F pull it up or put fresh packing in the union
+A Re-make the leaking union beside the circulation pump
+A Fix the dripping pipe joint at the circulation pump
+H union by circ pump dripping, remake jt
+V We thought the pump was leaking but it's the big nut on the pipe beside it. Undo it, clean it and do it up again
+N Motor and bearings are quiet and dry
+
+# repair | cistern overflow | adjust float | wash
+S the cistern on the first floor overflows through the wall
+S overflow pipe is running outside from the first floor toilet
+F reset the float and clean the inlet
+F bend the arm down and check it shuts
+A Adjust the float on the overflowing cistern
+A Stop the first floor toilet tank overfilling
+H 1st flr cistern overflowing, adjust float
+V There's a steady stream down the outside brickwork from a little pipe. The tank upstairs doesn't know when it's full. Set it right
+N Brickwork has only a green stain
+
+# repair | weeping valve stem | pack gland | plant
+S the big valve on the heating main weeps at the spindle
+S crusty white ring round the spindle of the heating valve
+F nip the gland nut or re-pack it
+F tighten it up gently, valve is otherwise fine
+A Re-pack the weeping spindle on the heating valve
+A Stop the heating valve weeping round its stem
+H htg valve weeping at stem, repack
+V The red wheel in the plant room has grown a white beard where it leaks round its stalk. It opens and shuts well. Tighten it round the neck
+N Pump beside it isn't involved
+
+# repair | loose toilet pan | refix | wash
+S the toilet in the visitor washroom rocks
+S pan in the visitor washroom has come loose from the floor
+F re-seat it, new screws and seal round the base
+F bolt it back down and check the joint behind
+A Fix the rocking toilet back to the floor
+A Re-seat the loose pan in the visitor washroom
+H visitor wc rocking, refix to floor
+V Guests get a small surprise when they sit down in the visitor washroom, as it moves. Make it stay put
+N Floor tiles under it are whole
+
+# repair | blocked floor drain | clear | in
+S the floor drain in the boot room is full of grit
+S water stands round the boot room floor grid
+F lift the grid, dig it out and jet it
+F clean the trap out and flush it through
+A Clear the grit from the boot room floor drain
+A Jet the boot room drain so it runs away
+H boot room fl drain full of grit, jet it
+V Half the building site walks through the boot room and now the grid in the floor won't take any more. Empty it
+N Tiles and falls are good
+
+# repair | knocking pipes | secure | in
+S pipes bang in the wall whenever the washing machine stops
+S loud knock from the pipes when a tap is shut quickly
+F find the loose section and pack it out
+F recharge the arrestor and clip the pipe
+A Stop the pipes knocking when the taps are shut
+A Secure the banging pipework in the laundry wall
+H laundry pipes banging, clip + pack
+V Every time the washer finishes filling, it sounds as if someone hits the wall with a hammer. Something in there isn't held tight
+N Washing machine has been serviced
+
+# repair | pinhole in pipe | patch | plant
+S there is a pinhole in the cold feed and a rag tied round it
+S fine jet of water from the cold feed to the tank
+F no need to cut anything out, a clamp will do
+F put a clamp on it, the rest of the pipe is thick enough
+A Put a clamp on the pinhole in the cold feed
+A Patch the pinhole leak on the tank feed pipe
+H cold feed pinhole, clamp it
+V A tea towel is doing the work of a pipe near the tank. One tiny hole. A band round it will see us right for years
+N Tank and stand are solid
+
+# repair | condensate line | clear | in
+S the ceiling cooler drips on the desk because its drain is blocked
+S condensate pipe from the ceiling cooler has gunged up
+F blow it through and flush it
+F clear the line and pour water in to prove it
+A Clear the blocked condensate pipe from the ceiling cooler
+A Unblock the drain line on the ceiling cooler
+H ceiling cooler dripping, condensate blocked, clear
+V Paperwork is getting rained on below the cooler. The cooler is fine, its little drain tube is full of slime. Blow it clear
+N Cooler fan and filter are clean
+
+# repair | heater pipework weep | reseal | wash
+S the joint on top of the water heater is weeping
+S green stain on the pipe where it enters the water heater
+F undo the hot connection, clean it and re-seal it
+F re-make the top joint, the tank itself is dry
+A Re-seal the pipe joint on top of the water heater
+A Cure the weep where the hot pipe leaves the water heater
+H water heater top joint weeping, reseal
+V A slow tear runs down the side of the tank from the pipe on top. It heats perfectly. Fresh seal on that connection please
+N Elements and thermostat are working
+
+# repair | pipe lagging | refix | out
+S the lagging has blown off the outside pipe
+S bare pipe on the outside wall where the insulation slipped down
+F slide it back and band it on
+F push it up, tape the joints and strap it
+A Put the lagging back on the outside pipe
+A Re-fix the slipped insulation on the external water pipe
+H outside pipe lagging slipped, refix
+V The pipe up the outside wall has lost its coat, it's round its ankles. Pull it back up and tie it before the frost
+N Heat tape under it tested good
+
+# repair | urinal flush | unblock | wash
+S the end urinal doesn't flush
+S urinals on the ground floor barely get wet when they flush
+F strip the valve, descale it and set the timing
+F clean out the spreader pipes and re-set it
+A Descale and re-set the urinal flush
+A Get the end urinal flushing again
+H end urinal no flush, descale valve
+V The gents smells, as the row on the wall only gets a sprinkle these days. Limescale most likely. Give it a proper clean out and set it right
+N Extract and lights in there are normal
+
+# repair | shower drain | reseat trap | wash
+S water comes back up through the shower waste
+S the shower tray leaks below when it's used
+F lift the grate, re-seat the trap and seal it
+F put the trap back in line and test it
+A Re-seat the trap under the shower
+A Seal the shower waste so it stops leaking below
+H shower waste leaking below, reseat trap
+V Whoever showers upstairs waters the store beneath. The hole in the tray isn't sealed to the pipe any more. Redo that
+N Tray and tiles aren't cracked
+
+# replacement | mixer tap | swap | wash
+S the mixer tap in the kitchenette has seized
+S kitchenette mixer is so furred up the handle has snapped
+F take it off and fit a new one
+F new tap is in the cupboard underneath
+A Fit a new mixer tap in the kitchenette
+A Change the seized kitchenette mixer
+H kitchenette mixer seized, fit new
+V We make tea with cold water because the hot side of the tap has rusted solid and the lever is in the bin. A new one is in its box below
+N Worktop round it is dry
+
+# replacement | sink trap | swap | wash
+S the trap under the lab sink has split
+S bucket under the lab sink, the plastic trap is cracked
+F take it off and put a new trap on
+F new bottle trap wanted, same size
+A Change the split trap under the lab sink
+A Fit a new trap below the lab sink
+H lab sink trap split, new trap
+V There's a bucket living in the cupboard of the lab sink. The bendy plastic part has cracked right through, glue won't hold. Another one please
+N Cupboard floor will be done after
+
+# replacement | seized stop valve | swap | plant
+S the stop valve on the riser won't turn
+S riser stop valve has seized open, last repair didn't hold
+F freeze the pipe, cut it out and solder a new one in
+F it needs a new valve, freeing it isn't working
+A Change the seized stop valve on the riser
+A Cut out the stuck riser valve and put a lever valve in its place
+H riser stop v/v seized, cut out + new
+V We can't turn the water off to this side of the building. The tap on the big pipe has been stuck for years and oil did nothing. Cut in another where it was
+N Access panel is off already
+
+# replacement | corroded pipe section | swap | plant
+S a length of galvanised pipe by the tank is rotten
+S two metres of the old iron pipe is paper thin
+F cut it out and put copper in
+F renew that length, the clamps are no longer holding
+A Cut out the rotten pipe by the tank and run a new length
+A Renew two metres of the old iron pipe
+H 2m iron pipe rotten, cut out + renew
+V You could push a finger through the old grey pipe near the tank. It wears three clamps already. That stretch should go and new go in
+N Tank supports are painted and sound
+
+# replacement | toilet cistern | swap | wash
+S the cistern in the staff toilet is cracked down the back
+S staff toilet tank has a hairline crack and leaks onto the floor
+F new cistern to go on the same pan
+F take the cracked one off and hang a new one
+A Hang a new cistern in the staff toilet
+A Change the cracked toilet tank in the staff toilet
+H staff wc cistern cracked, new cistern
+V The china box behind the staff toilet has split and it won't take glue. The part you sit on is all right. New box please
+N Wall fixings can be used again
+
+# replacement | pressure regulator | swap | plant
+S the regulator on the cold main no longer holds
+S pressure swings between two and nine bar, regulator is worn out
+F take it out and drop a new one in
+F strip out the old regulator, new one is the same length
+A Change the worn regulator on the cold main
+A Fit a new pressure reducing valve in place of the old one
+H cold main PRV not holding, new one same length
+V One minute a trickle, next minute a fire hose. The brass lump that evens it out was rebuilt last year and is failing again. Time for another
+N Pump set has been ruled out
+
+# replacement | cracked basin | swap | wash
+S the basin by the lockers has a crack from edge to plug
+S someone dropped a spanner in the locker room basin
+F take it down and hang a new one, keep the taps
+F new basin on the same brackets
+A Change the cracked basin in the locker room
+A Hang a new basin by the lockers and reuse the taps
+H locker rm basin cracked, new basin, keep taps
+V Water finds its way out through a split in the china by the lockers. It has been glued once and that was enough. A new bowl please
+N Mirror light above is fine
+
+# replacement | non-return valve | swap | plant | next to a pump
+S water runs back through the lift pump when it stops
+S the check valve above the sump pump has broken inside
+F take it out and fit a new one
+F new non return valve in the riser please
+A Change the check valve above the sump pump
+A Fit a new non return valve on the pump riser
+H sump pump runs back, new NRV
+V The pit empties, the pump rests, and half of it comes straight back down the pipe. The one way flap in the pipe has dropped off. A new one of those
+N Pump, float and motor are working
+
+# replacement | leaking water heater | swap | wash | unit also has a power connection
+S the tank of the water heater is leaking from the bottom
+S rust and water coming out of the water heater casing
+F drain it, disconnect it and pipe a new one in
+F tank can't be patched, new unit to go on the same bracket
+A Take the leaking water heater out and pipe up a new one
+A Change the water heater, its tank has rusted through
+H water heater tank leaking, pipe in new unit
+V The white tank on the wall is dribbling from its belly and it isn't from any joint. There is no saving it. Another is on order to go on the same pipes
+N Spur beside it can be reused
+
+# replacement | shower valve | swap | wash
+S the shower goes from cold to scalding, valve has failed
+S thermostatic shower valve no longer mixes
+F take the old valve off and fit a new bar type
+F new valve wanted, cartridge is obsolete
+A Change the failed shower valve
+A Put a new mixer valve on the shower
+H shower valve wont mix, obsolete, new one
+V You get ice, then fire, nothing between. The chrome bar on the wall has given up and parts are no longer made for it
+N Tiles don't need touching
+
+# replacement | flexible hoses | swap | wash
+S the braided hoses under the basins are rusting
+S one braided hose has burst strands, the rest are the same age
+F change the lot for new ones
+F take them all off and put new hoses on
+A Change all the braided hoses under the basins
+A Fit new tap connectors under the washroom basins
+H basin flexi hoses rusty, change all
+V Under each basin there's a silver plaited tube, and the plaits are coming undone. All of them are due to be new ones
+N Cupboard doors lift off
+
+# replacement | toilet | swap | wash
+S the accessible toilet is too low and has a chip out of the rim
+S pan in the accessible washroom is chipped and leaking at the back
+F take it out and fit a raised one
+F new raised pan and seat on the same outlet
+A Change the chipped pan in the accessible washroom
+A Fit a raised toilet where the chipped one is
+H accessible wc chipped, new raised pan
+V The seat in the accessible room is too close to the floor and the china has lost a chunk. A taller one in the same spot please
+N Grab rails were tested last week
+
+# replacement | floor drain body | swap | in
+S the floor drain in the laundry has rusted away
+S laundry floor drain has no bottom left in it
+F cut the old body off the pipe and connect a new one
+F new stainless body on the existing waste pipe
+A Change the rusted drain body in the laundry floor
+A Connect a new floor drain to the waste pipe in the laundry
+H laundry floor drain rusted out, new body
+V Lift the grid in the laundry and there's soil where there used to be metal. The bowl under it needs to be a new one, joined to the same pipe
+N Screed will be patched after by others
+
+# replacement | backflow preventer | swap | plant
+S the backflow preventer failed its yearly inspection
+S backflow valve lets by in both directions
+F take it out and fit a new unit of the same size
+F it isn't worth another kit, put a new valve in
+A Change the backflow preventer that failed its test
+A Fit a new backflow valve in place of the failed one
+H backflow valve failed test, new unit
+V The one way gadget on the incoming water lets it go both ways. They wrote fail on the tag. The gadget should come out and another go in
+N Lighting in the cupboard works
+
+# replacement | water filter housing | swap | in
+S the filter housing for the ice machine has cracked
+S water filter bowl by the ice machine is split and taped
+F new housing and cartridge in the same place
+F take the whole filter off and put a new one on
+A Change the cracked water filter housing at the ice machine
+A Fit a new filter and bowl to the ice machine feed
+H ice m/c water filter bowl split, new housing
+V There's parcel tape round the clear bowl that cleans the water for the ice. It has split top to bottom. New bowl and insert
+N Ice machine and its plug are fine

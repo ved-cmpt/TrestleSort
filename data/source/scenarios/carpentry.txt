@@ -1,0 +1,659 @@
+# installation | store shelving | add | in
+S the new store is an empty room and everything is on the floor
+S no shelves in the stationery store
+F three tiers down the long wall, ply on battens
+F put shelving up both sides
+A Put shelves up in the stationery store
+A Build three tiers of shelving along the store wall
+H stationery store bare, 3 tiers shelves
+V Boxes of paper are stacked on the floor of the new store because there's nowhere else. Give us somewhere to put things
+N Light and switch are working
+
+# installation | office partition | add | in
+S we want to split the open office in two
+S open office needs a wall between sales and accounts
+F stud and board, full height, door at one end
+F put a stud partition up on the taped line
+A Put up a stud wall across the open office
+A Divide the open office with a boarded partition
+H split open office, stud partition + door
+V Sales and accounts can hear each other think. We've put tape on the floor where something solid should go up
+N Sockets and lights will be moved by others
+
+# installation | door in opening | hang | in
+S there's an opening to the print room and no door in it
+S the print room was knocked through and left open
+F frame it out and hang a door
+F needs a lining, a door and a latch
+A Hang a door in the open print room doorway
+A Frame up the opening to the print room and fit a door
+H print room opening, needs frame + door
+V Noise from the printers pours out since there is only a hole in the wall. Something you can shut would be nice
+N Lintel is in and the floor is level
+
+# installation | stair handrail | add | in
+S the back stairs only have a rail on one side
+S no rail on the wall side of the back stairs
+F fix a hardwood rail on brackets all the way down
+F put a second one up to match
+A Fix a wooden handrail on the wall side of the back stairs
+A Add a second rail to the back stairs
+H back stairs, rail one side only, add 2nd
+V Coming down the back stairs you've something to hold on the left and thin air on the right. Oak to match, on the wall
+N Treads and lighting are good
+
+# installation | pipe boxing | build | wash
+S the new pipes in the washroom are on show
+S pipes were run down the washroom wall and left bare
+F box them in with a removable panel
+F make up a ply casing and leave access to the valve
+A Box in the bare pipes in the washroom
+A Build a casing over the new washroom pipes
+H washroom pipes on show, box in w/ panel
+V You see every bit of copper as you wash your hands. It has all been tested, so it can be hidden behind something neat that comes off
+N Pipes have been tested and lagged
+
+# installation | footing shutters | build | out | concrete side belongs to another trade
+S the footing is dug and needs shuttering all round
+S no formwork made for the new footing yet
+F ply and walings, braced off the trench side
+F make up the shutters and strut them, concrete is someone else's
+A Build the formwork for the new footing
+A Make and brace shutters for the footing pour
+H footing dug, build shutters + brace
+V The hole is there and the steel is in. What holds the wet stuff in shape hasn't been made. Panels and struts please
+N Steel is tied and concrete is down to others
+
+# installation | sink cupboard | build | wash
+S the new sink stands on legs with nothing under it
+S space below the kitchen sink is open to view
+F make a cupboard round it with two doors
+F fit a base unit, cut round the waste
+A Build a cupboard under the kitchen sink
+A Put a base unit round the bare sink
+H sink on legs, add base unit 2 doors
+V Bottles and bags sit in plain sight beneath the kitchen sink. We'd like it closed in, with doors
+N Trap and taps don't need moving
+
+# installation | skirting | add | in
+S the refurbished office was never given skirting
+S gap at the bottom of the new walls in the corner office
+F run 100 mm skirting round and scribe it to the floor
+F cut and fix it all round, about 18 metres
+A Fix skirting round the corner office
+A Run skirting along the new walls
+H corner office no skirting, 18m, fix
+V Between the new carpet and the new wall there's a dark gap where dust and pens go. It was never trimmed off
+N Floor boxes are clear of the walls
+
+# installation | ceiling hatch | add | in
+S there's no way to reach the valves above the plasterboard
+S the only way to the fan above the ceiling is to cut a hole
+F trim an opening and fit a hinged hatch
+F frame it out and put an access panel in
+A Fit an access hatch in the ceiling below the fan
+A Cut in and frame a ceiling hatch for the valves
+H no access above ceiling, frame + fit hatch
+V Things up there need looking after and nobody can get at them. A little lid in the ceiling that hinges down would do
+N Fan and valves aren't to be touched
+
+# installation | backing board | add | plant | mounted for a panel by another trade
+S there is nothing solid to screw the new panel to
+S plant room wall is too soft for the control panel
+F fix an 18 mm ply board to the wall, painted grey
+F batten it out and put a board up, panel comes after
+A Put a ply backing board up for the control panel
+A Fix a painted board to the wall where the panel will go
+H ply backing bd for new ctrl panel, fix
+V Someone is coming to hang a heavy grey box and the wall crumbles if you look at it. First it needs a good sheet of ply on battens
+N Panel and cables will follow
+
+# installation | timber deck | build | out
+S the space outside the canteen is bare earth
+S we'd like somewhere to sit outside the canteen
+F build a low deck on bearers, about 4 by 6
+F joists on pads, grooved boards on top
+A Build a timber deck outside the canteen
+A Lay a decked area by the canteen door
+H canteen outside area, build deck 4x6m
+V On sunny days everyone sits on a kerb. A wooden platform by the canteen for a few tables is the plan
+N Pads are cast and level
+
+# installation | reception counter | build | in
+S reception is working from a folding table
+S the new reception has no counter
+F make a counter with a lower section for wheelchairs
+F build and fix one to the drawing
+A Build a counter for the new reception
+A Make and fix a front desk to the drawing
+H reception no counter, build to dwg
+V Visitors are greeted across a camping table. We'd rather have something proper, with a low part at one end
+N Floor box is in the right place already
+
+# installation | workbench | build | in
+S the workshop has gained a corner and no bench in it
+S we need another bench by the window in the workshop
+F heavy timber top on a braced frame
+F make one the same height as the others
+A Build a workbench in the empty workshop corner
+A Make up another bench by the workshop window
+H workshop corner, build bench to match
+V There's a corner of the workshop where people kneel on the floor to work. A solid wooden surface at waist height would help knees
+N Compressed air point is there
+
+# installation | window boards | add | in
+S the new windows have no sills inside
+S inside of the new windows is raw blockwork
+F cut and fix timber sills to all six
+F line the reveals and fit window boards
+A Fit window boards to the six new windows
+A Line the new window openings in timber
+H 6 new windows no inner sills, fit
+V Put a plant by the new windows and it stands on bare block. Something smooth and wooden along the bottom of each would finish them
+N Heating pipes run clear of the reveals
+
+# installation | temporary hoarding | build | in
+S there's no screen between the works and the shop floor
+S dust from the works drifts onto the shop floor
+F put a studded screen up with a lockable door
+F frame and sheet it full height
+A Put a timber hoarding between the works and the shop floor
+A Build a dust screen with a door in it
+H works open to shop floor, build hoarding
+V Customers can see and taste the building work. We need something in between, floor to ceiling, that staff can get through
+N Emergency lights cover both sides
+
+# inspection | sticking door | find cause | in
+S the door to the archive catches at the top
+S archive door has started to bind
+F see whether it's the hinges or the frame that has moved
+F find out what is causing it and let us know, no planing yet
+A Find out why the archive door catches
+A Check the archive door and frame for movement and report
+H archive door binding, hinges or frame? check
+V It has taken a shoulder to get in the archive since winter. Has the wood swollen or has the opening moved? We want to know that first
+N Floor under it is level
+
+# inspection | timber deck | check for rot | out
+S some of the deck boards feel soft underfoot
+S deck by the pond hasn't been looked at since it was built
+F prod the joists and boards and mark the soft ones
+F check beneath it for rot and send photos
+A Check the deck by the pond for rot
+A Go over the boards and joists on the pond deck and mark any soft ones
+H pond deck soft spots, check joists, photos
+V Walking by the pond gives you a bounce you didn't ask for. Poke about underneath and tell us which bits have gone
+N Pond pump and pipes aren't part of this
+
+# inspection | formwork before pour | check | out | concrete is next in line
+S the wall shutters are up and need checking over
+S shutters for the wall pour have been standing a week
+F check ties, props and line and sign them off
+F go round the bracing and note anything loose
+A Check the wall formwork, ties and props
+A Go over the wall shutters and sign them off
+H wall shutters up, check ties + props, sign
+V Tonnes of wet concrete will be leaning on those panels. Are all the ties in and the props tight? Walk round and tell us
+N Steel and spacers have been passed already
+
+# inspection | wobbling partition | check fixing | in
+S the partition in the call centre moves when the door shuts
+S call centre wall wobbles if you lean on it
+F see how it is fixed at the head and report
+F lift a ceiling tile and check whether it goes up to the slab
+A Check how the call centre partition is fixed at the top
+A Find out why the call centre wall moves
+H call centre partition wobbles, check head fix
+V Someone slams the door and all the pictures sway. What is holding that wall up? Look above the ceiling and let us know
+N Cables in it are not to be disturbed
+
+# inspection | bowed shelving | assess | in
+S shelves in the tool store are bowing in the middle
+S not sure the tool store shelves can take the new drills
+F measure the sag and tell us what they can carry
+F check the brackets and fixings and report
+A Measure how far the tool store shelves have bowed
+A Check whether the tool store shelving will take more weight
+H tool store shelves bowed, safe load? check
+V The planks in the tool store smile at you. Will they hold another fifty kilos? An answer before we load them please
+N Drill chargers can be plugged in elsewhere
+
+# inspection | roof timbers | check | in
+S no one has been up to look at the roof timbers since the leak
+S water got onto the roof battens over the store
+F check them with a damp meter and mark any that are soft
+F go up, look at rafters and battens and take photos
+A Check the roof timbers above the store for damp
+A Look over the rafters after the roof leak and report
+H roof timbers after leak, check rot, photos
+V The tiles have been put right but it rained on the wood for weeks. Is it still sound up there? Take a torch and a spike
+N Tank and pipes in the loft are dry
+
+# inspection | fire door gaps | measure | in
+S the fire doors on level one are due their six month check
+S gaps round some level one doors look too big
+F measure the gaps, check seals and closers, fill in the form
+F go door by door and list what doesn't pass
+A Check the gaps and seals on the level one fire doors
+A Go through the level one doors and list any that fail
+H lvl 1 fire doors 6mth check, gaps/seals
+V Twice a year someone goes round with a gauge and a form to see that each door on level one shuts snugly. It's that time again
+N Holding magnets were tested by others
+
+# inspection | stair treads | check | in
+S two treads on the wooden stairs give a little
+S wooden stairs creak more than they used to
+F check the wedges from below and report
+F mark which treads move and by how much
+A Check which treads move on the wooden stairs
+A Look under the wooden stairs at the wedges and glue blocks
+H wooden stairs 2 treads move, check wedges
+V The fifth and ninth step say hello when you tread on them. Get underneath and tell us whether they're coming loose
+N Stair lights are bright enough
+
+# inspection | kitchen units | survey | in
+S we need a list of what's wrong with the kitchen units
+S canteen cupboards are twenty years old and in mixed condition
+F go through every door and drawer and write it up
+F count loose hinges and swollen ends, list by unit
+A List the condition of each canteen cupboard
+A Go through the canteen units and note every loose hinge
+H canteen units condition list, doors + drawers
+V Some of the canteen doors hang, some don't, and some come off in your hand. Before we ask for money we want to know how many of each
+N Sinks and taps are being priced separately
+
+# inspection | damp frame | check | in | moisture source is unknown
+S the bottom of the door frame in the shower room is dark
+S frame by the showers feels damp at floor level
+F damp meter on the wood and tell us how far up it goes
+F prod it, see if it is soft and report
+A Check how far the damp goes up the shower room door frame
+A Test the shower room frame with a damp meter and report
+H shower rm door frame dark at btm, damp? check
+V The wood either side of the way in to the showers has gone the colour of tea at the bottom. How bad is it? Measure, don't cut
+N Shower tray and pipes were tested dry
+
+# inspection | window casing | check | in
+S draught round the window casing in the board room
+S the board room window trim has a gap down one side
+F check if the casing has moved and where the draught gets in
+F smoke pencil round it and tell us
+A Check the window casing in the board room for gaps
+A Find where the draught gets in round the board room window
+H board room window casing draughty, check gaps
+V Papers move by themselves on the board room table. Something round the window isn't tight. We'd like to know where
+N Air grille in there is off
+
+# inspection | floorboards | check | in
+S the old floorboards in the gallery squeak and dip
+S gallery floor moves near the pillar
+F lift one board and look at the joists
+F see what is under there, photos and a short note
+A Lift a board in the gallery and check the joists
+A Check why the gallery floorboards dip near the pillar
+H gallery fl boards dip, lift 1, check joists
+V One corner of the gallery feels like a trampoline. What do the timbers underneath look like? One board up, one photo, one board down
+N Heating pipes under there were pressure tested
+
+# inspection | loose boxing | check | wash
+S the casing round the washroom pipes has swollen
+S boxing in the washroom is bulging at the bottom
+F take the panel off and see if the wood is wet or just swollen
+F check the panel and battens and tell us if they can stay
+A Check the swollen boxing in the washroom
+A Look behind the bulging panel in the washroom and say if the wood is sound
+H washroom boxing swollen, check battens
+V What hides the pipes in the washroom has a pot belly. Pipes are dry now. Will the wood recover or not? Have a look and say
+N Pipes behind have been proved dry
+
+# inspection | ceiling battens | check fixing | in
+S a ceiling panel in the lobby has slipped and we worry about the rest
+S wooden ceiling in the lobby has one loose board
+F check the battens behind and say how many are loose
+F go along with a tower and test each fixing
+A Check the fixings on the lobby timber ceiling
+A Test each board of the wooden ceiling in the lobby and report
+H lobby timber ceiling 1 board slipped, check rest
+V One of the wooden strips above the lobby has come down a finger's width. Are its neighbours all right? Give each a tug and tell us
+N Lights between the boards are fixed separately
+
+# inspection | gate sag | measure | out
+S the wooden yard gate drags on the ground
+S big timber gate has dropped at the latch end
+F check the joints and posts and tell us what's moved
+F measure the drop and see if it is the gate or the post
+A Check why the wooden yard gate drags
+A Measure how far the timber gate has dropped and report
+H timber yard gate dragging, gate or post? check
+V The big wooden one across the yard draws a line in the tarmac each morning. Is it the hinge side that has gone? Look before anyone trims it
+N Tarmac was laid flat last year
+
+# repair | sticking office door | plane | in
+S the office door scrapes on the frame
+S office door won't shut without a kick
+F take it off, plane the edge and hang it back
+F ease it and re-hang it, the door is sound
+A Ease the sticking office door
+A Plane the edge of the office door so it shuts
+H office door sticks, plane + rehang
+V The boss kicks the door every morning, and not from anger. It rubs down one side. Shave a little off
+N Closer and lock work well
+
+# repair | loose hinge | refix | in
+S the cupboard door in the kitchen hangs off one hinge
+S top hinge has pulled out of the kitchen cupboard
+F plug the holes and screw it back
+F fix it with longer screws, hinge is fine
+A Re-fix the loose hinge on the kitchen cupboard
+A Put the kitchen cupboard door back on its hinge
+H kitchen cupbd door off top hinge, plug + refix
+V Open the one over the kettle and you're left holding it. The screws have lost their grip in the wood. Fill the holes and try again
+N Kettle point below is switched off
+
+# repair | sagging shelf | brace | in
+S the shelf over the desks is sagging
+S long shelf in the back office is dipping in the middle
+F put a bracket under the middle
+F turn it over and give it another support, shelf stays
+A Brace the sagging shelf in the back office
+A Straighten the long shelf above the desks
+H back office shelf sagging, extra bracket
+V The files above our heads are slowly coming to meet us. The plank is good but it's a long way between ends. Prop up the middle
+N Desk lights are below it, mind them
+
+# repair | hole in partition | patch | in
+S a trolley has gone through the plasterboard in the corridor
+S fist sized hole in the corridor partition
+F cut it square, patch it and tape it
+F put a piece in and make it good for the painters
+A Patch the hole in the corridor partition
+A Make good the plasterboard the trolley went through
+H corr partition hole, patch + tape
+V You can see into the store through the corridor wall since the trolley had an argument with it. Close it up, the studs are fine
+N Cable behind it was checked, not touched
+
+# repair | lifted deck board | refix | out
+S two deck boards by the steps have sprung up
+S screws have pulled through on the walkway decking
+F drive them down with longer screws
+F re-fix the boards, there's no rot in them
+A Screw the lifted deck boards back down
+A Re-fix the sprung boards on the walkway
+H 2 deck boards lifted, rescrew
+V Toes keep finding a raised edge on the wooden walkway. The wood is good, its screws have let go
+N Concrete step beside it is level
+
+# repair | loose skirting | refix | in
+S the skirting has come away behind the chairs
+S length of skirting is off the wall in the waiting room
+F glue and pin it back
+F push it back and fix it, same piece
+A Fix the loose skirting back on in the waiting room
+A Pin the skirting back behind the chairs
+H waiting rm skirting off, glue + pin
+V A long strip of painted wood is lying behind the chairs in the waiting room. It belongs along the bottom of the wall
+N Cable clipped along it can stay
+
+# repair | jammed drawer | adjust runner | in
+S the plan drawer in the site office is jammed
+S drawer runner has bent in the site office unit
+F straighten the runner and wax it
+F free it, set the runners level and check it glides
+A Free the jammed plan drawer
+A Get the site office drawer running again
+H plan drawer jammed, runner bent, fix
+V All our drawings are locked in by a drawer that opens a hand's width and stops. Its rail is bent. Ease it out and set it straight
+N Lock and key work
+
+# repair | squeaky stair | wedge | in
+S the fourth stair squeaks and moves
+S one tread on the timber stairs is loose at the front
+F glue and wedge it from beneath
+F screw it down and plug the heads
+A Wedge the loose tread on the timber stairs
+A Tighten the squeaking fourth stair
+H 4th stair loose, glue + wedge
+V Everyone in the building knows when someone goes upstairs, thanks to one noisy step. From underneath, a wedge and some glue ought to quieten it
+N Handrail and lights are good
+
+# repair | rotten frame foot | splice | out
+S the bottom of the garage door frame has rotted
+S foot of the garage side door post is soft
+F cut out the bad part and splice new timber in
+F scarf a piece on, the rest of the frame is hard
+A Splice the rotten foot of the garage door frame
+A Cut out the soft end of the door post and let new wood in
+H garage dr frame foot rotten, splice
+V The post beside the garage door has gone to sponge for the bottom hand's width. Above that it's like iron. Let a bit of new wood in
+N Concrete threshold has no cracks
+
+# repair | bulged formwork | re-prop | out | concrete side is on site too
+S the column shutter has bulged on one side
+S formwork for the column moved when they started to pour
+F pull it back in line and add two props
+F tighten the ties and brace it better
+A Pull the bulged column shutter back in line
+A Re-brace the formwork on the column
+H column shutter bulged, re-prop + tighten
+V The box they pour into has grown a stomach on the left side. Push it back straight and hold it there with a few more struts
+N Steel inside it hasn't shifted
+
+# repair | worktop edge | reglue | wash
+S the edging has peeled off the worktop by the sink
+S worktop edge strip is hanging off in the tea point
+F glue it back on and trim it
+F clean it, contact glue, clamp it overnight
+A Glue the edge strip back on the tea point worktop
+A Stick down the peeling worktop edge by the sink
+H tea point worktop edge peeling, reglue
+V A long ribbon of plastic comes away from the counter near the sink and catches sleeves. The counter is solid. Stick it on again
+N Tap and waste aren't leaking
+
+# repair | stuck window | ease | in
+S the sash window in the study won't open
+S painters have stuck the study window shut
+F cut it free, ease it and wax the runners
+F get it moving again, cords are good
+A Free the stuck sash window in the study
+A Ease the study window so it opens
+H study sash stuck w/ paint, free + ease
+V There is no fresh air in the study since the decorators left. It's glued to its frame. Run a knife round it and rub it down where it catches
+N The radiator beneath it works
+
+# repair | loose handrail | refix | in
+S the handrail on the main stairs is loose
+S a bracket has pulled out of the wall on the main stairs rail
+F plug it properly and screw the bracket back
+F fix it solid, the rail and bracket are all right
+A Fix the loose handrail on the main stairs
+A Screw the handrail bracket back to the wall
+H main stairs h/rail loose, refix bracket
+V Lean on the wood going up the main stairs and it comes to meet you. One of its brackets is out of the wall
+N Treads and landing are solid
+
+# repair | access panel | refit catch | wash
+S the panel over the washroom valves won't stay shut
+S access panel in the washroom keeps falling open
+F move the catch and pack the hinge
+F re-hang it so it closes flush
+A Re-hang the washroom access panel so it stays shut
+A Adjust the catch on the panel over the valves
+H washroom access panel falls open, adjust catch
+V The little door that hides the valves swings open and bumps people washing their hands. Its catch no longer lines up
+N Valves behind don't leak
+
+# repair | dropped timber gate | rehang | out
+S the side gate has dropped and won't latch
+S timber side gate has sagged on its hinges
+F brace it, lift it and re-hang it
+F tighten the hinges and pull it square
+A Lift and re-hang the timber side gate
+A Square up the sagging side gate so it latches
+H side gate sagged, brace + rehang
+V We tie the side gate with string, as the latch is now an inch below its hole. Pull it up square
+N Post is firm in the ground
+
+# replacement | damaged door leaf | swap | in
+S a pallet truck has gone through the bottom of the stores door
+S stores door is split from top to bottom
+F take it off and hang a new one in the same frame
+F new door, keep the closer and handles
+A Hang a new stores door in the old frame
+A Change the split door on the stores
+H stores door split, hang new, reuse h/ware
+V What you push to get in the stores has a hole in it at pallet height and a crack above. The surround is sound. We've bought another
+N Frame and floor strip are undamaged
+
+# replacement | rotten deck boards | swap | out
+S six boards on the jetty deck are rotten
+S jetty boards have gone right through in places
+F take them up and lay new boards
+F cut new ones to length, joists are good
+A Lay new boards where the jetty deck is rotten
+A Take up the rotten jetty boards and fit new timber
+H jetty deck 6 boards rotten, new boards
+V Mind where you step on the jetty, six of the planks are more hole than wood. Fresh planks please, what they rest on is solid
+N Light posts on the jetty are fixed to steel
+
+# replacement | formwork ply | re-sheet | out
+S the ply on the wall shutters is worn out
+S shutter faces have delaminated and mark the concrete
+F strip the old ply and re-sheet the frames
+F new faces needed, frames can stay
+A Re-sheet the wall shutters with new ply
+A Take the worn ply off the formwork and fit new
+H wall shutters ply shot, re-sheet
+V The last wall came out with a skin like tree bark, because the boards it was poured against have gone. Same frames, fresh boards
+N Concrete mix has been checked and is right
+
+# replacement | cabinet doors | swap | wash
+S the cupboard doors under the basins have swollen
+S vanity doors in the washroom have blown and won't close
+F take them off and fit new moisture resistant ones
+F new set of four doors on the same carcass
+A Fit new doors to the cupboards under the basins
+A Change the swollen vanity doors
+H vanity doors blown, 4 new MR doors
+V Steam has done for the little doors below the basins. They've puffed up like toast. A new set to go on the same boxes
+N Traps and taps aren't dripping
+
+# replacement | rotten window sill | swap | in
+S the timber sill in the stair window has rotted
+S sill under the landing window crumbles when touched
+F cut it out and fit a new hardwood one
+F no filler, a complete new sill
+A Fit a new timber sill to the landing window
+A Cut out the rotten window sill and put another in
+H landing window sill rotten, new hardwood
+V You can scoop out the wood below the landing window with a spoon. It was filled last year and that hasn't lasted. Another length in oak
+N Glass and pane beading are fine
+
+# replacement | door frame | swap | in
+S the frame of the goods door is smashed on the hinge side
+S goods door lining has split along its whole length
+F rip it out and fix a new frame
+F new frame and stops, door can go back on
+A Take out the smashed goods door frame and fix a new one
+A Fit a new frame to the goods door
+H goods door frame smashed, new frame
+V The door is good but what it hangs from is in splinters after the forklift. Out with it, top and both sides, and new wood in
+N Slab and wall edge weren't hit
+
+# replacement | collapsed shelving | rebuild | in
+S the shelves in the parts store have come down
+S parts store shelving is chipboard and has crumbled
+F clear it out and put ply ones up instead
+F strip the old lot and build new on the same uprights
+A Take down the crumbled shelves in the parts store and build new
+A Change the chipboard shelves in the parts store for ply
+H parts store shelves failed, build new in ply
+V Everything in the parts store ended up on the floor on Sunday. The boards had turned to biscuits. Stronger ones should go up in their place
+N Lights in there weren't hit
+
+# replacement | worktop | swap | wash
+S the worktop round the kitchen sink has blown
+S water has got into the chipboard of the kitchen worktop
+F take it out and cut a new one in
+F new length of worktop, reuse the sink
+A Change the swollen kitchen worktop
+A Cut and fit a new worktop round the sink
+H kitchen worktop blown at sink, new length
+V The surface where we make tea has risen like bread around the sink. It can't be flattened. A new length cut to suit
+N Sink and tap are to go back in
+
+# replacement | stair tread | swap | in
+S one tread on the cellar stairs has split
+S a cellar stair has broken at the nosing
+F cut the old tread out and let a new one in
+F new tread in oak, wedge it from below
+A Put a new tread in the cellar stairs
+A Change the split step on the timber cellar stairs
+H cellar stair tread split, new oak tread
+V Third one down to the cellar has cracked across, and it creaks in two voices. That one plank wants to be a new one
+N Wall and rail beside it are good
+
+# replacement | wet plasterboard | swap | in | damage came from a leak
+S the bottom of the partition got soaked and has gone soft
+S board on the corridor wall crumbled after the leak
+F cut it off at half height and put new board on
+F take the wet boards off, new ones on the same studs
+A Cut out the soft boards on the corridor wall and fix new
+A Change the soaked plasterboard on the partition
+H partition boards soaked, new to half ht
+V The leak is long fixed, but the wall it ran down is like wet cake up to knee height. The frame inside has dried. Fresh sheets on it please
+N Pipe was mended and tested last week
+
+# replacement | broken skirting | swap | in
+S the skirting in the main corridor is smashed up by trolleys
+S corridor skirting has more dents than paint
+F take it all off and fix a taller, harder one
+F new skirting both sides, bin the old
+A Take off the battered corridor skirting and fix new
+A Change the corridor skirting for something tougher
+H main corr skirting battered, renew both sides
+V Trolleys have chewed the wood along the bottom of the main corridor to splinters. Get it off and put up something that can take a knock
+N Floor covering stays down
+
+# replacement | handrail length | swap | out
+S the timber rail on the outside ramp has rotted
+S ramp handrail is full of splinters and soft in places
+F take the old rail off and fix a new hardwood one
+F new rail on the same posts
+A Fix a new timber rail on the outside ramp
+A Change the rotten handrail on the ramp
+H ramp timber rail rotten, new rail same posts
+V Slide your hand up the ramp and you collect splinters. The uprights are solid. The long top piece has had it, please put up another
+N Ramp surface and posts are good
+
+# replacement | ceiling hatch | swap | in
+S the loft hatch has warped and won't close
+S access hatch in the ceiling has broken in half
+F make a new lid and frame for it
+F take it down and fit a new insulated hatch
+A Fit a new hatch in the ceiling in place of the broken one
+A Change the warped loft hatch
+H loft hatch warped, new hatch + frame
+V Cold air falls on your neck from the square in the ceiling, because its lid has bent like a crisp. A flat new one is needed
+N Tank and wiring in the loft aren't affected
+
+# replacement | wooden threshold | swap | in
+S the wooden threshold at the hall door is worn away
+S hall door threshold has split and trips people
+F prise it out and screw a new oak one down
+F new strip, same width, bevel both edges
+A Fit a new wooden threshold at the hall door
+A Change the split door strip in the hall
+H hall dr threshold split, new oak strip
+V The strip of wood you step over into the hall is in two pieces and one of them moves. A fresh strip with sloped edges please
+N Slab under it is flat
+
+# replacement | bench slats | swap | out
+S the slats on the courtyard bench are broken
+S two slats missing from the bench outside, the rest are cracked
+F take them all off and fit new slats
+F new timber on the old iron ends
+A Fit new slats to the courtyard bench
+A Change the broken timber on the bench outside
+H courtyard bench slats broken, all new
+V You can't sit in the courtyard without falling through. The iron ends will outlive us all but the wood between them has had its day
+N Paving under it is level
