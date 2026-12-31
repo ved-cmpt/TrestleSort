@@ -389,9 +389,9 @@ def draw_threshold(r: Report, plt: Any) -> Any:
         y = [s[key] if s[key] is not None else float("nan") for s in sweep]
         ax.plot(x, y, color=color, lw=2, marker="o", ms=7, markeredgecolor=CARD, markeredgewidth=1.5, label=label)
     if r.review["threshold"] is not None:
-        ax.axvline(r.review["threshold"], color=QUIET, lw=1.5, ls=(0, (6, 4)))
+        ax.axvline(r.review["threshold"], color=QUIET, lw=1.5, ls=(0, (6, 4)), zorder=1)
         ax.annotate(f"Chosen {r.review['threshold']:.2f}", (r.review["threshold"], 0), xytext=(6, 8), textcoords="offset points", color=QUIET)
-    ax.axhline(target, color=QUIET, lw=1.5, ls=(0, (6, 4)))
+    ax.axhline(target, color=QUIET, lw=1.5, ls=(0, (6, 4)), zorder=1)
     ax.text(1.01, target, f"Target\n{target:.0%}", va="center", color=QUIET, transform=ax.get_yaxis_transform())
     ax.set_ylim(0, 1.03)
     ax.yaxis.set_major_formatter(lambda v, _: f"{v:.0%}")

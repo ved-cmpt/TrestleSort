@@ -31,6 +31,7 @@ class Visitor:
 
     def ready(self) -> None:
         """Wait until the script behind the page has finished running."""
+        self.page.wait_for_timeout(200)  # a click needs a moment before the script starts
         self.page.wait_for_function(
             "() => document.querySelector('.stApp') && !document.querySelector('[data-testid=stStatusWidget]')"
             " && document.querySelector('.stApp').dataset.testScriptState !== 'running'",

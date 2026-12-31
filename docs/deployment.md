@@ -77,7 +77,7 @@ Use Render only if the main host does not work. `Dockerfile` and `render.yaml` a
    docker run --rm -p 7860:7860 -m 512m trestlesort
    ```
 
-3. On Render choose **New**, **Blueprint**, and select this repository. The free plan needs no payment details for this step. If it asks for them, stop.
+3. On Render choose **New**, **Blueprint**, and select this repository. If it asks for payment details, stop.
 4. Render sets `PORT`. The container reads it and uses 7860 when it is missing.
 
 | Measurement | Value |

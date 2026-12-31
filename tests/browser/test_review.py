@@ -77,9 +77,9 @@ def test_guided_demo_starts_with_a_sample(visitor, samples):
     assert visitor.description.input_value() in {s["description"] for s in samples}
 
 
-def test_filters_change_the_count_and_can_find_nothing(visitor):
+def test_a_filter_changes_the_count(visitor):
     visitor.open("queue")
-    before = visitor.main.get_by_text(re.compile(r"\d+ of \d+")).first.inner_text()
+    count = visitor.main.get_by_text(re.compile(r"\d+ of \d+")).first
+    before = count.inner_text()
     visitor.choose_filter("^trade", "Civil")
-    after = visitor.main.get_by_text(re.compile(r"\d+ of \d+")).first.inner_text()
-    assert before != after
+    expect(count).not_to_have_text(before)

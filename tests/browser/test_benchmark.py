@@ -18,7 +18,7 @@ def test_benchmark_shows_scores_and_class_support(visitor, metrics):
     expect(visitor.main).to_contain_text(SUPPORT)
     for item in chosen["per_class"]:
         expect(visitor.main).to_contain_text(c.label_names("trade")[item["label"]])
-        expect(visitor.main).to_contain_text(re.compile(rf"\b{item['support']}\b"))
+        assert re.search(rf"\b{item['support']}\b", visitor.main.inner_text())
 
 
 def test_a_confusion_cell_lists_its_orders(visitor, metrics):
