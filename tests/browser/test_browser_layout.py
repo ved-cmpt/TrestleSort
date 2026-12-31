@@ -74,3 +74,34 @@ def test_accessibility(new_visitor, samples, page, size):
         if x["impact"] in ("serious", "critical")
     ]
     assert not serious, "\n".join(serious)
+
+
+def test_description_length_bars_are_proportional(new_visitor):
+    for size in SIZES.values():
+        v = new_visitor(size)
+        v.open("data")
+        bars = v.page.evaluate(
+            "() => [...document.querySelectorAll('.hist > div')].map(d =>"
+            " [Number(d.querySelector('b').textContent.replace(',', '')), d.querySelector('i').getBoundingClientRect().height])"
+        )
+        most, tallest = max(bars)
+        assert tallest > 80
+        for count, height in bars:
+            assert abs(height - tallest * count / most) <= 1.5
+
+
+def test_styles_and_sidebar_survive_a_page_change(visitor):
+    visitor.open("triage")
+    visitor.page.evaluate("() => { document.querySelector('.st-key-styles style').dataset.same = document.querySelector('.st-key-side').dataset.same = 'yes' }")
+    visitor.go("models")
+    assert visitor.page.evaluate("() => [document.querySelector('.st-key-styles style').dataset.same, document.querySelector('.st-key-side').dataset.same]") == ["yes", "yes"]
+
+
+def test_a_cut_off_table_shows_that_there_is_more(visitor):
+    visitor.open("models")
+    table = visitor.main.get_by_role("region", name="Mistakes on held-out orders")
+    if table.evaluate("e => e.scrollHeight > e.clientHeight + 2"):
+        expect(table).to_have_attribute("data-more", "down")
+        assert table.evaluate("e => e.tabIndex") == 0
+        table.evaluate("e => e.scrollTo(0, e.scrollHeight)")
+        expect(table).not_to_have_attribute("data-more", "down")

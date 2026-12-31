@@ -182,6 +182,7 @@ def test_reset_clears_everything_the_visitor_did(site):
     site.choose("filter_trade", "electrical").label(comment="mine").click("save_review").click("next_order")
     site.choose("review_trade", "civil").click("guided_demo").click("tour_next").click("reset")
     assert site.at.title[0].value == "Triage" and site.at.text_area(key="description").value == ""
+    assert [t.value for t in site.at.toast] == ["Your session is empty again."]
     state = site.state
     assert not state["reviews"] and not state["history"] and not state["seen"] and state["result"] is None and state["tour_step"] is None
     site.open("queue")
@@ -206,6 +207,36 @@ def test_guided_demo_walks_all_six_steps(site):
     assert "step 5 of 6" in site.html
     site.click("tour_next").click("tour_next")
     assert site.state["tour_step"] is None and "Guided demo, step" not in site.html
+
+
+def test_demo_never_claims_more_than_the_result(site):
+    site.click("open_app").click("guided_demo")
+    assert not site.state["result"][1].needs_review
+    site.click("tour_next")
+    close = "close_call" in site.state["result"][1].review_reasons
+    assert ("Two trades score almost the same" in site.html) == close
+    site.click("tour_next")
+    assert "unknown_words" in site.state["result"][1].review_reasons
+
+
+def test_demo_opens_an_order_that_is_in_the_visible_list(site):
+    site.open("queue").click("sort_order").click("page_next").click("guided_demo")
+    for _ in range(3):
+        site.click("tour_next")
+    assert site.state["order"] in rows_on_screen(site)
+
+
+def test_going_elsewhere_ends_the_demo(site):
+    site.click("open_app").click("guided_demo").open("data")
+    assert "Guided demo, step" not in site.html and site.state["tour_step"] is None
+    site.open("triage")
+    assert "Guided demo, step" not in site.html
+
+
+def test_next_order_turns_the_list_to_its_page(queue):
+    last = rows_on_screen(queue)[-1]
+    queue.click(f"row_{last}").label().click("save_review").click("next_order")
+    assert queue.state["order"] in rows_on_screen(queue)
 
 
 def test_leaving_the_demo_keeps_the_screen(site):

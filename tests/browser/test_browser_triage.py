@@ -4,7 +4,7 @@ import re
 
 from playwright.sync_api import expect
 
-from tests.browser.screens import EMPTY_INPUT, NEEDS_REVIEW, NO_SUGGESTION, RESULT, UNKNOWN_WORDS
+from tests.browser.screens import EMPTY_INPUT, NEEDS_REVIEW, NO_SUGGESTION, RESULT, SIZES, UNKNOWN_WORDS
 from trestlesort import contracts as c
 
 
@@ -88,4 +88,16 @@ def test_long_text_is_limited(visitor, metrics):
     limit = c.load_config()["data"]["max_description_chars"]
     visitor.open("triage")
     visitor.write("belt " * 300)
-    assert len(visitor.description.input_value()) <= limit
+    assert visitor.description.input_value() == ("belt " * 300)[:limit]
+    expect(visitor.main.get_by_text("The text was too long")).to_be_visible()
+    visitor.suggest()
+    expect(visitor.result).to_be_visible()
+    assert len(visitor.description.input_value()) == limit
+
+
+def test_phone_moves_to_the_answer(new_visitor, samples):
+    v = new_visitor(SIZES["phone"], reduced_motion="reduce")
+    v.open("triage")
+    v.write(samples[0]["description"])
+    v.suggest()
+    expect(v.result).to_be_in_viewport()
