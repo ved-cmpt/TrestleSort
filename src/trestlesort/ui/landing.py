@@ -1,46 +1,98 @@
-"""Landing page. Shows no sidebar and no number that was not measured."""
+"""Landing page. No sidebar, and no number that was not measured."""
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import streamlit as st
 
-from trestlesort.ui.shell import WAITING, asset, go, markup, notice, styles
+from trestlesort import contracts as c
+from trestlesort.ui import charts, parts, services
+from trestlesort.ui.shell import SOURCE, WAITING, asset, enhance, go, link, markup, notice, styles
 
-SOURCE = "https://github.com/ved-cmpt/TrestleSort"
+SHOTS = Path(__file__).resolve().parents[3] / "static" / "shots"
 
 
 def render() -> None:
+    found = services.release()
+    clear = services.demo(found, "clear") if found else None
     styles("theme.css", "landing.css")
     with st.container(key="hero"):
-        with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
+        with st.container(key="top", horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
             markup(f'<div class="mark">{asset("logo.svg")}TrestleSort</div>', width="content")
-            if st.button("Open app", key="open_app"):
-                go("triage")
-        st.html('<h1 class="hero-title">Which trade should review this work order?</h1>')
-        st.html('<p class="hero-sub">Paste a short description. TrestleSort suggests a trade, and sends the unclear ones to a person.</p>')
-        with st.container(horizontal=True):
+            with st.container(key="top_links", horizontal=True, vertical_alignment="center", width="content", wrap=False):
+                link("models", "Benchmark", "nav_benchmark")
+                link("method", "Method", "nav_method_top")
+                if st.button("Open app", key="open_app"):
+                    go("triage")
+        st.html(
+            '<h1 class="hero-title">Which trade should review this work order?</h1>'
+            '<p class="hero-sub">Paste a short description. TrestleSort suggests a trade, and sends the unclear ones to a person.</p>'
+        )
+        with st.container(key="cta", horizontal=True):
             if st.button("Try a work order", key="try_order"):
                 go("triage")
             if st.button("View benchmark", key="view_benchmark"):
                 go("models")
-        notice()
-        markup(asset("yard-wide.svg") + asset("yard-phone.svg"))
-    st.html(
-        f'<section class="facts"><div><b class="wait">{WAITING}</b><span>synthetic work orders</span></div>'
-        "<div><b>5</b><span>trades</span></div>"
-        f'<div><b class="wait">{WAITING}</b><span>macro F1 on held-out orders</span></div></section>'
-        '<section class="feat"><div><h2>One description, three suggestions</h2>'
-        "<p>Trade, type of issue and review order, with the next-best trades beside them.</p></div>"
-        f'<div class="card">{WAITING}</div></section>'
-        '<section class="feat alt"><div><h2>Close calls go to a person</h2>'
-        "<p>When two trades score almost the same, TrestleSort says so and asks for a review.</p></div>"
-        f'<div class="card">{WAITING}</div></section>'
+        notice(bool(found and found.fixture))
+        if clear:
+            markup(charts.yard(parts.names_only("trade"), clear[0]["description"], clear[1].trade.label))
+        else:
+            markup(charts.yard(parts.names_only("trade")))
+    _facts(found)
+    _section(
+        "shot_triage",
+        "One description, three suggestions",
+        "Trade, type of issue and review order, with the next-best trades beside them.",
+        "triage.png",
+        "The Triage screen with a suggested trade, issue and review order",
+        clear[1] if clear else None,
+    )
+    close = (services.demo(found, "close") or services.demo(found, "unsure")) if found else None
+    _section(
+        "shot_review",
+        "Close calls go to a person",
+        "When two trades score almost the same, TrestleSort says so and asks for a review.",
+        "review.png",
+        "The Review queue screen with one order open for a person to label",
+        close[1] if close else None,
+        flip=True,
     )
     with st.container(key="end"):
         st.html('<h2 class="end-title">See where your work order goes</h2>')
         if st.button("Try a work order", key="try_order_end"):
             go("triage")
-    st.html(
-        '<div class="foot"><span>TrestleSort · Synthetic demonstration</span>'
-        f'<span><a href="{SOURCE}" target="_blank" rel="noopener">Source code</a></span></div>'
-    )
+    with st.container(key="foot", horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
+        st.html("<span>TrestleSort · Synthetic demonstration</span>", width="content")
+        with st.container(key="foot_links", horizontal=True, width="content", vertical_alignment="center"):
+            link("method", "Method", "foot_method")
+            st.html(f'<a href="{SOURCE}" target="_blank" rel="noopener">Source code</a>', width="content")
+    enhance()
+
+
+def _facts(found: services.Release | None) -> None:
+    trades = len(c.labels("trade"))
+    if found:
+        task = found.metrics["tasks"]["trade"]
+        test = task["test"][task["selected"]]
+        rows = f"<b>{found.metrics['counts']['rows']:,}</b><span>synthetic work orders</span>"
+        score = f"<b>{test['macro_f1']:.2f}</b><span>macro F1 on {test['rows']:,} held-out orders</span>"
+    else:
+        rows = f'<b class="wait">{WAITING}</b><span>synthetic work orders</span>'
+        score = f'<b class="wait">{WAITING}</b><span>macro F1 on held-out orders</span>'
+    st.html(f'<div class="facts"><div>{rows}</div><div><b>{trades}</b><span>trades</span></div><div>{score}</div></div>')
+
+
+def _section(key: str, title: str, text: str, shot: str, alt: str, prediction: c.Prediction | None, flip: bool = False) -> None:
+    with st.container(key=key), st.container(key=f"{key}_{'flip' if flip else 'row'}", horizontal=True, vertical_alignment="center", gap="large"):
+        with st.container(key=f"{key}_text"):
+            st.html(f"<h2>{title}</h2><p>{text}</p>")
+        with st.container(key=f"{key}_view"):
+            if (SHOTS / shot).is_file():
+                st.html(f'<img class="shot" src="app/static/shots/{shot}" alt="{alt}" loading="lazy">')
+            elif prediction:
+                with st.container(key=f"card_{key}"):
+                    parts.answer(prediction)
+            else:
+                with st.container(key=f"card_{key}"):
+                    markup(charts.idle(parts.names_only("trade")) + f'<p class="dim">{WAITING}</p>')
