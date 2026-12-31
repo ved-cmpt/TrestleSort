@@ -9,23 +9,21 @@ from playwright.sync_api import expect
 from tests.browser.screens import RESULT, SAVED
 from trestlesort import contracts as c
 
-EXPORT = re.compile(r"^(export|download).*csv$|^export", re.I)
-
 
 def reviews(v) -> list[dict[str, str]]:
-    """Saved reviews in the export. No export button counts as no reviews."""
-    button = v.main.get_by_role("button", name=EXPORT).or_(v.main.get_by_role("link", name=EXPORT))
-    if button.count() == 0 or not button.first.is_enabled():
-        return []
-    rows = csv.DictReader(io.StringIO(v.download(EXPORT).decode("utf-8-sig")))
+    """Saved reviews in the export. A disabled button means that nothing is saved."""
+    button = v.saved_reviews_button()
+    saved = v.download(button) if button.is_enabled() else b""
+    v.page.keyboard.press("Escape")
+    rows = csv.DictReader(io.StringIO(saved.decode("utf-8-sig")))
     return [r for r in rows if c.REVIEW_LABEL_SOURCE in r.values()]
 
 
 def save_review(v) -> None:
     v.go("queue")
-    v.choose("^trade", "Electrical")
-    v.choose("^issue", "Inspection")
-    v.choose("^review order|^priority", "Routine")
+    v.choose("review_trade", "Electrical")
+    v.choose("review_issue", "Inspection")
+    v.choose("review_priority", "Routine")
     v.button("Save review").click()
     v.ready()
     expect(v.main.get_by_text(SAVED).first).to_be_visible()
@@ -47,7 +45,7 @@ def test_review_is_saved_exported_and_private(new_visitor):
     saved = reviews(first)
     assert len(saved) == 1
     assert {"electrical", "inspection", "routine"} <= {str(x).lower() for x in saved[0].values()}
-    assert re.fullmatch(r"WO-\d{4,}", saved[0]["work_order_id"])
+    assert re.fullmatch(r"WO-\d{4,}", saved[0]["job_id"])
     second.page.reload()
     second.arrived("queue")
     assert reviews(second) == []
@@ -77,9 +75,13 @@ def test_guided_demo_starts_with_a_sample(visitor, samples):
     assert visitor.description.input_value() in {s["description"] for s in samples}
 
 
-def test_a_filter_changes_the_count(visitor):
+def test_filters_match_the_queue_file(visitor, release):
+    """Every trade filter shows the right count, also when it finds nothing."""
+    with (release / c.QUEUE).open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
     visitor.open("queue")
-    count = visitor.main.get_by_text(re.compile(r"\d+ of \d+")).first
-    before = count.inner_text()
-    visitor.choose_filter("^trade", "Civil")
-    expect(count).not_to_have_text(before)
+    for trade, name in c.label_names("trade").items():
+        found = sum(r["trade"] == trade for r in rows)
+        visitor.choose("filter_trade", name)
+        wanted = f"{found} of {len(rows)} orders" if found else "No orders match"
+        expect(visitor.main).to_contain_text(wanted)

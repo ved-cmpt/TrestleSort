@@ -23,13 +23,12 @@ def test_benchmark_shows_scores_and_class_support(visitor, metrics):
 
 def test_a_confusion_cell_lists_its_orders(visitor, metrics):
     wrong = [e for e in metrics["errors"] if e["task"] == "trade"]
-    names = c.label_names("trade")
     visitor.open("models")
     if not wrong:
         expect(visitor.main).to_contain_text(re.compile("no (wrong|mistakes|errors)", re.I))
         return
     pair = (wrong[0]["true_label"], wrong[0]["predicted_label"])
-    visitor.open_confusion_cell(names[pair[0]], names[pair[1]])
+    visitor.open_confusion_cell(*pair)
     for e in [e for e in wrong if (e["true_label"], e["predicted_label"]) == pair][:5]:
         expect(visitor.main).to_contain_text(e["work_order_id"])
 
@@ -38,5 +37,5 @@ def test_every_task_can_be_chosen(visitor, metrics):
     visitor.open("models")
     for task in ("issue", "priority", "trade"):
         info = metrics["tasks"][task]
-        visitor.choose("target|task", c.load_taxonomy()["tasks"][task]["name"])
+        visitor.choose_target(c.load_taxonomy()["tasks"][task]["name"])
         expect(visitor.main).to_contain_text(f"{info['test'][info['selected']]['macro_f1']:.2f}")

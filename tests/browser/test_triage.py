@@ -4,11 +4,14 @@ import re
 
 from playwright.sync_api import expect
 
-from tests.browser.screens import EMPTY_INPUT, NEEDS_REVIEW, RESULT
+from tests.browser.screens import EMPTY_INPUT, NEEDS_REVIEW, NO_SUGGESTION, RESULT, UNKNOWN_WORDS
 from trestlesort import contracts as c
 
 
 def expect_answer(v, answer):
+    if "unknown_words" in answer.review_reasons:
+        expect(v.main).to_contain_text(NO_SUGGESTION)
+        return
     for task in c.TASKS:
         expect(v.main).to_contain_text(c.label_names(task)[getattr(answer, task).label])
     label, score = answer.trade.scores[0]
@@ -68,7 +71,8 @@ def test_unknown_wording_goes_to_a_person(visitor, predict):
     visitor.write(text)
     visitor.suggest()
     expect(visitor.main.get_by_text(NEEDS_REVIEW).first).to_be_visible()
-    expect(visitor.main.get_by_text(re.compile("suggested trade", re.I))).to_have_count(0)
+    expect(visitor.main.get_by_text(UNKNOWN_WORDS).first).to_be_visible()
+    expect(visitor.main).to_contain_text(NO_SUGGESTION)
 
 
 def test_typed_markup_is_shown_as_text(visitor):

@@ -13,8 +13,9 @@ SLOW = 15_000
 
 # Words the screens must show
 EMPTY_INPUT = re.compile(r"type a description|description is empty|enter a description", re.I)
-UNKNOWN_WORDS = re.compile(r"new to the model|check by hand", re.I)
-NEEDS_REVIEW = re.compile(r"check by hand|needs review|tentative", re.I)
+UNKNOWN_WORDS = re.compile(r"new to the model", re.I)
+NO_SUGGESTION = re.compile(r"suggested trade\s*none", re.I)
+NEEDS_REVIEW = re.compile(r"check by hand|needs review|must check|tentative", re.I)
 RESULT = re.compile(r"(suggested|tentative) trade", re.I)
 SAVED = re.compile(r"saved|reviewed", re.I)
 SUPPORT = re.compile(r"support|orders", re.I)
@@ -59,10 +60,10 @@ class Visitor:
         self.arrived(screen)
 
     def show_sidebar(self) -> None:
-        """On a phone the sidebar waits outside the window until it is opened."""
-        opener = self.page.get_by_test_id("stExpandSidebarButton").or_(self.button("Menu"))
-        if opener.first.is_visible():
-            opener.first.click()
+        """On a phone the links wait behind a menu button."""
+        if self.button("Menu").is_visible():
+            self.button("Menu").click()
+            self.ready()
         expect(self.nav("triage")).to_be_in_viewport()
 
     def tab_to(self, target: Locator, limit: int = 60) -> None:
@@ -75,6 +76,10 @@ class Visitor:
 
     # Parts of the screen
 
+    def key(self, name: str) -> Locator:
+        """A widget by the stable name listed at the top of ui/shell.py."""
+        return self.page.locator(f".st-key-{name}")
+
     def button(self, name: str | re.Pattern[str]) -> Locator:
         return self.page.get_by_role("button", name=name, exact=isinstance(name, str))
 
@@ -83,11 +88,10 @@ class Visitor:
 
     @property
     def sidebar(self) -> Locator:
-        return self.page.get_by_test_id("stSidebar")
+        return self.key("side")
 
     def nav(self, screen: str) -> Locator:
-        name = re.compile(rf"^\W*{SCREENS[screen]}$")
-        return self.sidebar.get_by_role("button", name=name).or_(self.sidebar.get_by_role("link", name=name)).first
+        return self.key(f"nav_{screen}").get_by_role("link")
 
     @property
     def main(self) -> Locator:
@@ -112,31 +116,32 @@ class Visitor:
 
     # Review queue
 
-    def choose(self, label: str, option: str) -> None:
-        """Pick an option in the last select box with this label. Filters come first."""
-        self._pick(self.main.get_by_role("combobox", name=re.compile(label, re.I)).last, option)
-
-    def choose_filter(self, label: str, option: str) -> None:
-        self._pick(self.main.get_by_role("combobox", name=re.compile(label, re.I)).first, option)
-
-    def _pick(self, box: Locator, option: str) -> None:
-        box.click()
+    def choose(self, name: str, option: str) -> None:
+        """Pick an option in the select box with this stable name."""
+        self.key(name).get_by_role("combobox").click()
         self.page.get_by_role("option", name=option, exact=True).click()
         self.ready()
 
     # Models
 
-    def open_confusion_cell(self, true: str, predicted: str) -> None:
-        """Use the two select boxes under the matrix, or the cell itself when it is a button."""
-        boxes = self.main.get_by_role("combobox", name=re.compile("^true", re.I))
-        if boxes.count():
-            self._pick(boxes.first, true)
-            self._pick(self.main.get_by_role("combobox", name=re.compile("^(suggested|predicted)", re.I)).first, predicted)
-        else:
-            self.button(re.compile(rf"{true}.*{predicted}", re.I)).first.click()
-            self.ready()
+    def choose_target(self, name: str) -> None:
+        box = self.key("model_task")
+        box.get_by_role("radio", name=name).or_(box.get_by_role("button", name=name)).first.click()
+        self.ready()
 
-    def download(self, name: re.Pattern[str]) -> bytes:
+    def open_confusion_cell(self, true: str, predicted: str) -> None:
+        self.key(f"cell_{true}_{predicted}").get_by_role("button").click()
+        self.ready()
+
+    def saved_reviews_button(self) -> Locator:
+        """The export button for reviews. It is there but disabled while nothing is saved."""
+        button = self.key("export_reviews").get_by_role("button")
+        if not button.is_visible():
+            self.key("export").get_by_role("button", name="Export", exact=True).click()
+        expect(button).to_be_visible()
+        return button
+
+    def download(self, button: Locator) -> bytes:
         with self.page.expect_download(timeout=SLOW) as waiting:
-            self.main.get_by_role("button", name=name).or_(self.main.get_by_role("link", name=name)).first.click()
+            button.click()
         return waiting.value.path().read_bytes()
