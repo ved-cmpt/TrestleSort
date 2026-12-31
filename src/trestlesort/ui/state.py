@@ -27,6 +27,7 @@ DEFAULTS: dict[str, Callable[[], Any]] = {
     "sort": lambda: ("priority", True),
     "queue_page": int,
     "order": lambda: None,
+    "follow": bool,  # turn the list to the page with the open order
     "order_open": bool,  # phones show either the list or one order
     "repick": bool,
     "editing": bool,
@@ -41,6 +42,7 @@ DEFAULTS: dict[str, Callable[[], Any]] = {
     "matrix_cell": lambda: None,
     # frame
     "tour_step": lambda: None,
+    "say": lambda: None,  # one short message for the next finished run
     "menu_open": bool,
     "last_screen": lambda: None,
 }
@@ -59,6 +61,7 @@ def reset() -> None:
             del st.session_state[name]
     for name, make in DEFAULTS.items():
         st.session_state[name] = make()
+    st.session_state["say"] = "Your session is empty again."
 
 
 # Triage
@@ -109,7 +112,7 @@ def status(row: dict[str, str]) -> str:
 
 def open_order(job: str | None, show: bool = True) -> None:
     ss = st.session_state
-    ss["order"], ss["order_open"], ss["editing"], ss["form_error"] = job, show, False, False
+    ss["order"], ss["order_open"], ss["follow"], ss["editing"], ss["form_error"] = job, show, True, False, False
     for name, value in FORM.items():
         ss[name] = value
 

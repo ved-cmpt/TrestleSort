@@ -6,7 +6,7 @@ import re
 
 from playwright.sync_api import expect
 
-from tests.browser.screens import RESULT, SAVED
+from tests.browser.screens import RESULT, SAVED, SIZES
 from trestlesort import contracts as c
 
 
@@ -73,6 +73,42 @@ def test_guided_demo_starts_with_a_sample(visitor, samples):
     visitor.button("Guided demo").click()
     visitor.arrived("triage")
     assert visitor.description.input_value() in {s["description"] for s in samples}
+
+
+def test_the_whole_row_opens_an_order(new_visitor):
+    for size in SIZES.values():
+        v = new_visitor(size)
+        v.open("queue")
+        row = v.page.locator('[class*="st-key-line_"]').nth(3)
+        job = row.get_by_role("button").inner_text()[:7]
+        box = row.bounding_box()
+        row.click(position={"x": box["width"] * 0.7, "y": box["height"] - 6})
+        v.ready()
+        expect(v.page.get_by_role("heading", name=job, exact=True)).to_be_in_viewport()
+
+
+def test_order_stays_in_view_and_paging_returns_to_the_top(visitor):
+    visitor.open("queue")
+    visitor.page.locator('[class*="st-key-row_"]').last.get_by_role("button").click()
+    visitor.ready()
+    expect(visitor.button("Save review")).to_be_in_viewport()
+    visitor.button("Next").click()
+    visitor.ready()
+    expect(visitor.page.locator('[class*="st-key-row_"]').first).to_be_in_viewport()
+
+
+def test_reset_says_that_it_worked(visitor):
+    visitor.open("data")
+    visitor.button("Reset my session").click()
+    expect(visitor.page.get_by_text("Your session is empty again.")).to_be_visible()
+
+
+def test_demo_ends_when_the_visitor_goes_elsewhere(visitor):
+    visitor.open("triage")
+    visitor.button("Guided demo").click()
+    expect(visitor.main.get_by_text("Guided demo, step 1")).to_be_visible()
+    visitor.go("data")
+    expect(visitor.main.get_by_text("Guided demo, step")).to_have_count(0)
 
 
 def test_filters_match_the_queue_file(visitor, release):

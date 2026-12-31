@@ -6,6 +6,7 @@ colour-blind readers.
 
 from __future__ import annotations
 
+import math
 import textwrap
 from collections.abc import Mapping, Sequence
 from html import escape
@@ -45,7 +46,7 @@ def _tracks(scores: Sequence[tuple[str, float]], names: Mapping[str, str], label
             front = bend + line
         else:
             back += bend + line
-    return f'<svg class="{kind}" viewBox="0 0 {width} {height}" width="100%" role="img" aria-label="{label}" font-size="{size}">{back}{front}</svg>'
+    return f'<svg class="{kind}" viewBox="0 0 {width} {height}" width="100%" style="max-width:720px{";display:none" if kind == "slim" else ""}" role="img" aria-label="{label}" font-size="{size}">{back}{front}</svg>'
 
 
 def idle(names: Mapping[str, str], person: bool = False) -> str:
@@ -72,7 +73,7 @@ def idle(names: Mapping[str, str], person: bool = False) -> str:
                 f'<text x="{text}" y="{y + 5}" fill="{INK}" font-weight="800">A person</text>'
             )
         body += f'<circle cx="10" cy="{middle}" r="7" fill="{WARN if person else MUTE}"/>'
-        out += f'<svg class="{kind}" viewBox="0 0 {width} {height}" width="100%" role="img" aria-label="{label}" font-size="{size}">{body}</svg>'
+        out += f'<svg class="{kind}" viewBox="0 0 {width} {height}" width="100%" style="max-width:720px{";display:none" if kind == "slim" else ""}" role="img" aria-label="{label}" font-size="{size}">{body}</svg>'
     return f'<div class="tracks">{out}</div>'
 
 
@@ -113,7 +114,7 @@ def _yard_wide(names: Mapping[str, str], text: str | None, lead: str | None) -> 
     top = 200 - (46 + 23 * len(lines)) / 2
     words = "".join(f'<tspan x="20" y="{top + 55 + 23 * i:.0f}">{escape(line)}</tspan>' for i, line in enumerate(lines))
     return (
-        f'<svg class="yard" viewBox="0 0 1280 400" role="img" aria-label="{_story(text, lead, names)}">'
+        f'<svg class="yard" viewBox="0 0 1280 400" width="100%" role="img" aria-label="{_story(text, lead, names)}">'
         f'<g fill="none" stroke-linecap="round" stroke-width="5" opacity=".62">{rails}</g>'
         f'<path fill="none" stroke="{"#FFC78A" if person else "#CDBDD4"}" stroke-width="{6 if person else 3}" stroke-dasharray="3 10" stroke-linecap="round" d="{side}"/>'
         f"{lit_path}{runner}"
@@ -139,7 +140,7 @@ def _yard_phone(names: Mapping[str, str], text: str | None, lead: str | None) ->
     person = text is not None and lead is None
     words = "".join(f'<tspan x="16" y="{52 + 23 * i}">{escape(line)}</tspan>' for i, line in enumerate(lines))
     return (
-        f'<svg class="yardm" viewBox="0 0 350 {low + 20}" role="img" aria-label="{_story(text, lead, names)}">'
+        f'<svg class="yardm" viewBox="0 0 350 {low + 20}" width="100%" style="max-width:440px;display:none" role="img" aria-label="{_story(text, lead, names)}">'
         f'<rect width="350" height="{card}" rx="12" fill="#fff"/><text x="16" y="28" font-size="14" fill="{MUTE}" font-weight="600">Work order</text><text font-size="17" fill="{INK}">{words}</text>'
         f'<g fill="none" stroke-width="4" opacity=".7">{rails}</g>'
         f'<path fill="none" stroke="{"#FFC78A" if person else "#CDBDD4"}" stroke-width="{5 if person else 3}" stroke-dasharray="3 9" stroke-linecap="round" d="M20 {card}V{low - 24}Q20 {low} 60 {low}H92"/>'
@@ -150,22 +151,49 @@ def _yard_phone(names: Mapping[str, str], text: str | None, lead: str | None) ->
 # Comparisons
 
 
+def dot_scale(rows: Sequence[Mapping[str, object]]) -> tuple[float, float, float]:
+    """Start, end and step of a scale that fits the models. The baseline may lie outside it."""
+    kept = [r for r in rows if r["kind"] != "baseline"] or list(rows)
+    low, high = min(float(r["low"]) for r in kept), max(float(r["high"]) for r in kept)
+    for step in (5, 10, 20):
+        start, end = math.floor(round(100 * low / step, 6)) * step, math.ceil(round(100 * high / step, 6)) * step
+        end = max(end, start + step)
+        if end <= 100 and end - start <= 4 * step:
+            return start / 100, end / 100, step / 100
+    return 0.0, 1.0, 0.25
+
+
+def scale_note(rows: Sequence[Mapping[str, object]]) -> str:
+    start, end, _ = dot_scale(rows)
+    return f"The scale runs from {start:.2f} to {end:.2f}." if (start, end) != (0.0, 1.0) else ""
+
+
 def dots(rows: Sequence[Mapping[str, object]], label: str) -> str:
-    """One row per model: a dot for the mean, a line from the lowest to the highest fold.
+    """One row per model: a dot for the mean, a bar from the lowest to the highest fold.
 
     Each row: name, note, low, mean, high (0 to 1) and kind (selected, baseline or other).
     """
-    ticks = "".join(f'<i style="left:{t}%"></i>' for t in (0, 25, 50, 75, 100))
-    scale = "".join(f'<span style="left:{t}%">{t / 100:g}</span>' for t in (0, 25, 50, 75, 100))
+    start, end, step = dot_scale(rows)
+    marks = [start + step * i for i in range(round((end - start) / step) + 1)]
+
+    def at(value: float) -> float:
+        return 100 * (value - start) / (end - start)
+
+    ticks = "".join(f'<i style="left:{at(t):.2f}%"></i>' for t in marks)
+    scale = "".join(f'<span style="left:{at(t):.2f}%">{t:.2f}</span>' for t in marks)
     body = ""
     for row in rows:
-        low, mean, high = (100 * float(row[k]) for k in ("low", "mean", "high"))
+        low, mean, high = (float(row[k]) for k in ("low", "mean", "high"))
         badge = {"selected": '<em class="pick">Selected</em>', "baseline": "<em>Baseline</em>"}.get(str(row["kind"]), "")
+        if mean < start:
+            shape = f'<q>← below {start:.2f}</q>'
+        else:
+            shape = f'<u style="left:{at(low):.2f}%;width:{at(high) - at(low):.2f}%"></u><s style="left:{at(mean):.2f}%"></s>'
         body += (
-            f'<div class="dot-row {row["kind"]}" role="listitem" title="{row["name"]}, {row["note"]}: mean {mean / 100:.3f}, folds {low / 100:.3f} to {high / 100:.3f}">'
+            f'<div class="dot-row {row["kind"]}" role="listitem" title="{row["name"]}, {row["note"]}: mean {mean:.3f}, from {low:.3f} to {high:.3f}">'
             f'<div class="who-row"><b>{row["name"]}</b><small>{row["note"]}</small>{badge}</div>'
-            f'<div class="dot-track">{ticks}<u style="left:{low:.2f}%;width:{high - low:.2f}%"></u><s style="left:{mean:.2f}%"></s></div>'
-            f'<div class="val">{mean / 100:.2f}</div></div>'
+            f'<div class="dot-track">{ticks}{shape}</div>'
+            f'<div class="val">{mean:.2f}</div></div>'
         )
     return f'<div class="dots" role="list" aria-label="{label}">{body}<div class="dot-row scale" aria-hidden="true"><div></div><div class="dot-track">{scale}</div><div></div></div></div>'
 
@@ -198,14 +226,14 @@ def stacks(rows: Sequence[tuple[str, str, Sequence[tuple[str, int]]]], label: st
 def histogram(bins: Sequence[Mapping[str, int]], label: str) -> str:
     most = max([b["rows"] for b in bins] + [1])
     body = "".join(
-        f'<div role="listitem" title="{b["low"]} to {b["high"]} words: {b["rows"]:,} orders"><b>{b["rows"]:,}</b><i style="height:{max(100 * b["rows"] / most, 0.6):.1f}%"></i><span>{b["low"]}–{b["high"]}</span></div>'
+        f'<div role="listitem" title="{b["low"]} to {b["high"]} words: {b["rows"]:,} orders"><b>{b["rows"]:,}</b><i style="--share:{b["rows"] / most:.4f}"></i><span>{b["low"]}<em>–{b["high"]}</em></span></div>'
         for b in bins
     )
     return f'<div class="hist" role="list" aria-label="{label}">{body}</div><p class="axis">Words in the description</p>'
 
 
 def curve(points: Sequence[Mapping[str, float]], label: str) -> str:
-    """Mean score against the number of training families, with a band of one standard deviation."""
+    """Mean score against the number of development families, with a band of one standard deviation."""
     left, right, top, bottom = 44, 446, 14, 170
     most = max(p["families"] for p in points)
 
@@ -232,7 +260,7 @@ def curve(points: Sequence[Mapping[str, float]], label: str) -> str:
     return (
         f'<svg class="curve" viewBox="0 0 460 214" width="100%" role="img" aria-label="{label}" font-size="13" fill="{MUTE}">{grid}'
         f'<path d="M{"L".join(upper + lower)}Z" fill="#F3D6E3"/><path d="M{line}" fill="none" stroke="#A3195B" stroke-width="2"/>{marks}'
-        f'<text x="{(left + right) / 2}" y="{bottom + 40}" text-anchor="middle">Training families</text></svg>'
+        f'<text x="{(left + right) / 2}" y="{bottom + 40}" text-anchor="middle">Development families</text></svg>'
     )
 
 

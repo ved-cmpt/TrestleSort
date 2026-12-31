@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import streamlit as st
 
+from trestlesort import contracts as c
 from trestlesort.ui import charts, parts, services, state
 from trestlesort.ui.shell import frame, markup
 
-LIMIT = 1000
+LIMIT = 1000  # enhance.js cuts longer text to the same length and says so
 
 
 def _plain_label(text: str) -> str:
@@ -47,6 +48,7 @@ def _input(found: services.Release) -> None:
             state.suggest(found, ss["description"])
         st.button("Clear", key="clear", on_click=state.clear_triage)
         st.html(f'<span class="count">{len(ss["description"]):,} / {LIMIT:,}</span>', width="content")
+    st.html('<p class="tip" id="cut" role="status"></p>')
     st.html('<p class="tip">Use made-up examples only. Your text stays in this visit.</p>')
 
 
@@ -72,9 +74,10 @@ def _result(found: services.Release) -> None:
 
 def _rule(found: services.Release) -> None:
     review = found.metrics["review"]
+    least = c.load_config()["review"]
     with st.expander("How this works"):
         if review["threshold"] is None:
             line = "No score level met the accuracy target, so every order goes to a person."
         else:
             line = f"An order gets a suggestion when its top score is at least {review['threshold']:.2f} and leads the next trade by {review['min_gap']:.2f} or more."
-        st.html(f'<p>{line} Very short or unfamiliar text always goes to a person.</p><p class="dim">Review order is about paperwork only. It never judges danger.</p>')
+        st.html(f'<p>{line} Text with fewer than {least["min_tokens"]} words, or fewer than {least["min_known_tokens"]} the model knows, always goes to a person.</p><p class="dim">Review order is about paperwork only. It never judges danger.</p>')

@@ -8,7 +8,7 @@ import streamlit as st
 
 from trestlesort import contracts as c
 from trestlesort.ui import charts, parts, services
-from trestlesort.ui.shell import SOURCE, WAITING, asset, enhance, go, link, markup, notice, styles
+from trestlesort.ui.shell import SOURCE, WAITING, asset, go, link, markup, notice
 
 SHOTS = Path(__file__).resolve().parents[3] / "static" / "shots"
 
@@ -16,7 +16,6 @@ SHOTS = Path(__file__).resolve().parents[3] / "static" / "shots"
 def render() -> None:
     found = services.release()
     clear = services.demo(found, "clear") if found else None
-    styles("theme.css", "landing.css")
     with st.container(key="hero"):
         with st.container(key="top", horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
             markup(f'<div class="mark">{asset("logo.svg")}TrestleSort</div>', width="content")
@@ -48,14 +47,19 @@ def render() -> None:
         "The Triage screen with a suggested trade, issue and review order",
         clear[1] if clear else None,
     )
-    close = (services.demo(found, "close") or services.demo(found, "unsure")) if found else None
+    close = services.demo(found, "close") if found else None
+    weak = services.demo(found, "unsure") if found and not close else None
+    unsure = close or weak
     _section(
         "shot_review",
-        "Close calls go to a person",
-        "When two trades score almost the same, TrestleSort says so and asks for a review.",
+        *(
+            ("Close calls go to a person", "When two trades score almost the same, TrestleSort says so and asks for a review.")
+            if close or not weak
+            else ("Weak scores go to a person", "When no trade scores high enough, TrestleSort says so and asks for a review.")
+        ),
         "review.png",
         "The Review queue screen with one order open for a person to label",
-        close[1] if close else None,
+        unsure[1] if unsure else None,
         flip=True,
     )
     with st.container(key="end"):
@@ -67,7 +71,6 @@ def render() -> None:
         with st.container(key="foot_links", horizontal=True, width="content", vertical_alignment="center"):
             link("method", "Method", "foot_method")
             st.html(f'<a href="{SOURCE}" target="_blank" rel="noopener">Source code</a>', width="content")
-    enhance()
 
 
 def _facts(found: services.Release | None) -> None:

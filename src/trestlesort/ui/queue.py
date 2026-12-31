@@ -89,8 +89,9 @@ def render() -> None:
     if shown and (ss["order"] is None or (ss["repick"] and ss["order"] not in ids)):
         first = next((r for r in shown if state.status(r) in ("check", "confirm")), shown[0])
         state.open_order(first["work_order_id"], show=False)
+    if ss["follow"] and ss["order"] in ids:
         ss["queue_page"] = ids.index(ss["order"]) // PAGE
-    ss["repick"] = False
+    ss["repick"] = ss["follow"] = False
     frame("queue", functools.partial(_toolbar, rows, shown), found.fixture)
     if not shown and not _still_open(rows):
         with st.container(key="card_none"):
@@ -150,7 +151,7 @@ def _sort_by(column: str) -> None:
 
 
 def _turn(step: int) -> None:
-    st.session_state["queue_page"] += step
+    st.session_state["queue_page"] += step  # enhance.js scrolls back to the top of the list
 
 
 def _list(shown: list[Row], total: int) -> None:

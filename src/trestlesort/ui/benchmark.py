@@ -13,7 +13,6 @@ from trestlesort.ui.shell import frame, go, markup
 
 TARGETS = {"trade": "Trade", "issue": "Issue", "priority": "Review order"}
 VIEWS = {"count": "Orders", "share": "Share of row"}
-LISTED = 25
 
 
 def render() -> None:
@@ -68,8 +67,15 @@ def sentence(task: str, info: dict[str, Any], chosen: dict[str, Any], base: dict
         if a != b and n
     ]
     if slips:
-        n, a, b = max(slips, key=lambda s: s[0])
-        text += f" The most common mix-up is {a.lower()} read as {b.lower()} ({n:,} {'order' if n == 1 else 'orders'})."
+        most = max(n for n, _, _ in slips)
+        top = [f"{a.lower()} read as {b.lower()}" for n, a, b in slips if n == most]
+        count = f"{most:,} {'order' if most == 1 else 'orders'}"
+        if len(top) == 1:
+            text += f" The most common mix-up is {top[0]} ({count})."
+        elif len(top) <= 3:
+            text += f" The most common mix-ups are {', '.join(top[:-1])} and {top[-1]} ({count} each)."
+        else:
+            text += f" {len(top)} mix-ups are equally common ({count} each)."
     else:
         text += " It made no mistakes here, which says as much about made-up text as about the model."
     return text
@@ -106,11 +112,11 @@ def _folds(info: dict[str, Any]) -> None:
     st.html(
         "<h2>Macro F1 across four development folds</h2>"
         + charts.dots(rows, "Macro F1 for each model")
-        + '<p class="tip">Dot: mean. Line: lowest to highest fold.</p>'
+        + f'<p class="tip">Dot: mean. Bar: lowest to highest fold. {charts.scale_note(rows)}</p>'
     )
     with st.expander("Table view"):
-        st.html(parts.table(("Model", "Macro F1", "Weighted F1", "Accuracy", "Macro F1 spread"), listed, "Development scores", numbers=range(1, 5)))
-        st.html(f'<p class="dim">{parts.esc(info["selection_rule"])}</p>')
+        st.html(parts.table(("Model", "Macro F1", "Weighted F1", "Accuracy", "Spread"), listed, "Development scores", numbers=range(1, 5), fit=True))
+        st.html(f'<p class="tip">Spread: standard deviation of macro F1 over the folds.</p><p class="dim">{parts.esc(info["selection_rule"])}</p>')
 
 
 def _pick(task: str, true: str, predicted: str) -> None:
@@ -147,7 +153,7 @@ def _matrix(found: services.Release, task: str, info: dict[str, Any], chosen: di
     st.html(f"<style>{rules}</style>")
     cell = ss["matrix_cell"]
     if not cell or cell[0] != task:
-        st.html('<p class="tip">Rows are the true label. Select a cell to list the orders behind it.</p>')
+        st.html('<p class="tip">Rows are the true label, columns the prediction. Select a cell to list its orders.</p>')
         return
     _, true, predicted = cell
     texts = {r["work_order_id"]: r["description"] for r in services.work_orders(found)}
@@ -158,8 +164,8 @@ def _matrix(found: services.Release, task: str, info: dict[str, Any], chosen: di
     with st.container(key="matrix_orders"):
         st.html(
             f"<h3>{names[true]} read as {names[predicted].lower()}</h3>"
-            + parts.table(("Order", "Description", "Score"), [(r["work_order_id"], texts.get(r["work_order_id"], ""), f"{float(r[f'score_{predicted}']):.2f}") for r in behind[:LISTED]], "Orders behind this cell", numbers=(2,))
-            + f'<p class="tip">{min(len(behind), LISTED):,} of {len(behind):,} orders shown.</p>'
+            + parts.table(("Order", "Description", "Score"), [(r["work_order_id"], texts.get(r["work_order_id"], ""), f"{float(r[f'score_{predicted}']):.2f}") for r in behind], "Orders behind this cell", numbers=(2,))
+            + f'<p class="tip">{parts.listed(len(behind))}</p>'
         )
 
 
@@ -182,7 +188,7 @@ def _rule(review: dict[str, Any], task: str) -> None:
         st.html(f"<p>From development folds only: the limit that keeps the most suggestions with at least {review['target_accuracy']:.0%} right and {review['min_accepted']} or more accepted.</p>")
         if review["sweep"]:
             rows = [(f"{s['threshold']:.2f}", f"{s['accepted']:,}", parts.percent(s["coverage"]), parts.percent(s["accuracy"]), "Yes" if s["qualifies"] else "No") for s in review["sweep"]]
-            st.html(parts.table(("Limit", "Accepted", "Coverage", "Right", "Qualifies"), rows, "Every limit tried", numbers=range(1, 4)))
+            st.html(parts.table(("Limit", "Accepted", "Coverage", "Right", "Qualifies"), rows, "Every limit tried", numbers=range(1, 4), fit=True))
         dev = review["development"]
         st.html(f'<p class="dim">Development: {parts.percent(dev["coverage"])} got a suggestion, {parts.percent(dev["accuracy_accepted"])} of those were right.</p>')
 
@@ -193,7 +199,7 @@ def _per_class(task: str, info: dict[str, Any], chosen: dict[str, Any], base: di
     rows = [(names[p["label"]], *(parts.number(p[k]) for k in ("precision", "recall", "f1")), parts.number(before[p["label"]]), f"{p['support']:,}") for p in chosen["per_class"]]
     st.html(
         f"<h2>Each {TARGETS[task].lower()} on its own</h2>"
-        + parts.table((TARGETS[task], "Precision", "Recall", "F1", "Baseline F1", "Orders"), rows, "Held-out scores per label", numbers=range(1, 6))
+        + parts.table((TARGETS[task], "Precision", "Recall", "F1", "Baseline F1", "Orders"), rows, "Held-out scores per label", numbers=range(1, 6), fit=True)
         + '<p class="tip">Held-out orders. Orders is the number of true examples.</p>'
     )
 
@@ -204,7 +210,7 @@ def _studies(studies: dict[str, Any], task: str, info: dict[str, Any]) -> None:
         pair = studies["word_vs_char"].get(task, {})
         rows = [
             {
-                "name": {"word": "Words", "char": "Letter groups"}[kind],
+                "name": {"word": "Words and word pairs", "char": "Letter groups"}[kind],
                 "note": parts.esc(next((m["name"].partition(", ")[0] for m in info["candidates"] if m["id"] == item["candidate"]), item["candidate"])),
                 "low": max(0.0, item["macro_f1_mean"] - item["macro_f1_std"]),
                 "mean": item["macro_f1_mean"],
@@ -213,14 +219,14 @@ def _studies(studies: dict[str, Any], task: str, info: dict[str, Any]) -> None:
             }
             for kind, item in pair.items()
         ]
-        st.html("<h2>Words or letter groups?</h2>" + charts.dots(rows, "Macro F1 with words and with letter groups") + '<p class="tip">Best model of each kind on development folds. Line: one standard deviation.</p>')
+        st.html("<h2>Words or letter groups?</h2>" + charts.dots(rows, "Macro F1 with words and with letter groups") + f'<p class="tip">Best model of each kind on development folds. Bar: one standard deviation each way. {charts.scale_note(rows)}</p>')
     with right:
         points = studies["learning_curve"]["points"]
         said = ", ".join(f"{p['families']} families {p['macro_f1_mean']:.2f}" for p in points)
         st.html("<h2>Would more data help?</h2>")
         if len(points) > 1:
-            markup(charts.curve(points, f"Macro F1 for trade by number of training families: {said}"))
-            st.html('<p class="tip">Trade, development folds. Band: one standard deviation.</p>')
+            markup(charts.curve(points, f"Macro F1 for trade by number of development families: {said}"))
+            st.html('<p class="tip">Trade. In each fold, three quarters of these families train and one quarter scores. Band: one standard deviation.</p>')
         else:
             st.html('<p class="dim">Not measured yet.</p>')
 
@@ -244,5 +250,5 @@ def _errors(found: services.Release, task: str) -> None:
     st.html(
         "<h2>Every mistake on held-out orders</h2>"
         + parts.table(("Order", "Description", "True", "Predicted", "Score", "Sent to a person"), rows, "Mistakes on held-out orders", numbers=(4,))
-        + f'<p class="tip">{len(wrong):,} of {found.metrics["tasks"][task]["test"][found.metrics["tasks"][task]["selected"]]["rows"]:,} orders were wrong.</p>'
+        + f'<p class="tip">{len(wrong):,} of {found.metrics["tasks"][task]["test"][found.metrics["tasks"][task]["selected"]]["rows"]:,} orders were wrong.{" Scroll inside the table to see them all." if len(wrong) > parts.LONG else ""}</p>'
     )
