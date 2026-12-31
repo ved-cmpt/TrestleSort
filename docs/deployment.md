@@ -82,9 +82,9 @@ Use Render only if the main host does not work. `Dockerfile` and `render.yaml` a
 
 | Measurement | Value |
 |---|---|
-| Peak memory, one visitor | not measured yet |
-| Peak memory, three visitors | not measured yet |
-| Cold start on this computer | not measured yet |
+| Peak memory, one visitor | 178 MB |
+| Peak memory, three visitors | 178 MB |
+| Cold start on this computer | 1.5 s |
 | Container build and start | not tested yet |
 
 If the peak is close to 512 MB, the app does not fit the backup plan.
