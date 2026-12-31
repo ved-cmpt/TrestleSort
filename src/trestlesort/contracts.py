@@ -181,6 +181,21 @@ errors holds every wrong test row of the selected model of each task.
 """
 
 
+STUDIES_SCHEMA = """
+Development rows only, never the test rows.
+{
+  "schema_version": "1.0", "fixture": bool,
+  "word_vs_char": {task: {"word"|"char": {"candidate", "macro_f1_mean", "macro_f1_std"}}},
+  "learning_curve": {"task": "trade", "candidate": str,
+      "points": [{"fraction", "families", "rows", "macro_f1_mean", "macro_f1_std"}]},
+  "mistakes": {"task": "trade", "candidate": str, "wrong_rows": int, "rows": int,
+      "pairs": [{"true", "predicted", "rows", "families"}],
+      "examples": [{"work_order_id", "description", "true_label", "predicted_label", "scores": {label: float}}]},
+  "easiness": [{"name", "value", "detail"}]
+}
+"""
+
+
 @dataclass(frozen=True, slots=True)
 class Suggestion:
     """One task. ``scores`` runs from highest to lowest and holds every label."""

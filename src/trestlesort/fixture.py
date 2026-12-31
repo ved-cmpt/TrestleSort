@@ -298,7 +298,17 @@ def build_fixture_bundle(out_dir: Path) -> dict[str, Any]:
     review = {"task": "trade", "threshold": predictor.threshold, "min_gap": predictor.gap, "target_accuracy": 0.9, "min_accepted": 30, "sweep": [], "development": stats(accepted["development"]), "test": stats(accepted["test"])}
     metrics = {"schema_version": c.SCHEMA_VERSION, "fixture": True, "build_id": "fixture", "created_at": CREATED_AT, "counts": counts, "tasks": tasks, "review": review, "errors": errors}
     c.dump_json(out_dir / c.METRICS, metrics)
-    c.dump_json(out_dir / c.STUDIES, {"fixture": True})
+    trade = tasks["trade"]["candidates"][2]
+    curve = {"fraction": 1.0, "families": counts["development_families"], "rows": counts["development_rows"], "macro_f1_mean": trade["mean"]["macro_f1"], "macro_f1_std": trade["std"]["macro_f1"]}
+    best = {task: {kind: next(m for m in info["candidates"] if m["features"] == kind and m["family"] != "most_frequent") for kind in ("word", "char")} for task, info in tasks.items()}
+    c.dump_json(out_dir / c.STUDIES, {
+        "schema_version": c.SCHEMA_VERSION,
+        "fixture": True,
+        "word_vs_char": {task: {kind: {"candidate": m["id"], "macro_f1_mean": m["mean"]["macro_f1"], "macro_f1_std": m["std"]["macro_f1"]} for kind, m in pair.items()} for task, pair in best.items()},
+        "learning_curve": {"task": "trade", "candidate": trade["id"], "points": [curve]},
+        "mistakes": {"task": "trade", "candidate": trade["id"], "wrong_rows": 0, "rows": counts["development_rows"], "pairs": [], "examples": []},
+        "easiness": [],
+    })
     c.dump_json(out_dir / c.RUN_SUMMARY, {"fixture": True, "runs": []})
     c.dump_json(out_dir / c.DEMO_INPUTS, [
         {"id": "clear", "title": "Return fan belt", "description": "Swap out the worn return fan belt for a new one, work has stopped.", "purpose": "Clear lead"},
