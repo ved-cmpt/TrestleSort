@@ -48,7 +48,7 @@ DEFAULTS: dict[str, Callable[[], Any]] = {
     "say": lambda: None,  # one short message for the next finished run
     "menu_open": bool,
     "last_screen": lambda: None,
-    "wiped": lambda: None,  # (time limit, typed text) from just before a reset
+    "wiped": lambda: None,  # until when the typed fields are told to be empty
 }
 
 
@@ -67,24 +67,22 @@ def _empty_again() -> None:
     ss = st.session_state
     if ss["wiped"] is None:
         return
-    until, old = ss["wiped"]
-    if time.monotonic() > until:
+    if time.monotonic() > ss["wiped"]:
         ss["wiped"] = None
         return
-    for name, text in old.items():
-        if ss[name] in ("", text):
+    for name in TYPED:
+        if ss[name] == "":
             ss[name] = ""
 
 
 def reset() -> None:
     """Set every value back. Setting, not deleting, also clears the fields on screen."""
-    typed = {name: st.session_state[name] for name in TYPED if st.session_state[name]}
     for name in list(st.session_state):
         if name not in DEFAULTS and name not in ("pages", "reset"):  # the click itself must survive
             del st.session_state[name]
     for name, make in DEFAULTS.items():
         st.session_state[name] = make()
-    st.session_state["wiped"] = (time.monotonic() + LATE, typed) if typed else None
+    st.session_state["wiped"] = time.monotonic() + LATE
     st.session_state["say"] = "Your session is empty again."
 
 
