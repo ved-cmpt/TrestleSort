@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+*.npz binary
+*.ubj binary
+*.skops binary
