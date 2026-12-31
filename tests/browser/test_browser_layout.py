@@ -80,6 +80,7 @@ def test_description_length_bars_are_proportional(new_visitor):
     for size in SIZES.values():
         v = new_visitor(size)
         v.open("data")
+        expect(v.page.locator(".hist > div").last).to_be_visible()
         bars = v.page.evaluate(
             "() => [...document.querySelectorAll('.hist > div')].map(d =>"
             " [Number(d.querySelector('b').textContent.replace(',', '')), d.querySelector('i').getBoundingClientRect().height])"
@@ -109,8 +110,9 @@ def test_a_cut_off_table_shows_that_there_is_more(visitor):
 
 def test_sidebar_links_do_not_overlap(visitor):
     visitor.open("triage")
-    boxes = [link.bounding_box() for link in visitor.key("nav").get_by_role("link").all()]
-    assert len(boxes) == 5
+    links = visitor.key("nav").get_by_role("link")
+    expect(links).to_have_count(5)
+    boxes = [link.bounding_box() for link in links.all()]
     for above, below in zip(boxes, boxes[1:], strict=False):
         assert above["height"] >= 44 and above["y"] + above["height"] <= below["y"]
 

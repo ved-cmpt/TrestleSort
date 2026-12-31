@@ -103,6 +103,19 @@ def test_reset_says_that_it_worked(visitor):
     expect(visitor.page.get_by_text("Your session is empty again.")).to_be_visible()
 
 
+def test_a_quick_click_after_reset_does_not_bring_the_text_back(visitor, samples):
+    visitor.open("triage")
+    for _ in range(3):
+        visitor.write(samples[0]["description"])
+        visitor.suggest()
+        expect(visitor.result).to_be_visible()
+        visitor.button("Reset my session").click()
+        visitor.nav("triage").click()
+        visitor.page.wait_for_timeout(1_500)
+        expect(visitor.description).to_have_value("")
+        expect(visitor.key("result")).to_have_count(0)
+
+
 def test_demo_ends_when_the_visitor_goes_elsewhere(visitor):
     visitor.open("triage")
     visitor.button("Guided demo").click()
