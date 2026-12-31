@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import csv
 import getpass
+import hashlib
 import io
 import json
 import math
@@ -174,12 +175,10 @@ def word_vocabulary(texts: list[list[str]], word: dict[str, Any]) -> set[str]:
     return set(kept[: word["max_features"]])
 
 
-# The configuration asks for two known tokens but does not define "known". A single
-# one of these readings has to explain every stored flag and count.
-KNOWN_TOKEN_READINGS: dict[str, Callable[[list[list[str]], dict[str, Any]], set[str]]] = {
-    "a word in the TF-IDF vocabulary": word_vocabulary,
-    "a word seen in any training row": lambda texts, _: {w for words in texts for w in words},
-}
+def expected_build_id(artifacts: dict[str, dict[str, Any]]) -> str:
+    """metrics.json carries the id itself, so it is left out, like the manifest."""
+    lines = [f"{name} {artifacts[name]['sha256']}" for name in sorted(artifacts) if name not in (c.METRICS, c.MANIFEST)]
+    return hashlib.sha256("\n".join(lines).encode()).hexdigest()[:12]
 
 
 # Release ------------------------------------------------------------------------------
@@ -260,12 +259,12 @@ class Release:
         return [tokens(r["description"], pattern) for r in self.split("development") if fold is None or int(r["fold"]) != fold]
 
     @cached_property
-    def _known(self) -> dict[tuple[str, int | None], set[str]]:
+    def _known(self) -> dict[int | None, set[str]]:
+        """Word vocabulary per fold, from the other folds. None is for test rows: all development rows."""
         folds = [None, *range(self.config["data"]["folds"])]
-        texts = {f: self._training_tokens(f) for f in folds}
-        return {(name, f): build(texts[f], self.config["features"]["word"]) for name, build in KNOWN_TOKEN_READINGS.items() for f in folds}
+        return {f: word_vocabulary(self._training_tokens(f), self.config["features"]["word"]) for f in folds}
 
-    def reasons(self, made: Predictions, threshold: float | None, reading: str, folds: bool) -> list[set[str]]:
+    def reasons(self, made: Predictions, threshold: float | None, folds: bool) -> list[set[str]]:
         rule = self.config["review"]
         top = np.sort(made.scores, axis=1)[:, ::-1]
         out = []
@@ -280,14 +279,14 @@ class Release:
                 why.add("close_call")
             if len(words) < rule["min_tokens"]:
                 why.add("too_short" if words else "blank")
-            known = self._known[reading, int(row["fold"]) if folds else None]
-            if sum(w in known for w in words) < rule["min_known_tokens"]:
+            known = self._known[int(row["fold"]) if folds else None]
+            if len(set(words) & known) < rule["min_known_tokens"]:
                 why.add("unknown_words")
             out.append(why)
         return out
 
-    def review_problems(self, reading: str, part: str) -> Problems:
-        """Compare one part of metrics.review with this reading of the token rule."""
+    def review_problems(self, part: str) -> Problems:
+        """Compare one part of metrics.review with the rule applied to the stored scores."""
         bad = Problems()
         review = self.metrics["review"]
         chosen = self.metrics["tasks"]["trade"]["selected"]
@@ -296,7 +295,7 @@ class Release:
             rule = self.config["review"]
             bad.expect([s["threshold"] for s in review["sweep"]] == rule["threshold_grid"], "sweep: thresholds differ from the configured grid")
             for item in review["sweep"]:
-                kept = np.array([not w for w in self.reasons(made, item["threshold"], reading, folds=True)])
+                kept = np.array([not w for w in self.reasons(made, item["threshold"], folds=True)])
                 accepted, right = int(kept.sum()), int((kept & (made.true == made.pred)).sum())
                 accuracy = right / accepted if accepted else None
                 where = f"sweep {item['threshold']}"
@@ -306,7 +305,7 @@ class Release:
                 good = accepted >= rule["min_accepted"] and accuracy is not None and accuracy >= rule["target_accuracy"]
                 bad.same(item["qualifies"], good, f"{where} qualifies")
             return bad
-        why = self.reasons(made, review["threshold"], reading, folds=part == "development")
+        why = self.reasons(made, review["threshold"], folds=part == "development")
         kept = np.array([not w for w in why])
         accepted = int(kept.sum())
         accuracy = float((made.true == made.pred)[kept].mean()) if accepted else None
@@ -330,12 +329,6 @@ class Release:
                 ok = set(found) == expected and len(found) == len(expected) and flag(row["needs_review"]) == bool(expected)
                 bad.expect(ok, f"{row['work_order_id']}: stored reasons {found}, recomputed {sorted(expected)}")
         return bad
-
-    @cached_property
-    def reading(self) -> str:
-        """The reading of "known token" with the fewest differences over all three parts."""
-        parts = ("sweep", "development", "test") if self.metrics["review"]["sweep"] else ("development", "test")
-        return min(KNOWN_TOKEN_READINGS, key=lambda name: sum(len(self.review_problems(name, p)) for p in parts))
 
 
 def split_reasons(text: str) -> list[str]:
@@ -400,12 +393,13 @@ def _(r: Release) -> str:
 
 @check("manifest.build_id")
 def _(r: Release) -> str:
-    wanted = c.build_id(r.manifest["artifacts"])
+    bad = Problems()
+    bad.same(r.metrics["build_id"], r.manifest["build_id"], "build id in metrics.json")
+    bad.done("")
     if r.is_fixture and r.manifest["build_id"] == "fixture":
         raise Note("a fixture has no build id")
-    bad = Problems()
+    wanted = expected_build_id(r.manifest["artifacts"])
     bad.same(r.manifest["build_id"], wanted, "build id")
-    bad.expect(bool(r.metrics["build_id"]), "metrics.json has no build id")
     return bad.done(wanted)
 
 
@@ -921,7 +915,7 @@ def _(r: Release) -> str:
 def _(r: Release) -> str:
     if r.is_fixture and not r.metrics["review"]["sweep"]:
         raise Note("a fixture has no threshold sweep")
-    return r.review_problems(r.reading, "sweep").done(f"{len(r.metrics['review']['sweep'])} thresholds, known token means {r.reading}")
+    return r.review_problems("sweep").done(f"{len(r.metrics['review']['sweep'])} thresholds recomputed from the out-of-fold scores")
 
 
 @check("review.threshold")
@@ -935,7 +929,7 @@ def _(r: Release) -> str:
     made = r.oof["trade", r.metrics["tasks"]["trade"]["selected"]]
     coverage = {}
     for level in rule["threshold_grid"]:
-        kept = np.array([not w for w in r.reasons(made, level, r.reading, folds=True)])
+        kept = np.array([not w for w in r.reasons(made, level, folds=True)])
         if kept.sum() >= rule["min_accepted"] and (made.true == made.pred)[kept].mean() >= rule["target_accuracy"]:
             coverage[level] = int(kept.sum())
     best = [level for level, n in coverage.items() if n == max(coverage.values())]
@@ -944,14 +938,26 @@ def _(r: Release) -> str:
     return bad.done(f"{review['threshold']} has the highest coverage at the target accuracy" if best else "no level qualifies, everything goes to a person")
 
 
+@check("review.rule_file")
+def _(r: Release) -> str:
+    name = f"{c.MODELS_DIR}/review.json"
+    if r.is_fixture and not (r.root / name).exists():
+        raise Note("a fixture has no saved models")
+    saved, review, bad = r.json(name), r.metrics["review"], Problems()
+    for key in ("threshold", "min_gap"):
+        bad.expect(key in saved, f"{name} has no {key}")
+        bad.same(saved.get(key), review[key], f"{name} {key}")
+    return bad.done("the saved rule matches metrics.json")
+
+
 @check("review.development")
 def _(r: Release) -> str:
-    return r.review_problems(r.reading, "development").done(f"coverage {r.metrics['review']['development']['coverage']:.4f}")
+    return r.review_problems("development").done(f"coverage {r.metrics['review']['development']['coverage']:.4f}")
 
 
 @check("review.test")
 def _(r: Release) -> str:
-    return r.review_problems(r.reading, "test").done(f"coverage {r.metrics['review']['test']['coverage']:.4f}, flags match row by row")
+    return r.review_problems("test").done(f"coverage {r.metrics['review']['test']['coverage']:.4f}, flags match row by row")
 
 
 @check("errors.list")

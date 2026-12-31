@@ -321,7 +321,7 @@ def test_near_tie_prefers_the_simpler_model():
 def test_threshold_none_sends_everything_to_a_person(filled_bundle):
     release = v.Release(filled_bundle, True)
     made = release.oof["trade", release.metrics["tasks"]["trade"]["selected"]]
-    assert all("no_threshold" in why for why in release.reasons(made, None, release.reading, folds=True))
+    assert all("no_threshold" in why for why in release.reasons(made, None, folds=True))
 
 
 def test_word_vocabulary_matches_scikit_learn():
@@ -355,3 +355,34 @@ def test_filled_bundle_has_a_real_threshold(filled_bundle):
     review = c.load_json(filled_bundle / c.METRICS)["review"]
     assert review["threshold"] is not None
     assert 0 < sum(s["qualifies"] for s in review["sweep"]) < len(review["sweep"])
+
+
+def test_build_id_leaves_out_metrics(filled_bundle):
+    index = c.load_json(filled_bundle / c.MANIFEST)["artifacts"]
+    wanted = v.expected_build_id(index)
+    edit_json(filled_bundle, c.METRICS, lambda m: m.update(build_id=wanted))
+    edit_json(filled_bundle, c.MANIFEST, lambda m: m.update(build_id=wanted))
+    assert "manifest.build_id" not in failures(filled_bundle) | dict.fromkeys(notes(filled_bundle))
+    edit_json(filled_bundle, c.METRICS, lambda m: m.update(build_id="0" * 12))
+    assert "metrics.json" in failures(filled_bundle)["manifest.build_id"]
+
+
+def test_saved_review_rule_must_match(filled_bundle):
+    review = c.load_json(filled_bundle / c.METRICS)["review"]
+    c.dump_json(filled_bundle / "models" / "review.json", {"threshold": review["threshold"], "min_gap": 0.2})
+    sign(filled_bundle)
+    assert "min_gap" in failures(filled_bundle)["review.rule_file"]
+
+
+def test_token_rules_use_the_other_folds(filled_bundle):
+    def change(rows):
+        dev = [r for r in rows if r["split"] == "development"]
+        dev[0]["description"] = "Belt gone"
+        dev[1]["description"] = "zorbit zorbit zorbit belt"
+
+    edit_csv(filled_bundle, "data/work_orders.csv", change)
+    release = v.Release(filled_bundle, True)
+    made = release.oof["trade", release.metrics["tasks"]["trade"]["selected"]]
+    why = dict(zip(made.ids, release.reasons(made, 0.4, folds=True), strict=True))
+    assert "too_short" in why["WO-0001"] and "unknown_words" in why["WO-0002"]
+    assert "review.development" in failures(filled_bundle)
