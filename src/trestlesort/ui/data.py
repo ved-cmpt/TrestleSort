@@ -59,10 +59,9 @@ def render() -> None:
         _trade_by_issue(eda, unit)
     with st.container(key="card_classes"):
         _classes(eda, unit)
-    left, right = st.columns(2, gap="medium")
-    with left, st.container(key="card_length"):
+    with st.container(key="card_length"):
         _lengths(eda["description_words"])
-    with right, st.container(key="card_checks"):
+    with st.container(key="card_checks"):
         _checks(eda)
     with st.container(key="card_columns"):
         st.html('<h2>Columns in the file</h2>' + parts.table(("Column", "Meaning"), COLUMNS, "Column dictionary"))
@@ -128,11 +127,11 @@ def _checks(eda: dict[str, Any]) -> None:
         f'<li class="{"yes" if q["passed"] else "no"}"><b aria-hidden="true">{"✓" if q["passed"] else "✕"}</b><span><span class="hide">{"Passed: " if q["passed"] else "Failed: "}</span>{parts.esc(q["name"])}<small>{parts.esc(q["detail"])}</small></span></li>'
         for q in eda["quality_checks"]
     )
-    st.html(f'<h2>Checks on the data</h2><ul class="checks" tabindex="0" aria-label="Checks on the data">{items}</ul>')
-    with st.expander("Most typical words"):
+    st.html(f'<h2>Checks on the data</h2><ul class="checks" aria-label="Checks on the data">{items}</ul>')
+    with st.expander("Most frequent words"):
         trades = parts.names_only("trade")
         rows = [(trades[t], ", ".join(str(w["token"]) for w in eda["top_tokens"].get(t, [])[:8])) for t in trades]
-        st.html(parts.table(("Trade", "Words"), rows, "Most typical words by trade"))
+        st.html(parts.table(("Trade", "Words"), rows, "Most frequent words by trade"))
     pairs = eda["near_duplicates"]["pairs"]
     with st.expander("Closest pairs across families"):
         if pairs:

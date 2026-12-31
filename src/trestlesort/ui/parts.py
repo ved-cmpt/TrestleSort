@@ -21,6 +21,9 @@ STATUS = {
 }
 
 
+LONG = 12
+
+
 def esc(text: object) -> str:
     """Any text as plain characters: no HTML, no Markdown, no line breaks, no hidden marks."""
     flat = " ".join(str(text).split())
@@ -54,8 +57,16 @@ def trade_tag(trade: str) -> str:
     return f'<span class="tag" style="--c:var(--{trade}, #635A69)">{names("trade")[trade]}</span>'
 
 
-def table(head: Sequence[str], rows: Iterable[Sequence[object]], label: str, numbers: Iterable[int] = (), raw: Iterable[int] = ()) -> str:
-    """A plain HTML table inside its own scroll box. ``raw`` columns already hold safe HTML."""
+def listed(count: int) -> str:
+    return f"{count:,} {'order' if count == 1 else 'orders'}." + (" Scroll inside the list to see them all." if count > LONG else "")
+
+
+def table(head: Sequence[str], rows: Iterable[Sequence[object]], label: str, numbers: Iterable[int] = (), raw: Iterable[int] = (), fit: bool = False) -> str:
+    """A plain HTML table inside its own scroll box. ``raw`` columns already hold safe HTML.
+
+    Only a table longer than ``LONG`` rows gets a limited height. enhance.js fades the edge
+    of a box that has more to show. ``fit`` lets names and headings wrap in a narrow card.
+    """
     rows, right, safe = list(rows), set(numbers), set(raw)
     top = "".join(f'<th scope="col"{" class=num" if i in right else ""}>{esc(h)}</th>' for i, h in enumerate(head))
     body = ""
@@ -64,7 +75,7 @@ def table(head: Sequence[str], rows: Iterable[Sequence[object]], label: str, num
         body += f'<tr><th scope="row">{cells[0]}</th>' + "".join(
             f"<td{' class=num' if i in right else ''}>{v}</td>" for i, v in enumerate(cells[1:], 1)
         ) + "</tr>"
-    kind = "scroll" + (" long" if len(rows) > 14 else "") + (" text" if any(len(str(v)) > 60 for row in rows for v in row) else "")
+    kind = "scroll" + (" long" if len(rows) > LONG else "") + (" fit" if fit else "") + (" text" if any(len(str(v)) > 60 for row in rows for v in row) else "")
     return f'<div class="{kind}" tabindex="0" role="region" aria-label="{esc(label)}"><table><thead><tr>{top}</tr></thead><tbody>{body}</tbody></table></div>'
 
 

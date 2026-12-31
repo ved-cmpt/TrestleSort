@@ -44,7 +44,7 @@ def render() -> None:
         review = config["review"]
         _section(
             "review", "Review rule", "Unclear orders go to a person.",
-            f"<p>A trade is suggested only when its score passes a limit and leads the next trade by {review['min_gap']:.2f}. The limit comes from development folds and aims for {review['target_accuracy']:.0%} right. Empty, very short and unfamiliar text always goes to a person. Scores are not probabilities.</p>",
+            f"<p>A trade is suggested only when its score passes a limit and leads the next trade by {review['min_gap']:.2f}. The limit comes from development folds and aims for {review['target_accuracy']:.0%} right. Empty text, text with fewer than {review['min_tokens']} words and text with fewer than {review['min_known_tokens']} words the model knows always go to a person. Scores are not probabilities.</p>",
         )
         _section(
             "privacy", "Privacy", "What you type stays in this visit.",
@@ -52,12 +52,13 @@ def render() -> None:
         )
         _section(
             "limits", "Limits", "This needs independent validation on real work orders before any real use.",
-            "<p>Shared writing rules make made-up text easier than real text. Scores here say nothing about real sites, savings or safety. Review order is about paperwork and never judges danger.</p>",
+            "<p>Shared writing rules make made-up text easier than real text. A senseless sentence made of familiar words can still get a suggestion. Scores here say nothing about real sites, savings or safety. Review order is about paperwork and never judges danger.</p>",
+            _simple(found),
         )
     with st.container(key="card_run"):
         st.html("<h2>Run it yourself</h2><p>Python 3.11, no account and no graphics card needed.</p>")
         st.code("py -3.11 tasks.py setup\npy -3.11 tasks.py reproduce\npy -3.11 tasks.py serve", language=None)
-        links = (("Source code", ""), ("Data card", "/blob/main/docs/data-card.md"), ("Model card", "/blob/main/docs/model-card.md"), ("All documents", "/tree/main/docs"))
+        links = (("Source code", ""), ("Results", "/blob/main/docs/results.md"), ("Data card", "/blob/main/docs/data-card.md"), ("Model card", "/blob/main/docs/model-card.md"), ("All documents", "/tree/main/docs"))
         st.html('<p class="links">' + "".join(f'<a href="{SOURCE}{path}" target="_blank" rel="noopener">{name}</a>' for name, path in links) + "</p>")
         if found:
             st.html(f'<p class="tip">Release {found.metrics["build_id"]}, made {found.metrics["created_at"][:10]}, seed {config["seed"]}.</p>')
@@ -71,8 +72,20 @@ def _data(found: services.Release | None, config: dict) -> str:
     return text
 
 
-def _section(key: str, title: str, line: str, details: str) -> None:
+def _simple(found: services.Release | None) -> str:
+    """Shown only when the development studies of this release support it."""
+    if found is None:
+        return ""
+    trade = found.metrics["tasks"]["trade"]
+    chosen = next(m["mean"]["accuracy"] for m in trade["candidates"] if m["id"] == trade["selected"])
+    rules = {e["name"]: e["value"] for e in services.read_json(found, c.STUDIES).get("easiness", [])}
+    if (rules.get("Most telling word in each order") or 0) < chosen - 0.02:
+        return ""
+    return f'<p class="also">Very simple word rules do about as well as the chosen trade model on development orders. See the <a href="{SOURCE}/blob/main/docs/results.md" target="_blank" rel="noopener">results report</a>.</p>'
+
+
+def _section(key: str, title: str, line: str, details: str, more: str = "") -> None:
     with st.container(key=f"card_{key}"):
-        st.html(f"<h2>{title}</h2><p>{line}</p>")
+        st.html(f"<h2>{title}</h2><p>{line}</p>{more}")
         with st.expander("How this works"):
             st.html(details)
