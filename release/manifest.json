@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "fixture": false,
+  "build_id": "6f49e4c270f9",
+  "created_at": "2026-12-31T09:07:23+00:00",
+  "seed": 2027,
+  "inputs": {
+    "config": "9d2698d24e919c40076cdaa89d64a39a0e0e0f474959a040f2b6399d9dfd6f2b",
+    "source_data": "5773859fc50bc7ec567130bebe6cf99634af63775d23eb3482ad6e22d7419106",
+    "code": "5b8b2a7d3ee427accfb3a46a266c39e58b32f91259b558c06fd4e6eab3ade3c0",
+    "requirements": "fbd5b45374fc7aa2ce96dfc76e7693f67e8bf1fd6da706c240a7edcacb9b37d6"
+  },
+  "split_sha256": "2cb6a3c1b86be6d012284fdf4cdbc067ec8a23e2abe62e3807e912cde986d25e",
+  "labels": {
+    "trade": [
+      "electrical",
+      "mechanical",
+      "plumbing",
+      "civil",
+      "carpentry"
+    ],
+    "issue": [
+      "installation",
+      "inspection",
+      "repair",
+      "replacement"
+    ],
+    "priority": [
+      "routine",
+      "scheduled",
+      "expedited"
+    ]
+  },
+  "selected": {
+    "trade": "forest_leaf3",
+    "issue": "logreg_char_c2",
+    "priority": "logreg_word_c2"
+  },
+  "counts": {
+    "rows": 3000,
+    "families": 500,
+    "development_rows": 2400,
+    "development_families": 400,
+    "test_rows": 600,
+    "test_families": 100
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.1.2",
+    "nltk": "3.10.4",
+    "scikit-learn": "1.9.1",
+    "xgboost-cpu": "3.2.0",
+    "mlflow": "3.19.0"
+  },
+  "artifacts": {
+    "data/challenge.csv": {
+      "bytes": 2134,
+      "sha256": "6bfbcf3d1047814896200c57dfd5311f86bf1eb31cc4eab790766fedcddc288d"
+    },
+    "data/eda.json": {
+      "bytes": 12595,
+      "sha256": "103d502f2cb485533c695ab39f190a850a4469c32492f27182e74f44c2a4cfa3"
+    },
+    "data/families.csv": {
+      "bytes": 49750,
+      "sha256": "569b2afa8c7f5d57bd47bb0f672c3bc38128abe982113e23b612ba2dc8df865e"
+    },
+    "data/splits.csv": {
+      "bytes": 9921,
+      "sha256": "2cb6a3c1b86be6d012284fdf4cdbc067ec8a23e2abe62e3807e912cde986d25e"
+    },
+    "data/work_orders.csv": {
+      "bytes": 715182,
+      "sha256": "ce74044760d22375966b94e384e2e53b054c34879b9728ff59a0ca8c4b8af318"
+    },
+    "demo_inputs.json": {
+      "bytes": 1310,
+      "sha256": "8f1cef01d964313b9033e50b7757db573a4eb144dc78589daba65008d6d592fb"
+    },
+    "metrics.json": {
+      "bytes": 307156,
+      "sha256": "e66fad5ff1586e8bf5e6ebee7e1804be665ab65b352ee7b1167d79bd000e0918"
+    },
+    "models/issue/arrays.npz": {
+      "bytes": 285115,
+      "sha256": "293adc3e409c0a11148aa773b828ed579ecf153f4daaa1c9aba3a9bc7795333c"
+    },
+    "models/issue/model.json": {
+      "bytes": 145650,
+      "sha256": "5c0d2e688599be2aee24c57c0ce5c081434bc3650e6766fca0e814e28931ac9d"
+    },
+    "models/priority/arrays.npz": {
+      "bytes": 116167,
+      "sha256": "5c4665c511a018f0a83b7734ac6fe203ca0cea5d2010e18a9fab0ed75ed32c7a"
+    },
+    "models/priority/model.json": {
+      "bytes": 79728,
+      "sha256": "53d7f40c68638beeda6e5afd3605db0ed5c473e86c9e421dd55fd4fb9b7bbc5e"
+    },
+    "models/review.json": {
+      "bytes": 85,
+      "sha256": "67e4a151abd3096f6c7f48a3e0860817b0594558b9148dba0eef6446f5ee079b"
+    },
+    "models/trade/arrays.npz": {
+      "bytes": 1170106,
+      "sha256": "6ca1a8523040da91a22119565b5f47616b89791865511b7bcc0cbb579fab9e80"
+    },
+    "models/trade/model.json": {
+      "bytes": 79766,
+      "sha256": "472e1a1a701b4ab470e0ced4feec127581e3c5f718641b85a39db1f4c6fa067f"
+    },
+    "predictions/development_issue.csv": {
+      "bytes": 1440958,
+      "sha256": "caf617f2a4788ad9feadb4ed71e187bde9f534039ba2750ddfdd38d5fe47ad9a"
+    },
+    "predictions/development_priority.csv": {
+      "bytes": 1186961,
+      "sha256": "953637ea64e3c29670b94dc63226186be4d9202db04f81f0c965cbbf4877f160"
+    },
+    "predictions/development_trade.csv": {
+      "bytes": 2954905,
+      "sha256": "772d30883e439334e2767f0f9d2952cfbc5cb431a419a74a584b2debd5970be9"
+    },
+    "predictions/test_issue.csv": {
+      "bytes": 121983,
+      "sha256": "5117df0c14d34ea684dca2ec8ab4bcf173ae13ea8c5dad760057b2aab403968f"
+    },
+    "predictions/test_priority.csv": {
+      "bytes": 101150,
+      "sha256": "43f002f9e0472357de637953592a62865f625f916614ceba9f8703dc720981c1"
+    },
+    "predictions/test_trade.csv": {
+      "bytes": 139749,
+      "sha256": "9556750e1aff5e482a3935d574ba7456e021905fe573a7c0fe411ad96a61d39a"
+    },
+    "queue.csv": {
+      "bytes": 13907,
+      "sha256": "b382e09e064631a44f375b411d1e22c732a3d64b165fda5c8f065b65ac0fb06d"
+    },
+    "run_summary.json": {
+      "bytes": 11801,
+      "sha256": "bdf4f72078a33d7669376d318cf0e077ac9485fdd8655e32ff600146316cf67c"
+    },
+    "studies.json": {
+      "bytes": 11179,
+      "sha256": "b02adb02606c4e5bdaf4596f35dac37b7149dbe2aded11ac7581c62d32c2290f"
+    }
+  }
+}

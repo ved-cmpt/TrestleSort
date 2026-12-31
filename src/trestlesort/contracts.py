@@ -297,7 +297,7 @@ def input_hashes() -> dict[str, str]:
 MANIFEST_KEYS = {
     "schema_version": str,
     "fixture": bool,
-    "build_id": str,  # first 12 characters of the hash of the sorted artifact hashes
+    "build_id": str,  # build_id(artifacts), the same value as in metrics.json
     "created_at": str,
     "seed": int,
     "inputs": dict,  # input_hashes()
@@ -343,5 +343,6 @@ def build_artifact_index(root: Path) -> dict[str, dict[str, Any]]:
 
 
 def build_id(artifacts: Mapping[str, Mapping[str, Any]]) -> str:
-    joined = "\n".join(f"{name} {artifacts[name]['sha256']}" for name in sorted(artifacts))
+    """Leaves out metrics.json, which carries this id itself, so both files show the same one."""
+    joined = "\n".join(f"{name} {artifacts[name]['sha256']}" for name in sorted(artifacts) if name != METRICS)
     return hashlib.sha256(joined.encode()).hexdigest()[:12]

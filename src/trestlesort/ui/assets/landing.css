@@ -1,25 +1,35 @@
-[data-testid="stSidebar"],[data-testid="stSidebarCollapsedControl"],[data-testid="stExpandSidebarButton"]{display:none!important}
-.stMainBlockContainer{padding:0!important;max-width:none!important}
-.stMainBlockContainer>[data-testid="stVerticalBlock"]{gap:0}
-.st-key-hero{background:var(--plum);color:#fff;padding:22px clamp(18px,5vw,72px) 0}
+/* theme.css and this file are always loaded together, so the page frame changes only when the hero is there */
+.stMainBlockContainer:has(.st-key-hero){padding:0!important;max-width:none!important}
+.stMainBlockContainer:has(.st-key-hero)>[data-testid="stVerticalBlock"]{gap:0;max-width:none}.stMainBlockContainer:has(.st-key-hero) .st-key-side{display:none}
+.st-key-hero{background:var(--plum);color:#fff;padding:22px clamp(18px,5vw,72px) 26px}
 .st-key-hero .stButton button,.st-key-end .stButton button{background:#fff;color:var(--plum);border:0}
-.st-key-hero .stButton button:hover,.st-key-end .stButton button:hover{background:#F0E6F2}
+.st-key-hero .stButton button:hover,.st-key-end .stButton button:hover{background:#F0E6F2!important}
 .st-key-hero .st-key-view_benchmark button{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #8E7797}
-.st-key-hero .st-key-view_benchmark button:hover{background:var(--plum2)}
-.hero-title{font-size:clamp(36px,5.2vw,66px)!important;font-weight:800!important;max-width:19ch;margin:34px 0 0!important;padding:0!important;color:#fff!important}
-.hero-sub{font-size:19px;color:#DDD0E3;max-width:46ch;margin:0}
+.st-key-hero .st-key-view_benchmark button:hover{background:var(--plum2)!important}
+.st-key-top_links{gap:14px}.st-key-top_links a,.st-key-foot a{background:none!important;color:#E5DAEA!important;min-height:44px;display:inline-flex;align-items:center;padding:0 8px;text-decoration:none;font-size:16px}
+.st-key-top_links a *,.st-key-foot a *{color:inherit}.st-key-top_links a:hover,.st-key-foot a:hover{text-decoration:underline;color:#fff!important}
+.stMainBlockContainer .hero-title{font-size:clamp(36px,5.2vw,66px);font-weight:800;max-width:19ch;margin:34px 0 16px;color:#fff}
+.stMainBlockContainer .hero-sub{font-size:19px;color:#DDD0E3;max-width:46ch;margin:0 0 10px}
 .st-key-hero .note{color:#D9C9E0}
-.yard{width:100%;height:auto;display:block;margin-top:10px}.yardm{display:none}
+.yard{width:100%;height:auto;display:block;margin-top:0}.yardm{display:none}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);max-width:1180px;margin:0 auto;padding:34px 20px;gap:20px}
 .facts b{display:block;font-size:42px;font-weight:800;line-height:1.1}.facts span{color:var(--mute)}
 .facts b.wait{font-size:19px;font-weight:600;line-height:1.3}
-.feat{max-width:1180px;margin:0 auto;padding:44px 20px;display:grid;grid-template-columns:5fr 7fr;gap:52px;align-items:center}
-.feat h2{font-size:34px!important;font-weight:800!important;margin:0 0 12px!important;padding:0!important}.feat p{color:var(--mute);font-size:18px;margin:0}
-.feat.alt>div:first-child{order:2}.feat .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
-.st-key-end{background:var(--plum);color:#fff;padding:64px 20px;margin-top:44px;text-align:center;align-items:center}
-.end-title{font-size:36px!important;font-weight:800!important;margin:0 0 10px!important;color:#fff!important}
-.foot{background:var(--plum);color:#CDBDD4;padding:18px clamp(18px,5vw,72px);font-size:14px;border-top:1px solid var(--plum2);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.foot a{color:#fff}
-@media(max-width:860px){.yard{display:none}.yardm{display:block;width:100%;max-width:440px;margin-top:16px}.feat{grid-template-columns:minmax(0,1fr);gap:20px}.feat.alt>div:first-child{order:0}.facts b{font-size:30px}.facts b.wait{font-size:15px}.facts span{font-size:14px}}
+.st-key-shot_triage,.st-key-shot_review{max-width:1180px;margin:0 auto;padding:44px 20px}
+.st-key-shot_triage_row,.st-key-shot_review_flip{gap:52px;flex-wrap:nowrap}
+.st-key-shot_review_flip{flex-direction:row-reverse}
+.st-key-shot_triage_row>:first-child,.st-key-shot_review_flip>:first-child{flex:5 1 0!important;min-width:0!important;width:auto!important}
+.st-key-shot_triage_row>:last-child,.st-key-shot_review_flip>:last-child{flex:7 1 0!important;min-width:0!important;width:auto!important}
+.stMainBlockContainer .st-key-shot_triage_text h2,.stMainBlockContainer .st-key-shot_review_text h2{font-size:34px;font-weight:800;letter-spacing:-.015em!important;margin:0 0 12px}
+.st-key-shot_triage_text p,.st-key-shot_review_text p{color:var(--mute);font-size:18px}
+.shot{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+.st-key-end{background:var(--plum);color:#fff;padding:64px 20px;margin-top:44px;text-align:center;align-items:center;gap:20px}
+.stMainBlockContainer .end-title{font-size:36px;font-weight:800;letter-spacing:-.015em!important;margin:0;color:#fff}
+.st-key-foot{background:var(--plum);color:#CDBDD4;padding:10px clamp(18px,5vw,72px);font-size:14px;border-top:1px solid var(--plum2)}
+.st-key-foot a,.st-key-foot a p{font-size:14px!important}
+@media(max-width:1100px){.stMainBlockContainer .st-key-shot_triage_row,.stMainBlockContainer .st-key-shot_review_flip{flex-direction:column!important;align-items:stretch;gap:20px}.stMainBlockContainer .st-key-shot_triage_row>*,.stMainBlockContainer .st-key-shot_review_flip>*{flex:none!important;width:100%!important}}
+@media(max-width:860px){.yard{display:none}.yardm{display:block!important;width:100%;max-width:440px;margin-top:0}
+.st-key-nav_benchmark,.st-key-nav_method_top{display:none!important}.stMainBlockContainer .hero-title{margin-top:18px}
+.facts b{font-size:30px}.facts b.wait{font-size:15px}.facts span{font-size:14px;display:block;line-height:1.35}.st-key-shot_triage,.st-key-shot_review{padding:34px 18px}}
 @media(prefers-reduced-motion:no-preference){.run{animation:go 3.4s cubic-bezier(.5,0,.2,1) infinite}@keyframes go{0%{offset-distance:0%;opacity:0}8%{opacity:1}80%{offset-distance:100%;opacity:1}100%{offset-distance:100%;opacity:0}}}
 @media(prefers-reduced-motion:reduce){.run{offset-distance:100%}}

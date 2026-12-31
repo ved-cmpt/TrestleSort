@@ -1,0 +1,20 @@
+# Building level only, so a place can never clash with what the scenario says.
+# setting | name | short
+in | unit 3 | U3
+in | unit 7 | U7
+in | block A | Blk A
+in | block D | Blk D
+in | the north building | north bldg
+in | the south building | south bldg
+in | the east wing | east wing
+in | the west wing | west wing
+in | the old building | old bldg
+in | the main building | main bldg
+out | unit 3 | U3
+out | unit 7 | U7
+out | block A | Blk A
+out | block D | Blk D
+out | the north building | north bldg
+out | the south building | south bldg
+out | the old building | old bldg
+out | the main building | main bldg

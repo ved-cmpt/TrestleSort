@@ -1,0 +1,12 @@
+# Leave everything out, then name what the app reads
+**
+!app.py
+!requirements.txt
+!LICENSE
+!.streamlit/config.toml
+!config/*.json
+!release/**
+!src/trestlesort/**
+!static/**
+**/__pycache__
+**/*.pyc

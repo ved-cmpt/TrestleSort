@@ -1,0 +1,6 @@
+{
+  "threshold": 0.6,
+  "min_gap": 0.1,
+  "min_tokens": 3,
+  "min_known_tokens": 2
+}

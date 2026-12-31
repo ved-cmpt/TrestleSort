@@ -1,0 +1,32 @@
+[
+  {
+    "id": "door-frame",
+    "title": "Split door frame",
+    "description": "The loading bay door frame has split at the hinge. Patch it during the next open maintenance slot.",
+    "purpose": "Carpentry, repair, routine. A clear order with no date."
+  },
+  {
+    "id": "supply-branch",
+    "title": "Washroom supply check",
+    "description": "Check the washroom supply branch before the east wing handover on Thursday.",
+    "purpose": "Plumbing, inspection, scheduled. The handoff sets the review order."
+  },
+  {
+    "id": "return-fan",
+    "title": "Return fan belt",
+    "description": "The packaging line is waiting on a new belt for the return fan. The old one has worn through.",
+    "purpose": "Mechanical, replacement, expedited. Work has already stopped."
+  },
+  {
+    "id": "unclear-noise",
+    "title": "Something near the pump",
+    "description": "Something near the pump and the door is making a noise again. Can someone take a look?",
+    "purpose": "Deliberately unclear. It names two trades and no fault, so a person should decide."
+  },
+  {
+    "id": "unfamiliar-words",
+    "title": "Unfamiliar wording",
+    "description": "Beekeeper reports lichen across the greenhouse trellis, kindly advise.",
+    "purpose": "Vocabulary the generator never uses. A person should decide."
+  }
+]
