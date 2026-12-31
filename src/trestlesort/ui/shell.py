@@ -16,7 +16,7 @@ Review queue   filter_trade, filter_priority, filter_status, clear_filters, expo
 Data           data_unit, download_data
 Models         model_task, download_metrics, matrix_view, matrix, cell_<true>_<predicted>,
                matrix_orders, go_harder
-Any screen     waiting (no release), fixture_mark (test fixture)
+Any screen     waiting and go_method (no release), fixture_mark (test fixture)
 
 Real screenshots: put triage.png and review.png in static/shots/ and the landing page
 shows them instead of the live cards.

@@ -125,10 +125,12 @@ def answer(prediction: c.Prediction, *, heading: str = "") -> None:
     markup(f'<div class="answer" data-review="{"yes" if prediction.needs_review else "no"}">{heading}{html}</div>')
 
 
-def waiting(screen_text: str = "The rest of the site still works.") -> None:
+def waiting() -> None:
     """Calm state for a missing or damaged release."""
-    from trestlesort.ui.shell import WAITING
+    from trestlesort.ui.shell import WAITING, go
 
     with st.container(key="waiting"):
         markup(charts.idle(names_only("trade")))
-        st.html(f'<h2>{WAITING}</h2><p class="dim">There is no checked model on this site right now. {screen_text}</p>')
+        st.html(f'<h2>{WAITING}</h2><p class="dim">There is no checked model on this site right now. The Method page explains how it is measured.</p>')
+        if st.button("Read the method", key="go_method", type="primary"):
+            go("method")

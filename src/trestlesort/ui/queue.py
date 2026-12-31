@@ -43,7 +43,7 @@ def view(rows: list[Row]) -> list[Row]:
     column, forward = ss["sort"]
     keys = {
         "order": lambda r: r["work_order_id"],
-        "priority": lambda r: (PRIORITY_RANK.get(r["priority"], 9), r["needs_review"] != "True"),
+        "priority": lambda r: (PRIORITY_RANK.get(r["priority"], 9), not state.flagged(r)),
         "status": lambda r: STATUS_RANK[state.status(r)],
     }
     kept.sort(key=lambda r: r["work_order_id"])

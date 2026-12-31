@@ -96,11 +96,15 @@ def current_result() -> c.Prediction | None:
 # Review queue
 
 
+def flagged(row: dict[str, str]) -> bool:
+    return row["needs_review"].strip().lower() in ("true", "1")
+
+
 def status(row: dict[str, str]) -> str:
     review = st.session_state["reviews"].get(row["work_order_id"])
     if review:
         return review["status"]
-    return "check" if row["needs_review"] == "True" else "confirm"
+    return "check" if flagged(row) else "confirm"
 
 
 def open_order(job: str | None, show: bool = True) -> None:
