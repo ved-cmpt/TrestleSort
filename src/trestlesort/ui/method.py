@@ -1,0 +1,78 @@
+"""Method: how the numbers were made and what they do not show."""
+
+from __future__ import annotations
+
+import streamlit as st
+
+from trestlesort import contracts as c
+from trestlesort.ui import services
+from trestlesort.ui.shell import SOURCE, frame
+
+STEPS = (
+    ("Write", "made-up scenarios"),
+    ("Split", "by whole family"),
+    ("Compare", "on four folds"),
+    ("Choose", "model and limit"),
+    ("Test", "once, held out"),
+)
+
+
+def _diagram() -> str:
+    """One line of stations, like the tracks in the app. Stacks on a phone."""
+    items = "".join(f"<li><b>{name}</b><span>{text}</span></li>" for name, text in STEPS)
+    return f'<ol class="line-map" aria-label="Five steps from made-up scenarios to one held-out test">{items}</ol>'
+
+
+def render() -> None:
+    found = services.release()
+    frame("method", fixture=bool(found and found.fixture))
+    config = c.load_config()
+    with st.container(key="card_diagram"):
+        st.html(f"<h2>From made-up text to one honest test</h2>{_diagram()}")
+    left, right = st.columns(2, gap="medium")
+    with left:
+        _section("data", "Made-up data", "All work orders are original and invented. No real company, site or person is in them.", _data(found, config))
+        _section(
+            "split", "Split by family", "All wordings of one scenario stay on the same side.",
+            "<p>If one wording were in training and another in the test, the model could pass by memory. So whole families are held out, and the four development folds follow the same rule.</p>",
+        )
+        _section(
+            "model", "Model choice", "The best average macro F1 on development folds wins. In a near tie, the simpler model wins.",
+            f"<p>Macro F1 gives each label the same weight. Models within {config['selection']['near_tie']:.2f} count as tied. The candidates are a most-frequent baseline, logistic regression, random forest and XGBoost. They read words and pairs of words, or short letter groups.</p>",
+        )
+    with right:
+        review = config["review"]
+        _section(
+            "review", "Review rule", "Unclear orders go to a person.",
+            f"<p>A trade is suggested only when its score passes a limit and leads the next trade by {review['min_gap']:.2f}. The limit comes from development folds and aims for {review['target_accuracy']:.0%} right. Empty, very short and unfamiliar text always goes to a person. Scores are not probabilities.</p>",
+        )
+        _section(
+            "privacy", "Privacy", "What you type stays in this visit.",
+            "<p>Text and reviews are held in memory for your visit only. They are not saved, logged, shared between visitors or used for training. Reviews never change the benchmark.</p>",
+        )
+        _section(
+            "limits", "Limits", "This needs independent validation on real work orders before any real use.",
+            "<p>Shared writing rules make made-up text easier than real text. Scores here say nothing about real sites, savings or safety. Review order is about paperwork and never judges danger.</p>",
+        )
+    with st.container(key="card_run"):
+        st.html("<h2>Run it yourself</h2><p>Python 3.11, no account and no graphics card needed.</p>")
+        st.code("py -3.11 tasks.py setup\npy -3.11 tasks.py reproduce\npy -3.11 tasks.py serve", language=None)
+        links = (("Source code", ""), ("Data card", "/blob/main/docs/data-card.md"), ("Model card", "/blob/main/docs/model-card.md"), ("All documents", "/tree/main/docs"))
+        st.html('<p class="links">' + "".join(f'<a href="{SOURCE}{path}" target="_blank" rel="noopener">{name}</a>' for name, path in links) + "</p>")
+        if found:
+            st.html(f'<p class="tip">Release {found.metrics["build_id"]}, made {found.metrics["created_at"][:10]}, seed {config["seed"]}.</p>')
+
+
+def _data(found: services.Release | None, config: dict) -> str:
+    text = f"<p>Each scenario is written in {config['data']['variants_per_family']} ways: short, reordered, indirect or with small typing errors. Labels come from the scenario, not from a person reading the text.</p>"
+    if found:
+        counts = found.metrics["counts"]
+        text += f"<p>{counts['rows']:,} work orders from {counts['families']:,} families. {counts['test_rows']:,} orders are held out.</p>"
+    return text
+
+
+def _section(key: str, title: str, line: str, details: str) -> None:
+    with st.container(key=f"card_{key}"):
+        st.html(f"<h2>{title}</h2><p>{line}</p>")
+        with st.expander("How this works"):
+            st.html(details)
