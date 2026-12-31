@@ -20,7 +20,7 @@ Measured once on work orders from scenarios the models had never seen.
 
 The baseline always guesses the most frequent label. The review rule is strict: <!--m:review.test.review_share:.0%-->74%<!--/m--> of held-out orders went to a person. Of the <!--m:review.test.accepted:d-->154<!--/m--> trades it did suggest, <!--m:review.test.accuracy_accepted:.0%-->94%<!--/m--> were right.
 
-**What surprised us:** pieces of words beat whole words for the trade (macro F1 <!--m:studies.word_vs_char.trade.char.macro_f1_mean:.2f-->0.65<!--/m--> against <!--m:studies.word_vs_char.trade.word.macro_f1_mean:.2f-->0.57<!--/m--> for the same model on development folds), but not for the review order.
+**What surprised us:** adding word pairs made the trade model worse. Single words alone, tried after the evaluation on development folds, match the chosen forest. [Results](docs/results.md) has the details, and the simple methods the benchmark should have included.
 
 See [results](docs/results.md), [data card](docs/data-card.md) and [model card](docs/model-card.md).
 
@@ -44,7 +44,7 @@ Linux and macOS: `make setup`, then `make serve PORT=8501`.
 | `tasks.py setup` | Creates `.venv` and installs the locked packages and a test browser |
 | `tasks.py demo` | Checks the release bundle, or builds it if something it depends on changed |
 | `tasks.py test` | Unit, data, leakage, numerical and screen tests |
-| `tasks.py verify` | Recalculates every published number and runs the browser checks |
+| `tasks.py verify` | Recalculates the scores from the saved predictions, matches every number in the docs and runs the browser checks |
 | `tasks.py reproduce` | Rebuilds everything in a separate folder and compares it with the release |
 | `tasks.py track` | Opens the local experiment log |
 
@@ -65,7 +65,7 @@ flowchart LR
 
 - All wordings of one scenario stay on the same side of the split.
 - The models, threshold and split were locked before the test rows were scored.
-- `scripts/verify_release.py` recalculates the results without using the training code.
+- `scripts/verify_release.py` recalculates the scores without using the training code.
 - The app only reads the bundle. It never trains, and reviews stay in the visitor's session.
 
 ## Limits

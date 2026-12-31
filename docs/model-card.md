@@ -74,9 +74,10 @@ The threshold comes from the out-of-fold scores of the chosen trade model. From 
 | Accuracy of accepted orders | <!--m:review.development.accuracy_accepted:.0%-->91%<!--/m--> | <!--m:review.test.accuracy_accepted:.0%-->94%<!--/m--> |
 
 - Most common mix-up on held-out orders: electrical read as mechanical, <!--m:tasks.trade.test.selected.confusion.electrical.mechanical:d-->20<!--/m--> orders
-- Words against characters for the trade, logistic regression on development folds: macro F1 <!--m:studies.word_vs_char.trade.word.macro_f1_mean:.2f-->0.57<!--/m--> against <!--m:studies.word_vs_char.trade.char.macro_f1_mean:.2f-->0.65<!--/m-->
-- More families, better scores? Yes, and still rising: macro F1 <!--m:studies.learning_curve.points.0.macro_f1_mean:.2f-->0.34<!--/m--> with <!--m:studies.learning_curve.points.0.families:d-->80<!--/m--> families, <!--m:studies.learning_curve.points.-1.macro_f1_mean:.2f-->0.67<!--/m--> with <!--m:studies.learning_curve.points.-1.families:d-->400<!--/m-->
-- How far simple tricks get on development folds: accuracy <!--m:studies.easiness.0.value:.2f-->0.24<!--/m--> for the best single word, <!--m:studies.easiness.2.value:.2f-->0.27<!--/m--> for copying the nearest order
+- Words and word pairs against characters for the trade, logistic regression on development folds: macro F1 <!--m:studies.word_vs_char.trade.word.macro_f1_mean:.2f-->0.57<!--/m--> against <!--m:studies.word_vs_char.trade.char.macro_f1_mean:.2f-->0.65<!--/m-->
+- More families, better scores? Yes, and still rising (three quarters of the families train, one quarter scores): macro F1 <!--m:studies.learning_curve.points.0.macro_f1_mean:.2f-->0.34<!--/m--> with <!--m:studies.learning_curve.points.0.families:d-->80<!--/m--> families, <!--m:studies.learning_curve.points.-1.macro_f1_mean:.2f-->0.67<!--/m--> with <!--m:studies.learning_curve.points.-1.families:d-->400<!--/m-->
+- Single words without pairs were not a candidate. A later check on development folds found they match the chosen forest. See [results](results.md)
+- How far simple tricks get on development folds: accuracy <!--m:studies.easiness.0.value:.2f-->0.24<!--/m--> for the best single word, <!--m:studies.easiness.2.value:.2f-->0.27<!--/m--> for copying the nearest order, <!--m:studies.easiness.1.value:.2f-->0.71<!--/m--> for following the most telling word of each order. The last one is at least as good as the chosen model there
 
 ## Saved model
 

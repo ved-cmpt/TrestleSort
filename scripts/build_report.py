@@ -83,7 +83,7 @@ def facts(r: Report) -> list[str]:
     if best["id"] != chosen["id"]:
         out.append(f"{best['name']} had the highest mean, but {chosen['name']} was within the tie limit and is simpler.")
     for task, pair in r.studies["word_vs_char"].items():
-        out.append(f"{r.task_names[task]}: characters scored {pair['char']['macro_f1_mean'] - pair['word']['macro_f1_mean']:+.3f} macro F1 against words.")
+        out.append(f"{r.task_names[task]}: characters scored {pair['char']['macro_f1_mean'] - pair['word']['macro_f1_mean']:+.3f} macro F1 against words with word pairs.")
     dev, test = chosen["mean"]["macro_f1"], info["test"][info["selected"]]["macro_f1"]
     out.append(f"The held-out macro F1 for trade was {test - dev:+.3f} against the development mean.")
     hard = min(c.TASKS, key=lambda t: r.tasks[t]["test"][r.tasks[t]["selected"]]["macro_f1"])
@@ -244,10 +244,11 @@ def write_text(r: Report, finding: str | None) -> str:
         "The interval comes from drawing whole scenario families again and again. It covers chance in the test families, not the step to real work orders.",
         class_table(r),
         "## Words or characters",
-        "Best model of each kind, mean and standard deviation over the development folds.",
+        "Logistic regression only, best setting of each kind, mean and standard deviation over the development folds. \"Words\" means single words plus word pairs. Single words alone were not a candidate; see the unexpected finding below.",
         image("word-vs-char.png"),
-        table(["Target", "Words", "Characters"], versus),
+        table(["Target", "Words and word pairs", "Characters"], versus),
         "## Learning curve",
+        "Each point uses that many development families. Three quarters of them train the model and one quarter scores it, four times over.",
         image("learning-curve.png"),
         table(["Development families", "Work orders", "Mean macro F1", "Std over folds"], curve),
         "## Mistakes",
@@ -256,6 +257,10 @@ def write_text(r: Report, finding: str | None) -> str:
         mistakes(r),
         "Examples from the held-out orders:",
         examples(r),
+        "## What simple methods reach",
+        "Accuracy or share on development orders. These methods were not candidates. They show how much of the task a shortcut can solve. In this table \"held-out\" means the development fold that was left out of training.",
+        table(["Check", "Value", "What it is"], [[safe(x["name"]), r.m(f"studies.easiness.{i}.value", ".2f"), safe(x["detail"])] for i, x in enumerate(r.studies["easiness"])], ok=True),
+        "Following only the most telling word of each order does at least as well as the chosen trade model on these folds. Made-up text rewards single give-away words more than real orders are likely to.",
         "## Review burden",
         review_section(r),
         "## One unexpected finding",
@@ -264,11 +269,12 @@ def write_text(r: Report, finding: str | None) -> str:
         "\n".join(f"- {x}{OK}" for x in facts(r)),
         "## Limits",
         "- Made-up text follows a limited set of patterns. Real orders are messier, and scores would very likely be lower.\n"
-        "- Families share asset names and sentence patterns, which makes the test easier than it looks.\n"
+        "- Families share equipment words, remarks and sentence patterns, which makes the test easier than it looks.\n"
+        "- The benchmark left out strong simple methods: single words without pairs, and one telling word per order.\n"
         "- Scores are not probabilities and were not calibrated.\n"
         "- Three separate models can give a combination that makes little sense.",
         "## Next experiment",
-        "Collect a few hundred real, anonymised descriptions with labels from two independent readers. Measure how often the readers agree, then test the frozen models on that set without any tuning.",
+        "First, on new made-up scenarios, add single-word features and a one-word rule as candidates. Then collect a few hundred real, anonymised descriptions with labels from two independent readers. Measure how often the readers agree, then test the frozen models on that set without any tuning.",
         "## Repeat it",
         "```\npython tasks.py verify\npython tasks.py reproduce\npython scripts/build_report.py --check\n```",
     ]

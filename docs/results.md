@@ -90,17 +90,19 @@ The interval comes from drawing whole scenario families again and again. It cove
 
 ## Words or characters
 
-Best model of each kind, mean and standard deviation over the development folds.
+Logistic regression only, best setting of each kind, mean and standard deviation over the development folds. "Words" means single words plus word pairs. Single words alone were not a candidate; see the unexpected finding below.
 
 ![Macro F1 of the best word model and the best character model for each target](images/word-vs-char.png)
 
-| Target | Words | Characters |
+| Target | Words and word pairs | Characters |
 | --- | --- | --- |
 | Trade | <!--m:studies.word_vs_char.trade.word.macro_f1_mean:.3f-->0.573<!--/m--> ± <!--m:studies.word_vs_char.trade.word.macro_f1_std:.3f-->0.006<!--/m--> | <!--m:studies.word_vs_char.trade.char.macro_f1_mean:.3f-->0.647<!--/m--> ± <!--m:studies.word_vs_char.trade.char.macro_f1_std:.3f-->0.020<!--/m--> |
 | Issue | <!--m:studies.word_vs_char.issue.word.macro_f1_mean:.3f-->0.683<!--/m--> ± <!--m:studies.word_vs_char.issue.word.macro_f1_std:.3f-->0.022<!--/m--> | <!--m:studies.word_vs_char.issue.char.macro_f1_mean:.3f-->0.705<!--/m--> ± <!--m:studies.word_vs_char.issue.char.macro_f1_std:.3f-->0.008<!--/m--> |
 | Review order | <!--m:studies.word_vs_char.priority.word.macro_f1_mean:.3f-->0.859<!--/m--> ± <!--m:studies.word_vs_char.priority.word.macro_f1_std:.3f-->0.024<!--/m--> | <!--m:studies.word_vs_char.priority.char.macro_f1_mean:.3f-->0.840<!--/m--> ± <!--m:studies.word_vs_char.priority.char.macro_f1_std:.3f-->0.011<!--/m--> |
 
 ## Learning curve
+
+Each point uses that many development families. Three quarters of them train the model and one quarter scores it, four times over.
 
 ![Macro F1 against the number of development families](images/learning-curve.png)
 
@@ -142,6 +144,22 @@ Examples from the held-out orders:
 | WO-2157 | fan plinth crumbled, bolts out, recast. A routine clean was done there on Sunday | Civil | Mechanical | 0.59, next 0.25 | yes: low score | <!--m:ok-->
 | WO-2787 | East wing: break out the crumbled fan base &amp; cast anothher. | Civil | Mechanical | 0.37, next 0.27 | yes: low score, close call | <!--m:ok-->
 
+## What simple methods reach
+
+Accuracy or share on development orders. These methods were not candidates. They show how much of the task a shortcut can solve. In this table "held-out" means the development fold that was left out of training.
+
+| Check | Value | What it is |
+| --- | --- | --- |
+| Best single word | <!--m:studies.easiness.0.value:.2f-->0.24<!--/m--> | Accuracy of one yes-or-no word rule, chosen on the training folds. | <!--m:ok-->
+| Most telling word in each order | <!--m:studies.easiness.1.value:.2f-->0.71<!--/m--> | Accuracy when each order follows its own most one-sided word. | <!--m:ok-->
+| Nearest neighbour | <!--m:studies.easiness.2.value:.2f-->0.27<!--/m--> | Accuracy when each order copies the trade of the closest order in the other folds. | <!--m:ok-->
+| Strongest words hidden | <!--m:studies.easiness.3.value:.2f-->0.49<!--/m--> | Accuracy of forest&#95;leaf3 after hiding the 10 strongest words of each trade and training again. | <!--m:ok-->
+| Orders about an asset not seen in training | <!--m:studies.easiness.4.value:.2f-->0.98<!--/m--> | Share of held-out orders whose asset is in no training family. | <!--m:ok-->
+| Orders with an unseen asset word | <!--m:studies.easiness.5.value:.2f-->0.27<!--/m--> | Share of held-out orders with at least one asset word that no training order uses. | <!--m:ok-->
+| Accuracy on unseen assets | <!--m:studies.easiness.6.value:.2f-->0.67<!--/m--> | Accuracy of forest&#95;leaf3 on the 2364 orders whose asset is in no training family. | <!--m:ok-->
+
+Following only the most telling word of each order does at least as well as the chosen trade model on these folds. Made-up text rewards single give-away words more than real orders are likely to.
+
 ## Review burden
 
 The threshold is <!--m:review.threshold:.2f-->0.60<!--/m-->. It has the highest coverage among the levels that reach <!--m:config.review.target_accuracy:.0%-->90%<!--/m--> accuracy on development orders with at least <!--m:config.review.min_accepted:d-->30<!--/m--> suggestions. An order also goes to a person when the top two scores are closer than <!--m:config.review.min_gap:.2f-->0.10<!--/m-->.
@@ -173,13 +191,13 @@ One order can have more than one reason.
 
 ## One unexpected finding
 
-Pieces of words beat whole words for the trade, yet did slightly worse for the review order. A likely reason: trades depend on equipment names that turn up in new forms and with typos, while the review order depends on whole phrases about dates and stopped work.
+Adding word pairs made the trade model worse. The benchmark's word features are single words plus word pairs. A check made after the evaluation, on development folds only, gave the same logistic regression single words alone: macro F1 rose from 0.57 to 0.67 for the trade, as good as the chosen forest. Lifting the limit of 5,000 terms did not help the pairs. For the review order it went the other way, 0.86 with pairs and 0.83 without, probably because its cues are phrases about dates and stopped work. The check is `scripts/followup_words.py`. It changed no model, threshold or published score. <!--m:ok-->
 
 Facts computed from the same files:
 
-- Trade: characters scored +0.074 macro F1 against words. <!--m:ok-->
-- Issue: characters scored +0.022 macro F1 against words. <!--m:ok-->
-- Review order: characters scored -0.019 macro F1 against words. <!--m:ok-->
+- Trade: characters scored +0.074 macro F1 against words with word pairs. <!--m:ok-->
+- Issue: characters scored +0.022 macro F1 against words with word pairs. <!--m:ok-->
+- Review order: characters scored -0.019 macro F1 against words with word pairs. <!--m:ok-->
 - The held-out macro F1 for trade was +0.051 against the development mean. <!--m:ok-->
 - Issue was the hardest of the three targets on held-out orders. <!--m:ok-->
 - 163 wrong trades came from 69 of the 100 held-out scenario families. <!--m:ok-->
@@ -190,13 +208,14 @@ Facts computed from the same files:
 ## Limits
 
 - Made-up text follows a limited set of patterns. Real orders are messier, and scores would very likely be lower.
-- Families share asset names and sentence patterns, which makes the test easier than it looks.
+- Families share equipment words, remarks and sentence patterns, which makes the test easier than it looks.
+- The benchmark left out strong simple methods: single words without pairs, and one telling word per order.
 - Scores are not probabilities and were not calibrated.
 - Three separate models can give a combination that makes little sense.
 
 ## Next experiment
 
-Collect a few hundred real, anonymised descriptions with labels from two independent readers. Measure how often the readers agree, then test the frozen models on that set without any tuning.
+First, on new made-up scenarios, add single-word features and a one-word rule as candidates. Then collect a few hundred real, anonymised descriptions with labels from two independent readers. Measure how often the readers agree, then test the frozen models on that set without any tuning.
 
 ## Repeat it
 

@@ -33,7 +33,7 @@ python scripts/build_report.py --check
 python scripts/clean_install.py
 ```
 
-`verify` recomputes every published number with code that is separate from the training code, then uses the app in a real browser. `clean_install.py` installs only `requirements.txt` in a new environment and measures start time and memory.
+`verify` recomputes the scores from the saved predictions with code that is separate from the training code, matches every number in the docs with the release, then uses the app in a real browser. `clean_install.py` installs only `requirements.txt` in a new environment and measures start time and memory.
 
 ## Checks after a release
 
@@ -85,7 +85,7 @@ Use Render only if the main host does not work. `Dockerfile` and `render.yaml` a
 | Peak memory, one visitor | 178 MB |
 | Peak memory, three visitors | 178 MB |
 | Cold start on this computer | 1.5 s |
-| Container build and start | not tested yet |
+| Container with a 512 MB limit | Starts, answers and predicts, about 152 MB in use |
 
 If the peak is close to 512 MB, the app does not fit the backup plan.
 
