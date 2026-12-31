@@ -1,0 +1,8 @@
+{
+  "selected": {
+    "trade": "forest_leaf3",
+    "issue": "logreg_char_c2",
+    "priority": "logreg_word_c2"
+  },
+  "threshold": 0.6
+}
