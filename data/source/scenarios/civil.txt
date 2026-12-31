@@ -171,7 +171,7 @@ F map it, measure the width and give us a view
 A Measure the crack in the warehouse slab
 A Record the width and length of the floor crack and report
 H warehouse slab crack wider? measure, map
-V There's a line across the warehouse floor you can now post a coin into. Is it moving or has it always been like that
+V There's a line across the warehouse floor you can now post a coin into. Is it moving or has it always been like that?
 N Racking legs are still level
 
 # inspection | sinking paving | level survey | out
@@ -193,7 +193,7 @@ F check the falls and send us a sketch
 A Check the falls where water stands in the car park
 A Take levels over the puddle area and send a sketch
 H car park ponding, shoot levels, sketch
-V There is a lake with its own ducks in the middle of the parking. The gullies run freely. Which way does the ground actually slope
+V There is a lake with its own ducks in the middle of the parking. The gullies run freely. Which way does the ground actually slope?
 N Gullies and pipes were jetted and run clear
 
 # inspection | leaning retaining wall | check | out
@@ -314,7 +314,7 @@ F mark the end of it with a date and report
 A Check the cracked concrete base under the main pump
 A Find out if the pump base is still holding its bolts
 H main pump plinth cracked, how deep? report
-V What the large pump stands on has a split at the corner. The pump runs smoothly. Is the block still good
+V What the large pump stands on has a split at the corner. The pump runs smoothly. Is the block still good?
 N Pump, motor and pipes show no movement
 
 # inspection | asphalt edge | condition check | out
@@ -468,7 +468,7 @@ F make it good with repair mortar and rub it down
 A Make good the honeycombed concrete at the foot of the wall
 A Fill the voids found when the shutters came off
 H honeycomb at foot of new wall, cut + fill
-V They took the boards off and the bottom of the wall looks like a sponge. Can the holes be filled so it's as it should be
+V They took the boards off and the bottom of the wall looks like a sponge. Can the holes be filled so it's as it should be?
 N Shutters are stacked and cleaned
 
 # repair | verge ruts | level | out
@@ -853,7 +853,7 @@ F check behind the wall for standing water
 A Check the weep holes in the garden retaining wall
 A Find out why the garden retaining wall is wet
 H garden ret wall wet face, check weep holes
-V The wall that holds up the garden is sweating. The little holes at the bottom should be letting it out. Are they
+V The wall that holds up the garden is sweating. The little holes at the bottom should be letting it out. Are they?
 N Garden tap is off
 
 # inspection | new paving before use | check | out

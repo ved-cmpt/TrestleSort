@@ -248,7 +248,7 @@ F tissue test each joint, tell us which one is wet
 A Find which joint is dripping beside the pump
 A Dry off the valves by the pump and see where it weeps from
 H drip by pump, flange or valve? check + tell us
-V Something near the pump is crying, one tear at a time. The shaft end is dry. Which of the pipe joints is it
+V Something near the pump is crying, one tear at a time. The shaft end is dry. Which of the pipe joints is it?
 N Shaft end and motor are dry
 
 # inspection | floor waste smell | find cause | wash
@@ -259,7 +259,7 @@ F see whether the trap is dry or the seal has gone
 A Check the floor waste that smells in the changing room
 A Find where the drain smell in the changing room comes from
 H changing rm drain smell, trap dry? check
-V After a weekend with nobody in, the changing room greets you with a sniff of something nasty near the grid in the floor. Why
+V After a weekend with nobody in, the changing room greets you with a sniff of something nasty near the grid in the floor. Why?
 N Extract fan runs and pulls well
 
 # inspection | main stop valve | locate and test | in
@@ -809,7 +809,7 @@ F run the tap, look for the drip and let us know
 A Find where the water under the kitchen sink comes from
 A Check the trap and hoses under the kitchen sink for leaks
 H wet under kitchen sink, trap or hose? check
-V The bottles under the kitchen sink are standing in a puddle. We mop it and it comes back. Where does it come from
+V The bottles under the kitchen sink are standing in a puddle. We mop it and it comes back. Where does it come from?
 N Cupboard base is swollen, leave it
 
 # inspection | toilet flush water use | test | wash
@@ -853,7 +853,7 @@ F listen along the pipe and see where it starts
 A Find out what makes the pipes hum behind reception
 A Check which valve sets off the whistle in the pipes
 H pipes humming behind reception, trace source
-V Reception has a ghost that sings when someone runs water. Which pipe is it, and why
+V Reception has a ghost that sings when someone runs water. Which pipe is it, and why?
 N Air con was off when we heard it
 
 # inspection | shower temperatures | check | wash
@@ -875,7 +875,7 @@ F check the traps and the stack and let us know
 A Trace the drain smell in the basement stairwell
 A Smoke test the soil pipe by the basement stairs
 H basement stairs drain smell, smoke test
-V Hold your nose on the way down to the basement. It's worse when it has rained. Which joint is it leaking out of
+V Hold your nose on the way down to the basement. It's worse when it has rained. Which joint is it leaking out of?
 N Floor there is dry and uncracked
 
 # repair | leaking kitchen tap | reseal | in

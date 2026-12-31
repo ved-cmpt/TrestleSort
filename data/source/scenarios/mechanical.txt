@@ -61,7 +61,7 @@ F spring mounts under all four corners, it has none
 A Put rubber mounts under the air handler
 A Add vibration mounts beneath the air handler frame
 H AHU hums thru floor, add AV mounts
-V The big air box upstairs makes our coffee ripple. It has nothing soft under it. Can feet be added
+V The big air box upstairs makes our coffee ripple. It has nothing soft under it. Can feet be added?
 N Slab is flat and uncracked
 
 # installation | chain hoist | add | in
@@ -116,7 +116,7 @@ F add a lube unit and pipe it to each bearing
 A Fit an automatic greaser to the conveyor bearings
 A Run grease lines from the back bearings to the front of the conveyor
 H conveyor rear brgs unreachable, add auto lube
-V Greasing the far side means lying on the floor with a gun. Could it be made to do it by itself
+V Greasing the far side means lying on the floor with a gun. Could it be made to do it by itself?
 N Guards lift off on that side
 
 # installation | dock leveller | add | out
@@ -776,7 +776,7 @@ F find what is rattling and let us know
 A Find out what is rattling in the toilet extract fan
 A Check the bearings on the toilet extract fan
 H toilet extract fan rattling, check brgs + mounts
-V Something over the toilets sounds like a tin of nails. It still pulls air. What is it, and how long has it got
+V Something over the toilets sounds like a tin of nails. It still pulls air. What is it, and how long has it got?
 N Lights on the same switch work
 
 # inspection | drive belts | check | plant
@@ -820,7 +820,7 @@ F put a camera in the duct and see how dirty it is
 A Check how dirty the ducts are above the office
 A Open the duct in two places and send photos
 H black dust from grilles, check inside duct
-V We wipe the desks and by noon they're speckled again. It blows down from above. What does the inside of that metal tunnel look like
+V We wipe the desks and by noon they're speckled again. It blows down from above. What does the inside of that metal tunnel look like?
 N Filters were changed in April
 
 # inspection | hoist brake | test | in
@@ -853,7 +853,7 @@ F dip it, take a photo and send us the level
 A Check the oil level in the cooling tower gearbox
 A See whether the cooling tower gearbox is losing oil
 H cooling twr gbox oil streaks, check level
-V There are dark tears down the side of the gear case on the tower. How much is left inside
+V There are dark tears down the side of the gear case on the tower. How much is left inside?
 N Fan blades and motor sound normal
 
 # inspection | air handler belt guard gap | check | plant

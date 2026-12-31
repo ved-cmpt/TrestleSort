@@ -226,7 +226,7 @@ F check the feed end to end and give us the figures
 A Check the voltage at both ends of the far conveyor feed
 A Find out if the far conveyor is short of volts
 H far conveyor undervoltage msg, measure both ends
-V At the far end of the building the line takes an age to get moving, and the little screen says low volts. Belt and rollers were ruled out. Can the supply be measured
+V At the far end of the building the line takes an age to get moving, and the little screen says low volts. Belt and rollers were ruled out. Can the supply be measured?
 N Belt tension and rollers were gone over on Monday
 
 # inspection | heater element | resistance test | wash
@@ -732,7 +732,7 @@ F sensors at each end so the lights only come on when needed
 A Fit motion sensors to the corridor lights
 A Wire two sensors into the corridor lighting
 H corridor lights 24/7, fit 2 motion sensors
-V We are lighting an empty corridor all night. Could the lamps notice when somebody is there and only then come on
+V We are lighting an empty corridor all night. Could the lamps notice when somebody is there and only then come on?
 N Ceiling tiles are easy to lift
 
 # installation | gate intercom cable | add | out

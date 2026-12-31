@@ -26,9 +26,9 @@ Nobody has given us a deadline | there's no deadline | no deadline given
 It is not stopping anyone from working | it isn't stopping anyone | not stopping anyone
 Would be good to have at some point | at some point | sometime
 We only noticed it on Monday and it can wait its turn | it can wait its turn | can wait its turn
-Not a rush job, we have a spare to use meanwhile | we have a spare to use meanwhile | spare in use
-We've put a sign up and people walk round it | people just walk round it for now | sign up, people walk round
-Work stopped for ten minutes when it happened, all normal again since | all normal again since | back to normal
+Not a rush job, we can manage meanwhile | we can manage meanwhile | can manage
+People have got used to it | people have got used to it | used to it by now
+There was a short stop last week, all normal again since | all normal here since last week | back to normal
 Whoever is waiting for this hasn't told us, so take it as it comes | take it as it comes | as it comes
 Handy to do when you're here for something else | when you're here for something else | with next job
 There used to be a date for this but it was dropped | the date for it was dropped | date dropped
@@ -49,7 +49,7 @@ Just logging it so it's written down | just logging it | logging only
 
 [expedited]
 The packing crew is standing about until this is done | the packing crew is standing about until then | packing crew stood
-We've had to stop work in that area | we've had to stop work in that area | area stopped
+We've had to stop work over there | we've had to stop work over there | work stopped
 Nobody can carry on until it is done | nobody can carry on until it's done | can't carry on
 Two of ours are sat in the van until it's sorted | two of ours are sat in the van until then | 2 men sat waiting
 The night shift was sent home because of it | the night shift was sent home because of it | shift sent home
@@ -61,7 +61,7 @@ The line has been down since seven | the line has been down since seven | line d
 Six people have nothing to do until this is out of the way | six people have nothing to do until then | 6 people idle
 Loading has come to a halt | loading has come to a halt | loading halted
 The painters turned up and couldn't start | the painters are here and can't start | painters can't start
-We are at a stop now, the handover on Friday is not the worry | we are at a stop now | stopped now
+We've stopped already, so never mind Friday's handover | we've stopped already | stopped now
 The gang is on site and idle | the gang is on site and idle | gang idle
 No orders are going out until somebody deals with this | no orders are going out until then | no orders going out
 The whole team is sat on its hands today because of it | the whole team is idle today | team idle today
@@ -72,7 +72,7 @@ Goods in is closed, drivers are being sent off | drivers are being sent off | go
 Three trades are waiting behind this one right now | three crews are waiting behind this right now | 3 crews waiting now
 My whole crew is in the canteen drinking tea until it's fixed up | my whole crew is drinking tea until then | crew in canteen
 We have had to shut the area and send people away | we've had to send people away | area shut
-Nothing can go in or out of there now | nothing can go in or out now | no way in or out
+Nothing can go in or out at the moment | nothing can go in or out now | nothing in or out
 Day shift can't start | day shift can't start | shift can't start
 The machine is off and four people with it | the machine is off and four people with it | m/c off, 4 people idle
 We're stuck, next step can't begin without this | we're stuck without it | stuck
@@ -102,8 +102,8 @@ No panic today, though {event} is {on} | no later than {by}, for {event} | {brie
 Please have it done by {by} | by {by} please | by {short} pls
 We've promised it for {event} {on} | promised for {event} {on} | promised for {short}
 {Event} is {on} and this is one of the open items | as {event} is {on} | open item, {brief} {short}
-Our lease says it must be finished by {by} | to be finished by {by} | finish by {short}
-Would you fit it in ahead of {event}, that's {on} | some time ahead of {event} {on} | ahead of {brief} {short}
+We've agreed it will be finished by {by} | to be finished by {by} | finish by {short}
+Could you fit it in ahead of {event}? That's {on} | some time ahead of {event} {on} | ahead of {brief} {short}
 Everyone is working as usual, but {event} {on} can't go ahead with it like this | {event} {on} depends on it | {brief} {short} depends on it
 {Event} was moved to {by}, so that's our new date for this | new date is {by}, same as {event} | new date {short}
 I need to be able to say it's done at {event} {on} | so it's done for {event} {on} | done for {brief} {short}
@@ -133,7 +133,7 @@ the end of the lease | lease end
 the first training course | training
 the move from the old office | office move
 the landlord's walk round | landlord
-the new team starting | new team
+the new team's first day | new team
 the site meeting | site mtg
 the ribbon cutting | opening
 
