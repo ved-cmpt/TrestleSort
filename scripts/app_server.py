@@ -69,6 +69,8 @@ def serve(python: Path | str, folder: Path, extra: dict[str, str] | None = None,
     """Run ``app.py`` in ``folder`` with its own environment and no inherited Python path."""
     port = port or free_port()
     url = f"http://127.0.0.1:{port}"
+    if healthy(url):
+        raise RuntimeError(f"Port {port} already has a running app. Stop it first.")
     env = {k: v for k, v in os.environ.items() if not k.startswith(("PYTHON", "STREAMLIT_", "TRESTLESORT_"))}
     env |= {"PYTHONUTF8": "1", "PYTHONDONTWRITEBYTECODE": "1", **dict.fromkeys(THREAD_VARS, "1"), **(extra or {})}
     options = {"port": port, "address": "127.0.0.1", "headless": "true", "fileWatcherType": "none"}
