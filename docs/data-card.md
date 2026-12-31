@@ -104,7 +104,7 @@ Likeness is the share of five-character runs that two texts have in common (Jacc
 
 A plain word model (TF-IDF and logistic regression) was run on the development folds while the library was written, to find shortcuts and odd regularities. Each run left out the test part of its own version. The split was made again whenever the library or the split method changed, so some families that are now in the test part were in development folds during this work. No model setting was chosen here, and the probe is not a benchmark result.
 
-- In the first library of 300 families almost no kind of equipment came up twice, which is not how a real backlog looks. The probe reached a trade macro F1 of 0.41 and was still climbing with more data. Another 200 scenarios were added in which common equipment comes back in new situations.
+- In the first library of 300 families almost no kind of equipment came up twice, which is not how a real backlog looks. The probe reached a trade macro F1 of 0.41 and was still climbing with more data. Another 200 scenarios were added in which common equipment comes back in new situations. <!--m:ok-->
 - Review order then reached 0.95, because a short list of stock sentences was used again and again. The lists were made about twice as long, with more misleading phrases, and it fell.
 - The strongest words were read for each label. They are equipment, materials and actions, not places, times or template words. Plain label words such as "repair" appear in few texts and in every class.
 

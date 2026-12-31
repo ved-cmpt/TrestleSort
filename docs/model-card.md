@@ -4,8 +4,6 @@ TrestleSort reads a short work order and suggests a trade, an issue type and a r
 
 Synthetic demonstration · Review all suggestions
 
-> Numbers marked **not measured yet** are filled in from `release/metrics.json` and `release/studies.json` after the locked evaluation.
-
 ## Purpose
 
 The project asks which trade should review a work order, and how often a simple model gets this wrong. All orders are made up. "Review order" is administrative only and says nothing about danger.
@@ -36,7 +34,7 @@ Logistic regression and the random forest weight the labels equally. XGBoost doe
 
 ## How a model is chosen
 
-The highest mean macro F1 over the four development folds leads. Candidates within 0.01 of it count as tied. Among those, the lowest complexity wins, then the higher mean, then the id in alphabetical order. The test rows play no part.
+The highest mean macro F1 over the four development folds leads. Candidates within 0.01 of it count as tied. Among those, the lowest complexity wins, then the higher mean, then the id in alphabetical order. The test rows play no part. <!--m:ok-->
 
 ## How the review rule works
 
@@ -58,27 +56,27 @@ The threshold comes from the out-of-fold scores of the chosen trade model. From 
 - **Precision, recall, F1** per label. A 0/0 counts as 0.
 - **Macro F1:** the plain average of F1 over all labels. **Weighted F1** weights by the number of rows.
 - **Fold spread:** the population standard deviation over four folds.
-- **Interval:** whole families of the test set are drawn again 1,000 times with replacement. The range holds the middle 95% of macro F1. It does not cover the choice of model or of made-up data.
+- **Interval:** whole families of the test set are drawn again 1,000 times with replacement. The range holds the middle 95% of macro F1. It does not cover the choice of model or of made-up data. <!--m:ok-->
 - **Coverage:** orders without a review reason, divided by all orders. **Review share** is the rest.
 
 ## Results
 
 | Task | Chosen model | Development macro F1, mean ± spread | Test macro F1 (interval) | Baseline test macro F1 |
 |---|---|---|---|---|
-| Trade | not measured yet | not measured yet | not measured yet | not measured yet |
-| Issue | not measured yet | not measured yet | not measured yet | not measured yet |
-| Review order | not measured yet | not measured yet | not measured yet | not measured yet |
+| Trade | Random forest, words, leaf 3 | <!--m:tasks.trade.candidates.forest_leaf3.mean.macro_f1:.2f-->0.67<!--/m--> ± <!--m:tasks.trade.candidates.forest_leaf3.std.macro_f1:.2f-->0.02<!--/m--> | <!--m:tasks.trade.test.selected.macro_f1:.2f-->0.72<!--/m--> (<!--m:tasks.trade.test.selected.interval.low:.2f-->0.67<!--/m--> to <!--m:tasks.trade.test.selected.interval.high:.2f-->0.78<!--/m-->) | <!--m:tasks.trade.test.baseline.macro_f1:.2f-->0.07<!--/m--> |
+| Issue | Logistic regression, characters, C 2 | <!--m:tasks.issue.candidates.logreg_char_c2.mean.macro_f1:.2f-->0.71<!--/m--> ± <!--m:tasks.issue.candidates.logreg_char_c2.std.macro_f1:.2f-->0.01<!--/m--> | <!--m:tasks.issue.test.selected.macro_f1:.2f-->0.70<!--/m--> (<!--m:tasks.issue.test.selected.interval.low:.2f-->0.65<!--/m--> to <!--m:tasks.issue.test.selected.interval.high:.2f-->0.75<!--/m-->) | <!--m:tasks.issue.test.baseline.macro_f1:.2f-->0.10<!--/m--> |
+| Review order | Logistic regression, words, C 2 | <!--m:tasks.priority.candidates.logreg_word_c2.mean.macro_f1:.2f-->0.86<!--/m--> ± <!--m:tasks.priority.candidates.logreg_word_c2.std.macro_f1:.2f-->0.02<!--/m--> | <!--m:tasks.priority.test.selected.macro_f1:.2f-->0.91<!--/m--> (<!--m:tasks.priority.test.selected.interval.low:.2f-->0.85<!--/m--> to <!--m:tasks.priority.test.selected.interval.high:.2f-->0.96<!--/m-->) | <!--m:tasks.priority.test.baseline.macro_f1:.2f-->0.24<!--/m--> |
 
 | Review rule | Development | Test |
 |---|---|---|
-| Threshold | not measured yet | same value |
-| Coverage | not measured yet | not measured yet |
-| Accuracy of accepted orders | not measured yet | not measured yet |
+| Threshold | <!--m:review.threshold:.2f-->0.60<!--/m--> | same value |
+| Coverage | <!--m:review.development.coverage:.0%-->20%<!--/m--> | <!--m:review.test.coverage:.0%-->26%<!--/m--> |
+| Accuracy of accepted orders | <!--m:review.development.accuracy_accepted:.0%-->91%<!--/m--> | <!--m:review.test.accuracy_accepted:.0%-->94%<!--/m--> |
 
-- Most common mix-up: not measured yet
-- Words against characters: not measured yet
-- More families, better scores? not measured yet
-- How far simple tricks get (one word, nearest neighbour): not measured yet
+- Most common mix-up on held-out orders: electrical read as mechanical, <!--m:tasks.trade.test.selected.confusion.electrical.mechanical:d-->20<!--/m--> orders
+- Words against characters for the trade, logistic regression on development folds: macro F1 <!--m:studies.word_vs_char.trade.word.macro_f1_mean:.2f-->0.57<!--/m--> against <!--m:studies.word_vs_char.trade.char.macro_f1_mean:.2f-->0.65<!--/m-->
+- More families, better scores? Yes, and still rising: macro F1 <!--m:studies.learning_curve.points.0.macro_f1_mean:.2f-->0.34<!--/m--> with <!--m:studies.learning_curve.points.0.families:d-->80<!--/m--> families, <!--m:studies.learning_curve.points.-1.macro_f1_mean:.2f-->0.67<!--/m--> with <!--m:studies.learning_curve.points.-1.families:d-->400<!--/m-->
+- How far simple tricks get on development folds: accuracy <!--m:studies.easiness.0.value:.2f-->0.24<!--/m--> for the best single word, <!--m:studies.easiness.2.value:.2f-->0.27<!--/m--> for copying the nearest order
 
 ## Saved model
 
